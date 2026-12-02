@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:40:05+09:00",
+ "updated": "2026-12-03T07:50:05+09:00",
  "items": [
   {
    "title": "AWS Helps OpenAI and Anthropic Models Run in Private Data Centers",
@@ -20,9 +20,9 @@
    "time": "2026-12-03T07:00+09:00"
   },
   {
-   "title": "Databases and on-prem models: AWS builds out AI strategy with data management, context and Anthropic",
-   "ko": "데이터베이스 및 온프레미스 모델: AWS, 데이터 관리와 컨텍스트 강화를 통한 AI 전략 구축 중",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1KVHllV0dTYWtxLTUxaGF5N2hQNGZ0d1daMFJKaVNLbW9aNGJqbkhPTjJaeGI5cTc1NkJHMkxDSjVlTFQwNTZoeFZn?oc=5",
+   "title": "AWS builds out AI strategy with data management, context and on-prem Anthropic",
+   "ko": "AWS는 데이터 관리와 맥락 이해를 통한 온프레미스 솔루션까지 확장하며 인공지능 전략을 강화하고 있습니다 (Anthropic 포함)",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORUM0N0dKUGtobkp3ZDFsVzVDZlhqS1d0aFF1OTdCeloyb2VHODVHeEx4aUc0N3dCRlRyZVpNVTdpa29tbURzMWl4YW1CbV9UcjB6WGZJN05GTHJ1TzlXRnFjQ1FpWHZXTXZOWUtUR2JuRDlYUzlJMGMwN0RBM29tWldTV3VnU01xVjQtd21ldHhXR2p6dS1rTm9KblZ6aFVwVWxXb09iQWY0THhhRkszSXdSMUJmYVFHMFlka1FXTU15dnVpdTZrandpSGV4Y0Vr?oc=5",
    "time": "2026-12-03T06:57+09:00"
   },
   {
@@ -42,12 +42,6 @@
    "ko": "오픈에이아이와 세일즈포스 파트너십 확대...세일즈포스 워크플로우 챗지피티 및 도트스로 확장",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tR2FaTHd2QkRXLVRNWTV6MGRXNjQyY0ZCU19oVXNaOERtMThDRVpGZzNvam9KVmRMclIxbm9XYmFYRW4zRUlCY01vMEFmRVJLeGdMdEtTNkFwY2hOaFV0eUd5NkdUOTNCeXp0TTFSaw?oc=5",
    "time": "2026-12-03T06:18+09:00"
-  },
-  {
-   "title": "[美증시 특징주] 앤트로픽, 나스닥100편입 기대감에 5일째 랠리…반도체 버팀목",
-   "ko": "",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGV2JCUkFUMHl1VU1fM0RGZENNblFmaUhBZ1ZEaGVWd01VSHVFRUxXTWJEb19YN1h0NXJueEtVLWRqb0N5T3NXRTVrTGY2Q2JrX2N5VWl3YXLSAVhBVV95cUxQRldiQlJBVDB5dVVNXzNERmRDTW5RZmlIQWdWRGhlVndNVUh1RUVMV01iRG9fWDdYdDVybnhLVS1kam9DeU9zV0U1a0xmNkNia19jeVVpd2Fy?oc=5",
-   "time": "2026-12-03T06:09+09:00"
   },
   {
    "title": "Following Anthropic's IPO, Rev. Al Sharpton Calls For More Inclusion To Ensure 'Qualified Minority-Owned Investment Banks Have Meaningful Opportunities'",
@@ -104,6 +98,12 @@
    "time": "2026-12-03T04:32+09:00"
   },
   {
+   "title": "AWS and OpenAI expand AI partnership across cybersecurity and infrastructure",
+   "ko": "AWS와 오픈AI가 사이버 보안과 인프라 전반에 걸친 인공지능 파트너십을 확장합니다",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaDlHUjVEZm80SjU2bngtUVBmd3dLaEVfWnc2d2xEdzhBY0w4X3JsZVZmel9tc1IxZEhmcVV5Zm9JRi1vdUw2NEdnR1NzV1lobnFvUE5Vd3RySF9aclJBTGQ5TnRxWXJEaHlZY2tXR3dnM3NiaV9mNlJIbG1vcGc5aFZqbTVZZTQ?oc=5",
+   "time": "2026-12-03T04:30+09:00"
+  },
+  {
    "title": "Anthropic gives the encryption industry a scare. What investors need to know",
    "ko": "앤써픽, 암호화 산업에 경보를 울린다. 투자자들이 알아야 할 사항들",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcGY5Vl9iXy0zcDh1eFp0Q013R1dNTWZOQXB0MnFDOGJkV0tFcUlRNWlDdFlGX0FRU2w3NDZ3M1Y4MlFpcHZlTm45cl82VE41d1VNR3pMQzJ6bzBNbVo1V3hWUktHcFo5dlhIa0R2cU1IajRncTZVYjY5ejQ5ckN1UWtRMjNaUFJC0gGOAUFVX3lxTE8tZDFTQXVPWTFwZDZYZ3Zmbzl2a2lFYXhkQktrZnJZRE45N2tpNFQwZHVickloeU91MGlaT3ROeG80VUdLYllDQ1FFNzlfUWFIWGJGdmxRcFZXdUdGempUZjQyRkx3U0oxYWpfdUNZNXZ6Y0l6UmRxWTBGazVldlZNMENHQmUxUC1za1hNcWc?oc=5",
@@ -114,12 +114,6 @@
    "ko": "단독: 앤써픽과 스페이스X의 IPO가 기록적인 비트코인 ETF 유출과 맞물리다 — 분석가 해설",
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQX3VfUFUweERYdHUwNW80NHkxMngxcGdhLUk4OXpnMnBOcW9oZzRuVzE5OXdCMW94WkFkaWZoY05kSUwzTXJQRmFJRm83MFJnS0FOUEtqdXVKem5QVDg5RFdvSVh1YlVQLWpxeW1meTVGNnZIdS1abDdmbkNYeHlkSVNPZU5EYUo5cFhYWHN1X0MwX2pFVkExQWVtcUR5VmQwMWxoVnlyRXZ4VFRZTGxnZTh5TnFjQmIxOTVZbjJsdFNEa0xfLTlDYnAwdlF4bkJzQzFpVDVBcEFZUjBENFFjUk9OV21YRE9M?oc=5",
    "time": "2026-12-03T04:23+09:00"
-  },
-  {
-   "title": "\"앤트로픽, 엔스케일과 60조 규모 AI 클라우드 추가 계약 협상\" > 시애틀 뉴스/핫이슈",
-   "ko": "",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ORF9CSTQ4VFFIaTg1ZUxHYU5nRjFTeWNQc0wwQ282c3g0MlhlNjZsOFRORXRqZ1JXTzBqZTNlakdjYk1iODFpTVJFWkVkRzNKQ2tKeXJFeU1PQ2wwY1pqYkpWY2lmMkJlZmFnYUtTLVk?oc=5",
-   "time": "2026-12-03T04:20+09:00"
   },
   {
    "title": "AWS and Anthropic bring Claude AI models to on-premises data centers",
@@ -138,6 +132,12 @@
    "ko": "펜타곤의 에미ル 마이클이 엔비디아와 앤드리포픽 그리고 전쟁 속의 AI에 대해 이야기하다",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTHUxMnNLZ0FGcnNTVHo1ZUFYRkJRMVFiWUNRRjdNY3RiVnRFLTVBbjBOT2lLVmR2Y2Q4M0drOXI1QWY2aGpqM3Z6elBseGhKSHhDSGR0MVg1eTlveV9xMkZOZmdKQWhiYUhEZVRyVDZWY2FqZExlSzkwN1pjdm9yYlZaUXpZOXBhSUh5b2NNTkdpUldIbXh6VjdpQksybUhVaGpkYVZXcUw1UQ?oc=5",
    "time": "2026-12-03T04:02+09:00"
+  },
+  {
+   "title": "OpenAI Expects $45B Cash Burn, Amazon’s New AI Chips and Delays at Elon Musk’s Terafab — TITV [Video]",
+   "ko": "오픈에이아이 450억 달러 현금 소모 예상, 아마존의 신규 AI 칩 출시 및 일론 머스크의 테라팩 지연 - TITV [비디오]",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GZmxtLWRZYUhWbUFQd3lfOXZkZ1hJTDd4a1QzYTBnLTJKeGp2Rnp5YVRWMndQYkJySEp3UlgwX0JUZEJCWTdHdzE0NGoxTFlPc2cw?oc=5",
+   "time": "2026-12-03T03:54+09:00"
   },
   {
    "title": "OpenAI Brings Its Models to Customer Data Centers via AWS",
