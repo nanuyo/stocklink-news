@@ -1,0 +1,212 @@
+{
+ "tone": "up",
+ "headline": "📈 상승 우세 74% (하락 26%)",
+ "summary": "간밤 미국장에서 필라델피아 반도체지수(SOX)가 4.71% 급등했습니다. AMD·브로드컴·마이크론이 크게 올랐고 SK하이닉스 ADR도 5.12% 상승했습니다. 트럼프 정부가 엔비디아 지분 인수를 검토한다는 보도와 AI주 저가매수가 상승을 이끌었습니다. 나스닥100 선물도 +1.67%로 강세입니다. 반면 미 10년물 금리 5% 돌파, 장 마감 후 마벨 약 4% 하락, 젠슨 황 3일 공개 청문회는 부담입니다. EWY도 장 마감 후 -0.25%로 약보합입니다.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "📊 시장 가격 신호 (합성 +2.34% → 상승 95%)",
+   "columns": [
+    "지표",
+    "직전 종가 대비",
+    "기준 시각"
+   ],
+   "rows": [
+    [
+     "SOX 지수",
+     "+4.71%",
+     "12/01 16:00 EST"
+    ],
+    [
+     "나스닥100 선물",
+     "+1.67%",
+     "12/01 16:36 EST"
+    ],
+    [
+     "NVDA",
+     "+0.17%",
+     "12/01 16:45 EST"
+    ],
+    [
+     "AVGO",
+     "+0.01%",
+     "12/01 16:45 EST"
+    ],
+    [
+     "AMD",
+     "-0.26%",
+     "12/01 16:45 EST"
+    ],
+    [
+     "TSM",
+     "+0.10%",
+     "12/01 16:45 EST"
+    ],
+    [
+     "MU",
+     "-0.43%",
+     "12/01 16:45 EST"
+    ],
+    [
+     "EWY",
+     "-0.25%",
+     "12/01 16:37 EST"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "title": "🌙 간밤 한국 야간선물",
+   "text": "오늘(12/2) 오전 6시 코스피200 야간선물 종가와 등락률은 기사로 확인하지 못했습니다. 직전 확인값은 12/1 오전 6시 마감으로 813.90(+0.71%)입니다. 미국 반도체 급등을 감안하면 상승 쪽이 우세할 가능성이 크지만 아직 미확인입니다."
+  },
+  {
+   "type": "table",
+   "title": "📈 상승요인",
+   "columns": [
+    "뉴스",
+    "종목",
+    "영향도",
+    "가중치",
+    "점수"
+   ],
+   "rows": [
+    [
+     "SOX 4.71% 급등. AMD 약 8%, 브로드컴·마이크론 약 6%, TSMC ADR 3.54%, SK하이닉스 ADR 5.12% 상승",
+     "SOX·AMD·AVGO·MU·TSM·SK하이닉스",
+     "3",
+     "1.0",
+     "3.0"
+    ],
+    [
+     "트럼프 정부, 엔비디아 지분 인수 '진지하게 검토' 보도. 공식 협의는 아직 없음",
+     "NVDA·AI 반도체 전반",
+     "2",
+     "0.6",
+     "1.2"
+    ],
+    [
+     "세레브라스·엔비디아 다년 파트너십(세레브라스 19%↑), 엔비디아 오픈웨이트 모델 공개",
+     "NVDA",
+     "1",
+     "0.8",
+     "0.8"
+    ],
+    [
+     "네오클라우드 급등(네비우스 11%, 코어위브 8%) — AI 인프라 수요 심리 회복",
+     "AI 인프라·HBM",
+     "1",
+     "0.7",
+     "0.7"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "📉 하락요인",
+   "columns": [
+    "뉴스",
+    "종목",
+    "영향도",
+    "가중치",
+    "점수"
+   ],
+   "rows": [
+    [
+     "미 10년물 국채금리 5.052%로 5% 돌파, WTI 4.87% 급등 — 인플레이션 우려",
+     "성장·반도체주 전반",
+     "2",
+     "0.9",
+     "1.8"
+    ],
+    [
+     "마벨 3분기 실적 '혼조' — 장 마감 후 약 4% 하락",
+     "MRVL·맞춤형 AI칩·AVGO",
+     "2",
+     "0.9",
+     "1.8"
+    ],
+    [
+     "젠슨 황 하원 비공개 조사 출석, 3일 상원 공개 청문회 예정 — 대중국 수출통제 준수가 쟁점",
+     "NVDA·AI 반도체 공급망",
+     "2",
+     "0.7",
+     "1.4"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "title": "🧮 뉴스 점수 계산",
+   "text": "U = 3.0 + 1.2 + 0.8 + 0.7 = 5.7, D = 1.8 + 1.8 + 1.4 = 5.0 → 뉴스 상승 53% / 하락 47%"
+  },
+  {
+   "type": "list",
+   "title": "🇰🇷 오늘 한국 AI·반도체주 시사점",
+   "items": [
+    "SK하이닉스 ADR +5.12%, 마이크론 +5.96% — 메모리 대형주 SK하이닉스·삼성전자에 우호적인 출발이 예상됩니다.",
+    "다만 전날 코스피가 크게 오른 뒤라 단기 과열 부담이 있습니다. 미 금리 5% 돌파와 EWY 장 마감 후 약세로 장중 차익실현에 유의하세요.",
+    "젠슨 황 3일 청문회(수출통제)와 9일 브로드컴 실적 전까지 한미반도체 등 HBM 장비주는 변동성이 클 수 있습니다."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "🧮 최종 확률",
+   "text": "뉴스 53% × 0.5 + 시장 신호 95% × 0.5 = 상승 74% / 하락 26%"
+  },
+  {
+   "type": "text",
+   "title": "🎯 최근 적중률",
+   "text": "최근 14회 최종 확률 적중 71% (10/14) · 뉴스만 64% (9/14) · 시장 신호만 79% (11/14)"
+  }
+ ],
+ "sources": [
+  {
+   "title": "[서울데이터랩] 미국 증시, 기술주·반도체 강세에 일제히 상승 마감…나스닥 1.31%↑",
+   "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/02/20261202500005"
+  },
+  {
+   "title": "[뉴욕증시] 엔비디아 3% 오르며 3대 지수 상승 지속…'속슬' 15% 폭등 - 파이낸셜뉴스",
+   "url": "https://www.fnnews.com/news/202612020625538287"
+  },
+  {
+   "title": "다시 불붙은 AI주로 12월 첫 거래일 상승…나스닥 1.31%↑[뉴욕마감]",
+   "url": "https://news.mtn.co.kr/article/2026120206131727634"
+  },
+  {
+   "title": "Nvidia Rises In Premarket After Report Says Trump Is 'Seriously' Considering U.S. Government Stake - Forbes",
+   "url": "https://www.forbes.com/sites/siladityaray/2026/12/01/nvidia-shares-jump-4-after-report-says-trump-is-weighing-government-stake-in-chipmaker/"
+  },
+  {
+   "title": "Why Nvidia Stock Jumped Today - Motley Fool",
+   "url": "https://www.fool.com/investing/2026/12/01/why-nvidia-stock-jumped-today/"
+  },
+  {
+   "title": "US Stocks Extend Tech-Driven Rally With Risk Appetite Revival - Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-futures-rally-as-nvidia-s-surge-ripples-across-the-ai-complex"
+  },
+  {
+   "title": "Stocks moving the most today - CNBC",
+   "url": "https://www.cnbc.com/2026/12/01/stocks-moving-the-most-today-live-updates.html"
+  },
+  {
+   "title": "Marvell Stock Moves Lower After Mixed Q3 Results Despite Data Center Strength - Benzinga",
+   "url": "https://www.benzinga.com/markets/earnings/26/12/63775025/marvell-stock-moves-lower-after-mixed-q3-results-despite-data-center-strength"
+  },
+  {
+   "title": "Jensen Huang Says He Didn't Think Alice Huang Was a Chinese Spy in Hearing - TIME",
+   "url": "https://time.com/article/2026/12/01/jensen-huang-spy-chinese-testimony-congress/"
+  },
+  {
+   "title": "뉴욕증시 프리뷰, AI·반도체주 반등에 주가 선물 일제 상승...젠슨 황 의회 출석 '촉각' - 뉴스핌",
+   "url": "https://www.newspim.com/news/view/20261201001394"
+  }
+ ],
+ "news_up_pct": 53,
+ "report": "kr_morning",
+ "title": "AI·반도체 한국 아침 브리핑",
+ "date": "2026-12-02",
+ "generated_kst": "2026-12-02T06:46+09:00",
+ "disclaimer": "확률은 뉴스 점수 기반의 단순 추정치이며 투자 자문이 아닙니다.",
+ "final_up": 74,
+ "market_up": 95
+}

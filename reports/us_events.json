@@ -1,0 +1,118 @@
+{
+ "tone": "info",
+ "headline": "📅 12/2(수) 실적·지표 — 밤 ADP 고용, 새벽 세일즈포스·스노우플레이크 실적",
+ "summary": "오늘 밤 22:15 KST에 11월 ADP 민간고용(예상 8만)이 나옵니다. 내일 새벽 06시 이후에는 세일즈포스(CRM)·스노우플레이크(SNOW)가 실적을 내며 AI 수익화를 시험받습니다. ISM 서비스업은 목요일 10:00 ET(금 00:00 KST)라 이번 범위에서 빠집니다.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "🧾 경제지표",
+   "columns": [
+    "시각(KST / ET)",
+    "지표",
+    "예상",
+    "이전",
+    "중요도"
+   ],
+   "rows": [
+    [
+     "12/2 21:00 / 07:00",
+     "MBA 모기지 신청(11/28주)",
+     "-",
+     "+6.1%",
+     "하"
+    ],
+    [
+     "12/2 22:15 / 08:15",
+     "ADP 민간고용(11월)",
+     "8.0만",
+     "8.6만",
+     "상"
+    ],
+    [
+     "12/3 00:30 / 10:30",
+     "EIA 원유재고(11/28주)",
+     "-",
+     "+111만 배럴",
+     "하"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "💼 AI주 실적",
+   "columns": [
+    "시각(KST / ET)",
+    "종목",
+    "EPS 예상",
+    "매출 예상",
+    "주목 포인트"
+   ],
+   "rows": [
+    [
+     "12/3 06:00 이후 / 12/2 장마감 후(AMC), 콜 07:00 / 17:00",
+     "세일즈포스(CRM) 3Q FY27",
+     "약 $3.45(1개 출처)",
+     "약 $114.6억(1개 출처)",
+     "에이전트포스 수익화, 신규 수주, cRPO(전분기 가이던스 약 +14%), 마진·현금흐름"
+    ],
+    [
+     "12/3 06:00 이후 / 12/2 장마감 후(AMC)",
+     "스노우플레이크(SNOW) 3Q FY27",
+     "$0.60",
+     "$16.5억(+36%)",
+     "제품매출이 가이던스 상단 $15.93억을 넘는지, 제품 총마진 74%(AI 워크로드로 하향), FCF. 옵션시장 예상 변동폭 ±13.6%"
+    ]
+   ]
+  },
+  {
+   "type": "list",
+   "title": "⚠️ 체크포인트",
+   "items": [
+    "ADP(22:15): 금요일 11월 고용보고서(예상 약 9만)의 전초전입니다. 12/8~9 FOMC를 앞두고 금리 기대를 흔들 수 있습니다. 화요일 JOLTS 구인은 773.9만으로 예상(746만)을 웃돌았습니다.",
+    "SNOW: 옵션시장이 ±13% 안팎의 급변을 반영하고 있습니다. AI 워크로드 성장과 총마진 하락 사이의 균형이 핵심입니다.",
+    "CRM: 에이전트포스 매출 기여와 연간 가이던스가 관건입니다. 소프트웨어주의 'AI 수혜냐 피해냐' 논쟁에 영향을 줄 수 있습니다. 전날 장후 실적을 낸 마벨(MRVL)은 시간외에서 약세였습니다.",
+    "다음 일정(범위 밖): 12/3(목) 22:30 KST 신규 실업수당청구(예상 19.5만), 12/4(금) 00:00 KST ISM 서비스업(예상 54.6, 이전 54.5)"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Finviz Economic Calendar (Dec 2026)",
+   "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-01"
+  },
+  {
+   "title": "US Markets Week Ahead: Jobs, ISM Data and the Fed (Univest)",
+   "url": "https://univest.in/blogs/us-markets-week-ahead-30-november-4-december-2026-ism-adp-jobs-report-fed-8-9-december-hike-odds-ist-timings-india-impact"
+  },
+  {
+   "title": "Salesforce Announces Date of Third Quarter Fiscal 2027 Earnings Release and Webcast",
+   "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Date-of-Third-Quarter-Fiscal-2027-Earnings-Release-and-Webcast/default.aspx"
+  },
+  {
+   "title": "When is Salesforce earnings? Today, December 2, after the close",
+   "url": "https://www.nacionale.com/en/articles/when-is-salesforce-earnings-what-time-is-the-webcast-q3-fiscal-2027-december-2"
+  },
+  {
+   "title": "Weekly Earnings Preview: Salesforce, Marvell and Snowflake Put AI Monetization to the Test (Tickeron)",
+   "url": "https://tickeron.com/blogs/weekly-earnings-preview-salesforce-marvell-and-snowflake-put-ai-monetization-to-the-test-50837/"
+  },
+  {
+   "title": "Snowflake (SNOW) Q3 Earnings Preview: What Options Traders and Analysts Expect (TipRanks)",
+   "url": "https://www.tipranks.com/news/snowflake-snow-q3-earnings-preview-heres-what-options-traders-and-analysts-expect"
+  },
+  {
+   "title": "Snowflake Q3 Preview (Benzinga)",
+   "url": "https://www.benzinga.com/trading-ideas/previews/26/12/63757832/snowflake-q3-preview-stock-rallied-after-five-of-last-six-earnings-reports-setup-favors-the-bulls"
+  },
+  {
+   "title": "Snowflake's December 2 Report Must Show Cash Flow (Yahoo Finance)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/snowflake-trades-sales-bill-gurley-134004430.html"
+  }
+ ],
+ "news_up_pct": null,
+ "report": "us_events",
+ "title": "AI 미국주식 실적·경제지표 일정",
+ "date": "2026-12-02",
+ "generated_kst": "2026-12-02T19:40+09:00",
+ "disclaimer": "일정은 변경될 수 있으며 투자 자문이 아닙니다."
+}
