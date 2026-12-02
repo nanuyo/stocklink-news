@@ -1,10 +1,34 @@
 {
- "updated": "2026-12-03T01:00:14+09:00",
+ "updated": "2026-12-03T01:10:10+09:00",
  "items": [
+  {
+   "title": "Amazon, Nvidia, and OpenAI can't stay out of each other's business: Chart",
+   "ko": "아마존, 엔비디아, 오픈에이아이 서로 간섭하지 않으려 해도 안 돼: 차트",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORWtyZ3hsdFdyM2pxenJkYTU2MF9vcWNOV19rOGZaeHVnRHNwa3lWOTFEdjcycWFfY3dUcGt6b3AzNDM0R3diZzVhWkNsdjNoeHVkQUlyWGM5WlR4WkNWNldlV3FZX2dEREdQN010bGhoQ0tNTlA0SUx1WWlGdGxDRktYMHMwM1Y4dU5rYlByRVpodTgyZ0ktQnN4ZWlselFoaTVaV195YXV6WUN0OUJmOHFZdk04bzF2R012NGZJVndQYl9LRmVR?oc=5",
+   "time": "2026-12-03T01:06+09:00"
+  },
+  {
+   "title": "[AWS 리인벤트 2026] 클로드, 고객 데이터센터 안으로",
+   "ko": "",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Bbm9qZ1lpUEVOSFIycHBXWGJ6NWRMS2EwRGpPcU0yUkNzUkNDS29uMkRHdm9tX0xuRGl6UkxIQ0tsbnEzYjZiWDd3eS1KNGRKTFZNMGd6VnhXRnJJMTJ1MlhGODBTclVKT1lYVQ?oc=5",
+   "time": "2026-12-03T01:01+09:00"
+  },
+  {
+   "title": "SpaceX and Anthropic First, OpenAI Next: How IPOs Drain Capital From Bitcoin",
+   "ko": "스페이스X와 앤써픽 먼저, 그 다음 오픈에이아이: IPO가 비트코인 자본에서 자금 유출을 어떻게 초래하는지",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUmMtdXF3UEdTY29vekxjWW05SFRwa2dEblkzbW5oUk5NdmpYaTBJekVoYnhITkVaNWY4NktvQkpCVzhPTU5LWGl1ai1DWmkyLWZUanE5Nk05cVNUQkRkSUJ3YXhRYnVQM2k4TzFSNmhCcjh3QU5hNHg1WEFIUW51S01OWHV4Sm9mXzNjc29ISW1kSVd4OV9zOUVUMTY4NGJRT242cEV5c2xMLUR2R3R6SUhfbnM4TjEzMGsxWlg3OHB5YlpZYmtlRllHQW1MbkZnbHc?oc=5",
+   "time": "2026-12-03T01:00+09:00"
+  },
+  {
+   "title": "오픈AI, 자체 AI 칩 300MW 배치 추진…데이터센터 임차 협상",
+   "ko": "",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPejljNXZNWktBU25QalBHUzF2ckRKY1RFcGV5cG5sVXZlUXE2VU9GLTVvdWQxaldXaWJ3X3B5MXQ1YURLNnZfZmw3T0dDRG9fQ3A4SFZUVmZibzRyNFRHQWZGa1daTmNjU3RYaXRDMWxnbExMS3hDaWI2ZlRvYW1VZ0xIWFIxUlZQ?oc=5",
+   "time": "2026-12-03T01:00+09:00"
+  },
   {
    "title": "Anthropic Hires Max Gagliardi as It Plans Gas-Fired Data Centers",
    "ko": "앤써픽, 맥스 가글리아리 채용하며 가스 발전 데이터 센터 계획 중",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeTJTSTJxc280Z2ZvSm9rS0RBblYzS2NndVYzamQwODJZNjU1NmN0dWVkZ3hsSGp2cE9udVE1SVFlY0dBcmlXblVJeG5sT3JlLTh3RURUS1dNMk9DVHV1UUJNUVVQeGRKTVhHcGRsSUY3eXBEU0tjLXFwbkxSN3hmS3Fn?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQmx5Q2Q4em9FNElfblhyN1hQemNBdkNqWVNNa3RuM0dfbDZRb3FQZnRhT19lMmpMNXVrVENyOVJXalVkRUNQNnVyWmxnMnd5cnhvSWx6Qkd2MnE2TUlSSnNCbkxyeFllcjJKUHBjZjZodHVkcmFHOUxfNldTeTVkVDk4SS00N0k?oc=5",
    "time": "2026-12-03T00:36+09:00"
   },
   {
@@ -140,46 +164,22 @@
    "time": "2026-12-02T22:26+09:00"
   },
   {
+   "title": "Potential Tesla-SpaceX Merger, Anthropic CEO’s Warning and Tidal AI Music Ban | Tech Today",
+   "ko": "테슬라-스페이스X 합병 가능성과 앤써픽 CEO 경고 및 조력 AI 음악 금지 | 오늘의 테크 뉴스",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYmF1dUtwWklCaWJJTkJ3SHRnYTJJQUdDSEJTeXhMeWVQdmxrQWh2TTRWNDBJaC1hSzI2SklnYVhDQkZoSGMwRHhhTHA5X0NCbklKWWtadnhlaVRPZk9rOEhCaGJ3ZjRqYm9KR3UwRmdDb09nYmdKQjVrc0o1OXhCeTNLM0FIa19kcFlkeUNYMlU1bGdVMHo3LWRQR0N2TGJ1NDBlNXp2UjhqZ1FxS01oT21BeFJlQQ?oc=5",
+   "time": "2026-12-02T22:00+09:00"
+  },
+  {
+   "title": "아마존 고무 붐으로 읽는 반도체 공급탄력성",
+   "ko": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBIU0JwOEpwYjl3eDNsYWZMbTFlSXhJUDVNWjlKTzVZb01qYk5yZEJpV0tuZDRwSzZQSFJGOXJWNjZvcDdCNlRnOHl3?oc=5",
+   "time": "2026-12-02T21:43+09:00"
+  },
+  {
    "title": "Broadcom Is Building OpenAI’s Secret Answer to Nvidia So I Can’t Stop Buying",
    "ko": "브로드컴, 오픈에이아이의 엔비디아 대안 비밀 개발 중... 계속 매수할 수밖에 없어",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWXVsM3lzeHJsanlneDFWR1J2WEg5TjBpSFN6RVB6dWFxczhRSFZ2Y3lmdVhCQVVLb1AwYVJ1SnhFTkRCeU1vUEliTzhEVmNjVkV4OGZLNGc4NzV0UkxFZl9kb0haRnJkQ29JM0VweUhubEREbWlXM2xoa2hRLWhJdkFRRmpNT0p6Y1I3NmQ3Sm00NFNGVE1HWEtOOEZTMGs5aUVDN0R6ZU1FcHgwM0U2TGlieWFXeTNkZ1E?oc=5",
    "time": "2026-12-02T21:15+09:00"
-  },
-  {
-   "title": "AWS and OpenAI Offer $50,000 in AI Cybersecurity Credits: Who Qualifies?",
-   "ko": "AWS와 오픈AI가 인공지능 사이버 보안 크레딧으로 5만 달러 제공: 자격 요건은?",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYVA1am1wNnlkWnpwVEd3dmQ3aWJydTdnNGhOaFk3dkNCVGZseTdUVGg2cUVzRTFDZ3E1U19VX3RBZHJuYlk3OEFYSkc4QzBoNVpNMFRJd0l0ZzRqUWpKbmFFdjVlc1IyVmFDVk10NWo4QUstR2JHUnozRlBUV1F3N1J5aEY?oc=5",
-   "time": "2026-12-02T21:06+09:00"
-  },
-  {
-   "title": "ChangXin Memory Technologies Makes Foray into IC Design Investment; ASR Microelectronics' Chip Unit Raises CNY 1 Billion, Valuation Hits CNY 3.5 Billion",
-   "ko": "창신 메모리 기술스, IC 설계 투자 진출; ASR 마이크로일렉트로닉스 칩 부문 CNY 10억 조달, 평가액 CNY 3.5억 돌파",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQbnI5V0dfLUhzS2xFckxxM1AzRjZWS2hYdk5IOUdBTkVOR2NrNVlQdnNVNjFWcEZYWFcyWk96aFIwOXFPUXNCWVJrWXhvbVhSaG5rNHptX3NMN05iRUdUZThvcklNbDhreWNHZTM2LVBhTGNIQ2c?oc=5",
-   "time": "2026-12-02T21:06+09:00"
-  },
-  {
-   "title": "Goldman Raises $6.2 Billion for Fund Holding Anthropic, Revolut",
-   "ko": "골드만 Sachs가 안트로픽과 레브투를 보유한 펀드 자금 조달에 62억 달러 조달",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZHRFc1ZhakN1UkY5S0I1Q3lDcEd0Zm1MUUozMGhQRjJfOFdhUWZSVWxEbklxX0VZQUo4UXlBTkxnWERqR1VrSzE2MmpkRy14akc0MEpWTDBGanNLNmhabWJrV3Bscjh1U1FuUFJ6TVlVODI0X0ZuXzRFd3BhazFQeEFHcG9mOWlqcFNGRTJnTEs3X1BG?oc=5",
-   "time": "2026-12-02T21:00+09:00"
-  },
-  {
-   "title": "Apple’s Fight With OpenAI Could Threaten Its AI Ambitions as Its Rally Pushes Valuation to New Extremes",
-   "ko": "애플의 오픈에이아이와의 갈등이 그의 인공지능 야망을 위협할 수 있으며 주가는 신기록을 세우고 있습니다",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTk40Z3ZEWGpZRk1YbDRMMF9jN2M3cnhIaWhaTGt3MXFfU0szQ3dScmJjNFdmdFExTVhscjJ1RkxhWm5sQ0hCQzJyV1pacjd3cG0zaVJhUmUzVldhdzJCWUZ2RV83UmJjVGh2TzFVRVNyV29hZEVSUlRSclRvTTRPZ2RfOHFISHhoSEFVMF9kazNSR28xUTNoaU9yYzFZOTlZZFlreE1kVFgtU0x4ZzEzVzVmZ1UyQWJyTk1vMjFKemlaMHJLR2JtZUdJMnR3ekRGRTdoVFVFSllaem9XUUVV?oc=5",
-   "time": "2026-12-02T20:52+09:00"
-  },
-  {
-   "title": "CXMT's 32Gb DDR5 will reach 12,800 MT/s",
-   "ko": "CXMT의 32GB DDR5는 12,800 MT/s에 도달할 것입니다.",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVzZtOTYxek81VXNHeUxMa1NrNkVFNU5ZbFJscnJBVlF3UWhrZGczOFVhZUxaQ1RJS3dralczdDZNOXU0THU0R2JEUzBCZjFhVzlPMVNSM0R3TkxVcFhpTzZWcDVpNHZnMk5xU3NNZUlzMG91bGdfalNGTHJpczVDOUl2bWwzby1Ra0pYWGdsUmFFNUl4WlNMTXBndmRFd2NEeFhQSEk2cTdpUQ?oc=5",
-   "time": "2026-12-02T20:36+09:00"
-  },
-  {
-   "title": "CXMT의 32GB DDR5는 12,800 MT/s의 속도를 낼 수 있습니다.",
-   "ko": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR0Flc1VyQWN0V1U2eG16UnlqZTRkbDBOaktyM0QxcE5tSDFWTml4eHJtbVVFOE9NN1ZRamJXM2pkdVhPamo1X3lieXZBZDhtMTBlVTJfNXNaNldSUWRfTGZHTVEyM1NkZndHa2hjekhlZzN6YzVMX0cxVjg2MExtTWQzMVZ5ZlhQZkt2Tkw0UzZOWkFWc0pMWXZKY2RZQWNDbGE5ODRHYjRBZw?oc=5",
-   "time": "2026-12-02T20:36+09:00"
   }
  ]
 }
