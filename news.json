@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:50:05+09:00",
+ "updated": "2026-12-03T08:00:10+09:00",
  "items": [
   {
    "title": "AWS Helps OpenAI and Anthropic Models Run in Private Data Centers",
@@ -54,6 +54,12 @@
    "ko": "일반 목적 버그 오라클 없이 논리적 오류 찾기",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aVWFYbVJrZ3FjcUFkNUNLR2p5aFB1S01TS0NKN1BmN3hJa2NvaDM1WlVWbTg2S0pBVUd1cmw0MUxsQ2tBTUswaWdsZElMU29zN3AxbUVLT1NEWDNNTGgyTlA1OA?oc=5",
    "time": "2026-12-03T05:52+09:00"
+  },
+  {
+   "title": "앤트로픽 상장 첫날 17% 급등…110조원 조달 '역대 최대 IPO' > 시애틀 뉴스/핫이슈",
+   "ko": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB0T05kNEF3ckFPN2duN29LNnFxeUJuYXpUc2VBOVVkS09mcnpjMzBTMTR1Y29tVVBOSGR6bmMyV0ZhdGFVTDQtVGZR?oc=5",
+   "time": "2026-12-03T05:33+09:00"
   },
   {
    "title": "The bottom may have been a day after Anthropic IPO'd: Albion Financial Group CIO",
@@ -174,12 +180,6 @@
    "ko": "에어 프로덕츠, 칩용 가스 프로젝트로 150억 달러 규모 목표 설정 중",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbzd6SWRpU000dE5hb3Z3TFdXZEc1aW1ZZEFkbkJSWDFxN2dJWkpzbDUxOElueG5PejN5MU0yNllDMkFXWUozcWNVVjRlem9mRTg2TS1ZNWFPYTdpUFJJVkJoSjNiYjNYaGlBN3BCZlZpZlZ5ekFtOWlkNmFSdWNaR1VsTzB2TmhyMm10ZzBFaHpFWldTMEpka0xB?oc=5",
    "time": "2026-12-03T03:23+09:00"
-  },
-  {
-   "title": "Princeton and Anthropic study finds AI agent memory can trigger unsafe actions",
-   "ko": "프린스턴과 앤트로픽 연구팀은 인공지능 에이전트의 메모리가 위험한 행동을 유발할 수 있음을 발견했습니다.",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSGJoRy1sRW5GSElYMjlYdFpRVnppb3pObVlVT0daVXBnMG5yUWlxSWM4SmQ3U2JpU3Znb2Q5SFRER2FyQ2VQbW9CQ2MtRmxKdnFvdXdNX1VELUI5WW9oVFItZHZ4MENNWkhLUk55RnhWNzhfMlVKVE85ZGtyMDhIag?oc=5",
-   "time": "2026-12-03T03:02+09:00"
   }
  ]
 }
