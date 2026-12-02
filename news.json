@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T01:40:06+09:00",
+ "updated": "2026-12-03T01:50:07+09:00",
  "items": [
   {
    "title": "Ripple CEO Brad Garlinghouse Predicts Crypto Could Rally After the Anthropic IPO. Here's Why He's Right.",
@@ -68,10 +68,10 @@
    "time": "2026-12-03T00:34+09:00"
   },
   {
-   "title": "If OpenAI Shrinks, “Microsoft’s Screwed,” Warns Ed Zitron. OpenAI Now Projects $45 Billion of Cash Burn",
-   "ko": "오픈에이아가 축소되면 \"마이크로소프트는 큰 타격을 입게 될 것\" 경고, 현재 오픈에이아이는 45억 달러의 현금 소모를 예상하고 있습니다",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNaklkeWI3b004cmpYdndhemFpRGFsUXNxS0ViWFJxOGVKZmE0c2xuVzY5c2ZPSFdtWldPa2MwX0xIZXhvSUEtcXFham9Da1JMV2NGczlCMEpDQTRHS09XSXpLMHlhMGZFUWZQR1FINWJSeUFOcng5b1Fhd2R3aFltSzlPYXp2NEhhenk1aUh3WlJOOXBhWDN4UXZhbFB2ZEZnd21EbUxTRFhTcVBEQjJyd0YtTFB5QnRlRDQ2Nl93OU1Xc0JMWkJic2gxd2hXQmlpY19RVkhSMG02TThRQ05uRWJEWlpiQW9SV21MdUdqVEc2ZENhM0E?oc=5",
-   "time": "2026-12-03T00:25+09:00"
+   "title": "Micron Unveils Industry's First 1-Gamma 64 GB DDR5 CSODIMM and CUDIMM Modules",
+   "ko": "마이크론이 업계 최초의 1-감마 64GB DDR5 CSODIMM 및 CUDIMM 모듈 공개",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTGVLSEdNaV9wVUVqV05BcU53X3ljNlY3b2E0R041VHZScjVESk9wLXd2cVk2ZG9aa0VRMFhHdWpMR2YzS25ZSFVBMGppcjJjSlRvWWxIUzdiLU1pUFhId0ZSTi16N2pSU21FeHZEVW9GZXZXVklMTVRYZElzb0JIQ2diQWZWMkFFZGdmVC1pUy1qbE9EdnItTkNUV3hOTjN0VF9ubW1tMmpmalJiVV9hTi1zVGJQd9IBtgFBVV95cUxQTGVLSEdNaV9wVUVqV05BcU53X3ljNlY3b2E0R041VHZScjVESk9wLXd2cVk2ZG9aa0VRMFhHdWpMR2YzS25ZSFVBMGppcjJjSlRvWWxIUzdiLU1pUFhId0ZSTi16N2pSU21FeHZEVW9GZXZXVklMTVRYZElzb0JIQ2diQWZWMkFFZGdmVC1pUy1qbE9EdnItTkNUV3hOTjN0VF9ubW1tMmpmalJiVV9hTi1zVGJQdw?oc=5",
+   "time": "2026-12-03T00:12+09:00"
   },
   {
    "title": "AWS brings Anthropic's Claude agents to Bedrock in public preview (AMZN:NASDAQ)",
@@ -122,6 +122,12 @@
    "time": "2026-12-02T23:28+09:00"
   },
   {
+   "title": "Broadcom’s OpenAI Chips Are Being Financed “in the High Teens.” Here’s How Much Rides on It",
+   "ko": "브로드컴의 오픈에이아이 칩은 '10대 중반' 수준으로 자금 조달 중입니다. 이것이 얼마나 중요한지 살펴보겠습니다",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaTdMeTN2N0RLR2ZkV2FqWFlkZEdEaWdGNXVTYklnZFBRTzlhNHlUYW1lOThsM3F0VVJvSW4zTUExX0gzU0VKNzM4UGxNUkFoZ2ZqS0huSE9PT25pQnl0Zl9wQUlkNmRVaGN4LVFNWGR6Z0pkUmZkaXBxZ3hHRm5FSWpoSlJDVXgtMzNFYzJrVVhlWTlmMWpWRTBwMkIwQlVrcUE?oc=5",
+   "time": "2026-12-02T23:26+09:00"
+  },
+  {
    "title": "CXMT Begins Mass Production of 32Gb DDR5",
    "ko": "CXMT 대량 생산 시작: 32GB DDR5 메모리 모듈",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qdnVYS25tQTktZDFOZGFUYlp0SlB2aEVIdEliVnJkTWRFYkg2Rkg4OExfdTBtUFFYQmJNYmpEeUU0MGsxSnc2bGd6bGhKNEpKYl9CcmZQVHpVd0wyMzVEdHdZY3FRMnFWd01GTjU2YnlSeUpa?oc=5",
@@ -164,22 +170,16 @@
    "time": "2026-12-02T23:00+09:00"
   },
   {
+   "title": "AWS, 클로드를 고객 데이터센터에 첫 설치…앤트로픽 빗장 푼 열쇠는 니트로 v7",
+   "ko": "",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1NWh5bmgwTDMtT3RBdDR1WnBpSnpDNGp2ODN3aXRWVDBZaE1PM3FFU3dhV0RHNnBUc3BpRllzYU9HQjRlcEg1bUFPZlM1R3FYbHF2NDNn?oc=5",
+   "time": "2026-12-02T23:00+09:00"
+  },
+  {
    "title": "'Dystopian Universe': Valuation Expert Says $2.3 Trillion Anthropic Valuation Defies Reality, Warns AI Ma",
    "ko": "'디스토피아적 우주': 평가 전문가, 앤트로픽의 2조3천억 달러 가치 평가 현실과 맞지 않다고 경고해",
    "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPNjBKZ3plbnlrSTh3RFdCTmZzZC1fRVlQVGtMdHhGMlBRdHN0WXBFeWFpQ0pkenhfMklCNEtUN1p6QmRqZXBYUFd0SVVsLTZ0dWMyVmQzUUVDcEVYTlBUY3o5aHZFaGtUTGJMZ25LX3l3dXZTbjYxdWNhVlozQWpSTlJiZlR0NXNBcWNlVURQLXBlME9DampQM0dPcWRteTdoc3hHV3A1ODZtcXR0cU8wVnRFTHlUTm9KRDNTZk5JcDN4X193Q1BCc0EzRnM5d1luVjhUeFFpR1Z3UWZNQU9VWmVjRVZtbDZ1eF9LNUU0ZE1xV1RSNndWc2R5MkxINGVnZm41SV9lajNxcWNkc0FrV1RjTDYwdUt1TmpCNEdXcF9LLV9adk84U2laXzFiRzdHVURxSDN3?oc=5",
    "time": "2026-12-02T22:40+09:00"
-  },
-  {
-   "title": "OpenAI is reportedly in talks to deploy 300 megawatts of its own AI chips at a Texas data centre backed b",
-   "ko": "오픈에이아이가 텍사스 데이터 센터에 자체 개발 AI 칩 300메가와트 배치 논의 중",
-   "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxNQWFPUEEtSFkzY0lvQmdzdjViVEFEMGJoNmhqMUJDTTRMMXZEQjdCaUlUMjIzR3lMRXduOXh2OFVjWk5JNkpfdGRtY2FlYnltR2syVDZQNFRPczc3QnJsR2FTbmJwVW9USWY2cklYWnZhUzQxR25mXzhvV2tnWHhBWkM2NklncUl3ZGdrLV8zZG12ZXgxUFFxTjM2ZG90UGE0WTFtZlFEQmh2MnZwS1dzc2lsQ2t0cTlSRTBBanJaWFk4SXBHd1RWc3hSNmdxZ2pzVzJyMFdjZDVfSjJsSU40cERldmFOR21MTEJKWDlsLXZBcjhjYTJOSmRsUV9lSW1WeklfY2hyemJnSEo4MUhPdlRVVG1HUjVnc3dYMHhCdzRidnpmUFhYWVZQM3lseTBMOFUweEQ1TnQ3Y3ZPTGtiWW5YRDY3UmphTjJFb2ktcW9sNU1YdnhIOUhvaWs0bnowVEw4dzBKdGdpMGM3NDRLR09TR0lvQWxORkZYOC1GRUZZcXEyVzdzSi03VTZWWURn0gGWA0FVX3lxTE9feE9kNjgtNDFhZGRVNUZQcmVXRW5ZbmNlNUYxUHJqNEc1RllwSW1XNkdoTjd5TFRaRV8tWE10bDNhbTZLRUtGcC14bHg4RzhpcS1idTNCMDJ5LU1aUTZYS3h4UWZuNVZxX2s2WXJOajBUMnJpZ0U0WktiUmV1TVRuNEFtMUI1SktJSm9FNjhHeV9mLWdVbWJRZGlvam9oek5PeVhVS2tPVzlDbGhrWGEyS1k3ZVA4ZzVhSDRnN0JYeGVlaHBrYlF3TkNJdmNZM2U2SUU2ZDlHU3dSUTQwRHlGd1V3RzNZMkdJOGNFUllzYVFkM3d3c1R2VEdXczBvWTlETEozdEN4VHZ2QmdQbGE1OUtFRU5kaFVSeWVyNzRyV0FzZ0NxUEFEUVUtVE5zc2NSd2xQVHBTVHdkcktoTkQtMkNBY2FSTm5OLXp5ZDFONU1ySlcyZkpfelltNUxTbHJqMHBlcjBWd3dpM0FkWV9EN3hyNmR4S1VWMnk1MDB3S3cyS3BEeHlWc0ZMLVFtbFROc19Oemc?oc=5",
-   "time": "2026-12-02T22:40+09:00"
-  },
-  {
-   "title": "Anthropic’s CFO Sold $75 Million of Stock Just 8 Days After the IPO",
-   "ko": "앤트로픽 CFO, IPO 직후 불과 8일 만에 주식 7500만 달러어치 매도",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRmk0MzlXSmRVLTFuQzJHcDh3ZDNkY0V1OEhhTmY5eUZTcnRKLW5nN3VZZmVpQkhrVllhTHJuczVtQ21QY2pYbk5FUmQwZ20waGRPQk4yOVVHTHJ1YzlwSm1CQkR6aVhjSXhuZlE2MDR1dTFpenJkcFBSVmZsVVk5SkswN0VSY09Sb2EyM2NDSUxUcEpnb2U5bkVRYTYzNDRMRlI1T2RtNnhSVDZIWnc?oc=5",
-   "time": "2026-12-02T22:37+09:00"
   }
  ]
 }
