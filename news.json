@@ -1,12 +1,6 @@
 {
- "updated": "2026-12-03T05:50:09+09:00",
+ "updated": "2026-12-03T06:00:07+09:00",
  "items": [
-  {
-   "title": "OpenLegacy Named Finalist for 2026 AWS Partner Award Alongside OpenAI",
-   "ko": "오픈레거시가 2026 AWS 파트너 어워드 최종 후보로 선정되어 오픈에이아이와 함께 지명됨",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMDRjUmRna1pPd2tsXzl6WnAzUUtnQ0pybE8wTks4aE5qdUtpSGh2dkd0SE1BWmM5OVBxVlNhYWp0LV8wVTZjRVpna2J5RnU3VTJpYllaLVFpM0xDMWRid1BjVDBScXdQRnpxOGdnZmdzTnFGRkUxd3J6MGVJbzEyWGI5dEFtLXpoSllsRnJIU0hBZFJUcmZjaEJRLTNLQXVoQ2tKSE5Gaw?oc=5",
-   "time": "2026-12-03T05:39+09:00"
-  },
   {
    "title": "The bottom may have been a day after Anthropic IPO'd: Albion Financial Group CIO",
    "ko": "앤써픽 기업공개(IPO) 다음 날이 저점일 수 있었습니다: 알버크 파이낸셜 그룹 최고투자책임자 발언",
@@ -22,7 +16,7 @@
   {
    "title": "기업 기밀 외부반출 없이 '클로드' 쓴다…AWS·앤트로픽 협력",
    "ko": "",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CbEQzV3habWktNUNPRUczQmRHQWotZTRoakRHRnlTSUJ3MXhBMHNrYkR0V2k0blczcl9BUjZjS2hDU24wTlZSSE10aU1XTk5IWnc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uTmFSVmtUNkIwSm1TeVQ2enpINjY2WkJMX3JmV1VuMW1mTzJEWktmSmZrOVNIVUpUNU5FdzF1RjdrUzMwY3RLQjVTTVFNMHV5ZXZjR1l5d1B6dGvSAWBBVV95cUxPejhGUjhyZWZqOEdJWDVZc1lDVko5ODVYMXYzQU5YdFdGWjNRQ0RHZHoyV1dsREZkYjEwNzVteUVMSkhYUkxTTXA4ZmhpYWY5YVdaajVmcUxhbmVtOWE0dDM?oc=5",
    "time": "2026-12-03T04:46+09:00"
   },
   {
@@ -80,22 +74,10 @@
    "time": "2026-12-03T04:02+09:00"
   },
   {
-   "title": "OpenAI Brings Its Models to Customer Data Centers via AWS",
-   "ko": "오픈에이아이가 모델을 고객 데이터 센터로 확장: AWS를 통해",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaUVRNFMzWVZCbWM0N1JJWjFYRm45VlZaTlJWT0pOaGdSRFZaQURGRWZWRUxoY3FlUkgxWXhvX0RhZXc0SEhrWVFCb0k1MWVNanJ1RmRvZGJvM3JwN2VYQ2VGZzROLURlNktjSXViWV9RVlpZTjNBMkVQekZjcVBWajZ5eThRRjZDekQ3cnNnaEsxVE5tdEE?oc=5",
-   "time": "2026-12-03T03:47+09:00"
-  },
-  {
    "title": "AWS will let you run Claude on-prem so you don't have to trust Anthropic with your data",
    "ko": "AWS가 클라우데를 온프레미스에서 실행할 수 있게 해 주어 데이터 보안을 위해 앤트로픽에 의존하지 않아도 됩니다.",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNM05CazlEanp2WUJRS1hJLUFWbk54WFY3dFI0WUZHc0hFa2JWaDNFVFctZUhxRmw1WWZaMXNvdVNwYzJDWGJwcERWbzZ3Q0E5akJqdnc3LW9rQjlVLTk0ODBvRkF6cDE1QUNLNTVraTZqd0I2VzMyWmtuLUNwdnRFM0tReUJTa2xaNjl2RU5MdXBIenN1dHQ2SkFOSTg2ZFlqTTh1VlAxeVpSRGx4dklVaHk5WEFzVHdvaVdrNGpFaW9fMzVsbl9PcVdfN0x3ZUdLSW9KdXhwdVJiMEk?oc=5",
    "time": "2026-12-03T03:41+09:00"
-  },
-  {
-   "title": "Google unveils Gemini 4 Live and Live Translate, undercutting ElevenLabs and flagship OpenAI voice models by 3x",
-   "ko": "구글, 젬피니 4 라이브와 실시간 번역 기능 공개...일레븐랩스와 오픈에이아이 플래그십 음성 모델 대비 3배 향상된 성능으로 경쟁",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMkl4TzdtS2ViT21YSVpqaXV5UmlJbTFfZ05EaE51WUEyZXdfSU5zRGE4MFJYeGZUSUowMjlhQ0E2ckdmQVFCb1BVdVMyaEJSUnRtUWFhdFBoSHIwR0ktV0VZRjU4ZnJUYWFCdUFYaHNFSHpGSWdzZlljbndPT2tQNmYtdU9seThldlYyc2ZQTE1ic3M5dzI4Yjk0Z0JpNlo3bmNBeUNTUk54LUo5T2hxRnl1bXVmNGtlZUtBaXd5Um95WnpTQTBraG9JQ21UTksxYXVsVTByQ09iWlNhMVE?oc=5",
-   "time": "2026-12-03T03:31+09:00"
   },
   {
    "title": "AWS and Anthropic team up to bring Claude to AWS’ on-prem AI offering",
@@ -104,10 +86,10 @@
    "time": "2026-12-03T03:29+09:00"
   },
   {
-   "title": "Sam Altman Bets on AWS Infrastructure for 2027 AI Growth",
-   "ko": "샘 알트만이 2027년 AI 성장을 위해 AWS 인프라에 베팅하다",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaFNqbFZXMVU3RUxvUS1ER0MxQzRlVFpLZ3MwRV9JOUFiUE9Wb1dweFlvR1VNWTcwT2NZbTFGcmxyMU5OSVFTZ0NxbDdTOWk1Q243ZkthRHlWdndDbllaQmxrTXoxVUpCeEhhc2JpQ0ZjMnByenpkUmNHSlcwbkZiS2lfRFhXajg1TFNwd2l5NVUzbFRBcVJn?oc=5",
-   "time": "2026-12-03T03:12+09:00"
+   "title": "Air Products Eyes $15bn in Chip Gas Projects",
+   "ko": "에어 프로덕츠, 칩용 가스 프로젝트로 150억 달러 규모 목표 설정 중",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbzd6SWRpU000dE5hb3Z3TFdXZEc1aW1ZZEFkbkJSWDFxN2dJWkpzbDUxOElueG5PejN5MU0yNllDMkFXWUozcWNVVjRlem9mRTg2TS1ZNWFPYTdpUFJJVkJoSjNiYjNYaGlBN3BCZlZpZlZ5ekFtOWlkNmFSdWNaR1VsTzB2TmhyMm10ZzBFaHpFWldTMEpka0xB?oc=5",
+   "time": "2026-12-03T03:23+09:00"
   },
   {
    "title": "Princeton and Anthropic study finds AI agent memory can trigger unsafe actions",
@@ -116,22 +98,10 @@
    "time": "2026-12-03T03:02+09:00"
   },
   {
-   "title": "OpenAI's GPT-6.2 Astra Cracks UK's Hardest Cybersecurity Test In Five Hours",
-   "ko": "오픈에이아이의 GPT-6.2 아스트라가 영국 최고 수준 사이버 보안 시험을 5시간 만에 통과했습니다.",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT0JPRHhOaGNWZzVuRmZDSXM2Tzcta1k3aGtQUDlmNWh5UEdQMWVJZlQ3d3laMjNFcjFlb0l0UjhhVC15akUtQktpb0g5elBQNzk5ZG9oWDEwQ2xzRU5CNmtYVjY3N2ZmbU01U2F3VzhYaU4xb1M5c3RXSnVQbDB6bkowbDBEU0NkODBTSmhkNXZBNFZNZnk3UHR5Uno3eU9nc1JXOWlUOFhMdw?oc=5",
-   "time": "2026-12-03T02:28+09:00"
-  },
-  {
    "title": "AWS brings Claude on-premises, racing Microsoft and Google for customers that can't use the cloud",
    "ko": "AWS, 클라우드 사용이 불가능한 고객을 위해 클라우드 없이 클로이든 도입",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcDViMG5LSDZnMndMYzkxX3BWS2t6QXlwVldRWDVzZkdtbDI2TmZCZFZMdWc1dUFDQjFPb0pUUnNHaEI5MEdMeWJoRlJWbnVxV1dRaGhxeE1iY1FISm5YWmdsN3RiUzY1TjBxZmVhQWJrdGZBQklvNGYxNEdNV2dRWWVNbldETkJwaWVQcXRaaFpMM1M5RVR5X0xXTGxkSGxLSUp6cE9mNG1xWHlvZTNGb0NSSEhsUHN0WU5Cd01oMERlRlhO?oc=5",
    "time": "2026-12-03T02:21+09:00"
-  },
-  {
-   "title": "OpenAI spending projected to hit $45B in 2026, sparking sustainability concerns",
-   "ko": "오픈에이아이 지출, 2026년 450억 달러로 예상되며 지속가능성 문제 제기 중",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMVlfc1FURkhxYTNsUDNkaDVaeWhjZkdrdzVKVUpPSGdiSTJvbGxpQmtDdld6VmdkcEVTV0lOZ1VkTE1hY3pZdmg5eVdDUERNbGhiLXp5VFRWekdFS1ptYWd0S1hxWV9mc3Rvb1JIZUVIeDZuWHBvdVVtVFdKVnhWUjRxVllBSnpnenNDMUc3Vi1DRWxScVV4TzhIVlI0dU5IbUpFR2F6NVI?oc=5",
-   "time": "2026-12-03T02:20+09:00"
   },
   {
    "title": "AWS·앤트로픽, 온프레미스 클로드 동맹 확대…소버린 AI 시장 공략",
@@ -152,6 +122,12 @@
    "time": "2026-12-03T02:09+09:00"
   },
   {
+   "title": "Goldman Sachs raises $9.3b for growth fund backing Anthropic",
+   "ko": "골드만 삭스, 성장 펀드를 위해 93억 달러 조달하여 앤트로픽 지원",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOX1cwREhWeTFKa1h6djAxTUVQcmJwUDcySzFuOVd2aHVsZnA4ZEgxSWt0SXhjYkVPOGZQdm9QYTVjaGo4WkNTTjl6TkxsZV95YjFONzlzNUd3b2tDZ25uWFNKZWFsQ0Jsd3F3SWtpdjVNUGdqbTc4ekNVTnJiVHViTDM5Z09INTduaUg2TTM5bUI1eFNfYzIxV1BzOVBJNmw3ZHMwVDJmY2hQb3Z0anlpOV9ocFc1Ml9XMzRhYkxERVIxenlQU19uaklmYzktcUk?oc=5",
+   "time": "2026-12-03T02:00+09:00"
+  },
+  {
    "title": "'클로드' 쓰려 클라우드 갈 필요 없다…AWS, 기업 내부로 AI 영토 확장",
    "ko": "",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5UmdqdnRMMTVqV2U4amxJdkJZV0xjQmtsbU82My1QMWpkWmk5X0pDby14d1ZvZEFNOEUxa24tcW5hNVJkVVhlRzJtcS11SDBfbE1PbHJ3?oc=5",
@@ -170,16 +146,40 @@
    "time": "2026-12-03T01:34+09:00"
   },
   {
-   "title": "Ripple CEO Brad Garlinghouse Predicts Crypto Could Rally After the Anthropic IPO. Here's Why He's Right.",
-   "ko": "리플 최고경영자 브래드 갈링하우스, 앤서니포피아 이후 암호화폐 상승 예측",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMDVpR0kxbzZycHpJaVpPcEczVzJPak5iTlNLTE1Sc0ZyX193MFJWZU9OYXdkUWpZMS1SY0dqS1dxaXRWRFZlazUwX0JTQmNFemlocVlVd3BsZUgtVGhQNV84MmN1WTFWUXpMVlF5SndzTFVndUZMblRGaUF6ZllnXzd1VWNxdWpOM2s0X1hIbG1uNklEYS1iWl9GVm03YTlXYzI0cU0zRWtiM01KTWNpb1lwYU1VY3huRURSVDVjX2dzcUxWUWFRMEs5T1lZQUIycVBnb2NlVXgtakxlN29wT1Z2RFlkZw?oc=5",
-   "time": "2026-12-03T01:20+09:00"
+   "title": "Ripple CEO Garlinghouse predicts crypto rally once Anthropic IPO pressure fades",
+   "ko": "리플 최고경영자 가르링하우스, 앤트로픽 IPO 압력이 사라지면 암호화폐 랠리 예상",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZVVNhdG9lNXk3YTRMbkRFdVVtcGxFaGRwNkRabzI3bkROSnZTUkwtdU5SbG84Z3hkSVIxTDBHdVZ0ZF9SaS1Zd01LNU9sMm11M3JsWkhqS0pwdWQ0UDBhLVpieDh5VDdfQ01OY05FVlh0YlU?oc=5",
+   "time": "2026-12-03T01:31+09:00"
   },
   {
    "title": "Nvidia, Micron, TSMC to gain from SpaceX, Anthropic AI investments",
    "ko": "엔비디아, 마이크론, TSMC가 스페이스X와 앤트로픽 AI 투자로 이익 볼 것으로 예상됨",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQTBTNExjTldTY1ltbjhyOHBfUGE0S1l0UTlPeEMzaTBfZnp1dllSYjhhc0M1b0t0Vk83Rkk2WTdUbUpCRm5JQjUzVjRfNGl0RXpQc1hIa3UtLThMZjU1Y2twSFpLWjVPYzNQeTJmOUoxMGl6bURGMXdHMkdQblF3SGlyaHZtMENrcFFUS3pKSVhhYmRiTUE?oc=5",
    "time": "2026-12-03T01:16+09:00"
+  },
+  {
+   "title": "Not Anthropic. Not SpaceX. The Real Winners of the Artificial Intelligence (AI) IPO Wave Are These 3 Stocks.",
+   "ko": "실제로는 앤트로픽도 스페이스엑스도 아니야. 인공지능(AI) IPO 열풍의 진짜 승자들은 이 세 종목이야.",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORnRNakx1SVgxb0Z6SS10cERzanVRdDBzbnNZa0lCclFBZWdheXFpQm9JZ3pIWEJGdGlsdTUtTmF0YVJzUkQ2bmxBMXUwaVpGR09mM3VCaWUwcjNJdktNWEFDcnR6ZjI4OTlFSEFDWVVfSi1oY1U5RWZrWWtZWVh4UGJGN1VNV2JDXzBHTDJNSGt4RGk0WS1tN3hpMTZTT20yel9ObzFpY0FqU0k0WmpHaEpTUDQ2a25MMHNVT1pZd2U0VVBsYm1hZC1hUFZEdlVsa3o1TW8xcE11OENnUmZB?oc=5",
+   "time": "2026-12-03T01:14+09:00"
+  },
+  {
+   "title": "How are Anthropic shares looking post-IPO?",
+   "ko": "앤써픽 주가 IPO 이후 어떻게 변화했나요?",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMVBMMlZEc1FpUHVOTk1WRHZ0engyN1BjTlVWdjZEZDNlWEdqYmVFb0l4NTZiSk1kaDN3UXl1cFFtcVVCNkFwNnpaX2xXMWdBT1VlcTZTOG9tVmNsR2N0S05qZWR6Y2htZm96Ml91TU5oV09PMU02SmpCSkV3TnExZVVhRENQRGZZUUE?oc=5",
+   "time": "2026-12-03T01:07+09:00"
+  },
+  {
+   "title": "[AWS 리인벤트 2026] 클로드, 고객 데이터센터 안으로",
+   "ko": "",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Bbm9qZ1lpUEVOSFIycHBXWGJ6NWRMS2EwRGpPcU0yUkNzUkNDS29uMkRHdm9tX0xuRGl6UkxIQ0tsbnEzYjZiWDd3eS1KNGRKTFZNMGd6VnhXRnJJMTJ1MlhGODBTclVKT1lYVQ?oc=5",
+   "time": "2026-12-03T01:01+09:00"
+  },
+  {
+   "title": "SpaceX and Anthropic First, OpenAI Next: How IPOs Drain Capital From Bitcoin",
+   "ko": "스페이스X와 앤써픽 먼저, 그 다음 오픈에이아이: IPO가 비트코인 자본에서 자금 유출을 어떻게 초래하는지",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPR19CazB1YWYtZ1h0a1VQWW51bHdHb2MtbWl4VlNyV2ZHTGUtc2tsTlVBRlRnN1NBSWVfbnhFVFFON2JKQ3o2dGJsM3JzQmptNmYwSFRoeUFORGVrSDRMdEg2Vk9IS0ZFQXhfcHdGX29ERUlqWHFqX0FjdzJxQTFwRWVwa3ZQaDJpSW15SVdHQWdCNFNEaW8yV0tUTVRBUGl0ZmJnR3Z3S1JIdTlURVo2VFNOZmh3VEVUVXRycWUzRHhQaVZWbmVTMzZjTDhsUQ?oc=5",
+   "time": "2026-12-03T01:00+09:00"
   }
  ]
 }
