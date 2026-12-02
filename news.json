@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-03T08:10:06+09:00",
+ "updated": "2026-12-03T08:20:05+09:00",
  "items": [
+  {
+   "title": "앤트로픽 클로드, 기업 데이터센터에 두고 쓴다",
+   "ko": "",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE94UkF1MGJyRk5DX3Rpd3k4NGp5Y3dxcFU2ZzNLdzZiTVNxbktLc3h1RjdiNW9HYnI0MWdNN2pCV2ZFRHJqVWhTZUFrUFlMUQ?oc=5",
+   "time": "2026-12-03T08:08+09:00"
+  },
   {
    "title": "AWS Helps OpenAI and Anthropic Models Run in Private Data Centers",
    "ko": "AWS가 오픈AI와 앤트로픽 모델을 사설 데이터 센터에서 실행하는 데 도움 제공",
@@ -38,6 +44,12 @@
    "time": "2026-12-03T06:18+09:00"
   },
   {
+   "title": "[美증시 특징주] 앤트로픽, 나스닥100편입 기대감에 5일째 랠리…반도체 버팀목",
+   "ko": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGV2JCUkFUMHl1VU1fM0RGZENNblFmaUhBZ1ZEaGVWd01VSHVFRUxXTWJEb19YN1h0NXJueEtVLWRqb0N5T3NXRTVrTGY2Q2JrX2N5VWl3YXLSAVhBVV95cUxQRldiQlJBVDB5dVVNXzNERmRDTW5RZmlIQWdWRGhlVndNVUh1RUVMV01iRG9fWDdYdDVybnhLVS1kam9DeU9zV0U1a0xmNkNia19jeVVpd2Fy?oc=5",
+   "time": "2026-12-03T06:09+09:00"
+  },
+  {
    "title": "Anthropic: Historic Growth & A Bullish IPO Setup",
    "ko": "앤써픽: 역사적 성장과 긍정적인 IPO 준비 상황",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZFdlb1lyNkx3dTJBcUFTbTZTY1BEWHVfdnVIbHhmS3FObEU1a3VWMHJwTUo2SEN6MUxwUzN0R3lEYk1IWHI1dmxhYmROUkxFTUpyLXFhZHNoZV9EZGxiS3pHaHNoaXNMeWhlRWdOX0R1X2U5a2RHdm1TMzZHSE4wN2dIeWRjOUkxbjcwM1gyellWbTJyRHRVYlV4UWllR2toYmgw?oc=5",
@@ -48,6 +60,12 @@
    "ko": "앤써픽의 IPO 이후 알 샤프턴 목사, 더 많은 다양성 확보 촉구로 \"자격 갖춘 소수 지분 투자 은행에 의미 있는 기회 제공\" 요구",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQ05ZVlU5OVhJQ3hOX1hxUnZPSzUtMHdCMHZLQTRnaEpDSWgwVEpEbDVpSFdBUlJ4S0NpRG1XemRVdVlTbEZhWm1DV1V0RDJKajhsYnJfMFAyLWcxVGRhQVU0Z19zTktBQkF2TjFxc0ZYMjRQaEQxeFU1NnRGU3dvVUlla2RRSTN1Y0E?oc=5",
    "time": "2026-12-03T06:05+09:00"
+  },
+  {
+   "title": "FT 앤트로픽, 이달 26일 전 IPO 완료 방침…우려에도 강행",
+   "ko": "",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVOEZOdEtQUXdXNVljeWpsSVNDZ0l5UkFPT193Zkh5bk1qa0NheXc0bUhCbkNCekZ6VmZVU05pdVFheGx4N2VUMUJqeXJ4anU4MnpLdjhJa3dvU2pMTDU2WHJRSnoyUmFWMGk4cdIBWEFVX3lxTE9FU1g1czEwMkNocjFQUnlIcXFEWjJiZmYtVFJRODNmclRrdHZBank2dm9iQ2djQ3E0Z0NDb0EwY3R1UEo5VUVQVGhiY1VxSE1NbHhBNl9aNEg?oc=5",
+   "time": "2026-12-03T05:54+09:00"
   },
   {
    "title": "Finding logic bugs without general-purpose bug oracles",
@@ -102,12 +120,6 @@
    "ko": "",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOS2ZUVVZ3TThXZlJDQV90OHNhREtqbGl1a0NjVVAwVTZFVmdRYW93dGxOSzcyNE5rUHFfWi16eGhYR2l3TjJ0OS1IajdoeUNUR0xzZ3dROXpfaFRiUWJRSUxZSXJaakVoMlpacV9MbFUxVGpZaUphYmdpVnowTlUzYUlFYURBdHdYZFd0MnFjRjk?oc=5",
    "time": "2026-12-03T04:32+09:00"
-  },
-  {
-   "title": "AWS and OpenAI expand AI partnership across cybersecurity and infrastructure",
-   "ko": "AWS와 오픈AI가 사이버 보안과 인프라 전반에 걸친 인공지능 파트너십을 확장합니다",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaDlHUjVEZm80SjU2bngtUVBmd3dLaEVfWnc2d2xEdzhBY0w4X3JsZVZmel9tc1IxZEhmcVV5Zm9JRi1vdUw2NEdnR1NzV1lobnFvUE5Vd3RySF9aclJBTGQ5TnRxWXJEaHlZY2tXR3dnM3NiaV9mNlJIbG1vcGc5aFZqbTVZZTQ?oc=5",
-   "time": "2026-12-03T04:30+09:00"
   },
   {
    "title": "Anthropic gives the encryption industry a scare. What investors need to know",
@@ -168,18 +180,6 @@
    "ko": "구글, 젬피니 4 라이브와 실시간 번역 기능 공개...일레븐랩스와 오픈에이아이 플래그십 음성 모델 대비 3배 향상된 성능으로 경쟁",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMkl4TzdtS2ViT21YSVpqaXV5UmlJbTFfZ05EaE51WUEyZXdfSU5zRGE4MFJYeGZUSUowMjlhQ0E2ckdmQVFCb1BVdVMyaEJSUnRtUWFhdFBoSHIwR0ktV0VZRjU4ZnJUYWFCdUFYaHNFSHpGSWdzZlljbndPT2tQNmYtdU9seThldlYyc2ZQTE1ic3M5dzI4Yjk0Z0JpNlo3bmNBeUNTUk54LUo5T2hxRnl1bXVmNGtlZUtBaXd5Um95WnpTQTBraG9JQ21UTksxYXVsVTByQ09iWlNhMVE?oc=5",
    "time": "2026-12-03T03:31+09:00"
-  },
-  {
-   "title": "AWS and Anthropic team up to bring Claude to AWS’ on-prem AI offering",
-   "ko": "AWS와 앤서픽이 협력하여 클로이든을 온프레미스 AI 솔루션에 도입",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTEZTVjBGYllraV93U2szcFRVbXExcTNuZUNCR1l6TXptbE5yMkdOLTBtaEtSSGhJWkduN2I0SVBFVllFTVU4LS1QUnpoZm52c2ktSm5aQS1mek95S1hZOHRqUlZyT19hbExVRzQtLXBOaUJMd1E1dTBBSm1fR1pacEJZRmtVbnhaaUIyN25fcHFidnNqb2hqWGlJY2w0TWhVRElCeW9CMl9ieEZDelVuTVZB?oc=5",
-   "time": "2026-12-03T03:29+09:00"
-  },
-  {
-   "title": "Air Products Eyes $15bn in Chip Gas Projects",
-   "ko": "에어 프로덕츠, 칩용 가스 프로젝트로 150억 달러 규모 목표 설정 중",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbzd6SWRpU000dE5hb3Z3TFdXZEc1aW1ZZEFkbkJSWDFxN2dJWkpzbDUxOElueG5PejN5MU0yNllDMkFXWUozcWNVVjRlem9mRTg2TS1ZNWFPYTdpUFJJVkJoSjNiYjNYaGlBN3BCZlZpZlZ5ekFtOWlkNmFSdWNaR1VsTzB2TmhyMm10ZzBFaHpFWldTMEpka0xB?oc=5",
-   "time": "2026-12-03T03:23+09:00"
   }
  ]
 }
