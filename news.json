@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-03T02:40:05+09:00",
+ "updated": "2026-12-03T02:50:06+09:00",
  "items": [
+  {
+   "title": "OpenAI's GPT-6.2 Astra Cracks UK's Hardest Cybersecurity Test In Five Hours",
+   "ko": "오픈에이아이의 GPT-6.2 아스트라가 영국 최고 수준 사이버 보안 시험을 5시간 만에 통과했습니다.",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT0JPRHhOaGNWZzVuRmZDSXM2Tzcta1k3aGtQUDlmNWh5UEdQMWVJZlQ3d3laMjNFcjFlb0l0UjhhVC15akUtQktpb0g5elBQNzk5ZG9oWDEwQ2xzRU5CNmtYVjY3N2ZmbU01U2F3VzhYaU4xb1M5c3RXSnVQbDB6bkowbDBEU0NkODBTSmhkNXZBNFZNZnk3UHR5Uno3eU9nc1JXOWlUOFhMdw?oc=5",
+   "time": "2026-12-03T02:28+09:00"
+  },
   {
    "title": "AWS brings Claude on-premises, racing Microsoft and Google for customers that can't use the cloud",
    "ko": "AWS, 클라우드 사용이 불가능한 고객을 위해 클라우드 없이 클로이든 도입",
@@ -174,12 +180,6 @@
    "ko": "브로드컴의 오픈에이아이 칩은 '10대 중반' 수준으로 자금 조달 중입니다. 이것이 얼마나 중요한지 살펴보겠습니다",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaTdMeTN2N0RLR2ZkV2FqWFlkZEdEaWdGNXVTYklnZFBRTzlhNHlUYW1lOThsM3F0VVJvSW4zTUExX0gzU0VKNzM4UGxNUkFoZ2ZqS0huSE9PT25pQnl0Zl9wQUlkNmRVaGN4LVFNWGR6Z0pkUmZkaXBxZ3hHRm5FSWpoSlJDVXgtMzNFYzJrVVhlWTlmMWpWRTBwMkIwQlVrcUE?oc=5",
    "time": "2026-12-02T23:26+09:00"
-  },
-  {
-   "title": "CXMT Begins Mass Production of 32Gb DDR5",
-   "ko": "CXMT 대량 생산 시작: 32GB DDR5 메모리 모듈",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qdnVYS25tQTktZDFOZGFUYlp0SlB2aEVIdEliVnJkTWRFYkg2Rkg4OExfdTBtUFFYQmJNYmpEeUU0MGsxSnc2bGd6bGhKNEpKYl9CcmZQVHpVd0wyMzVEdHdZY3FRMnFWd01GTjU2YnlSeUpa?oc=5",
-   "time": "2026-12-02T23:18+09:00"
   }
  ]
 }
