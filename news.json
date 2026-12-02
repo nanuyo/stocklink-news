@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-03T01:50:07+09:00",
+ "updated": "2026-12-03T02:00:14+09:00",
  "items": [
+  {
+   "title": "'클로드' 쓰려 클라우드 갈 필요 없다…AWS, 기업 내부로 AI 영토 확장",
+   "ko": "",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5UmdqdnRMMTVqV2U4amxJdkJZV0xjQmtsbU82My1QMWpkWmk5X0pDby14d1ZvZEFNOEUxa24tcW5hNVJkVVhlRzJtcS11SDBfbE1PbHJ3?oc=5",
+   "time": "2026-12-03T01:50+09:00"
+  },
+  {
+   "title": "AWS will run Anthropic’s Claude on-premises in customers’ data centres",
+   "ko": "AWS는 고객 데이터 센터에서 앤써틱의 클라이드를 온프레미스 운영할 예정입니다.",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1ZDBfWnlYM28wYkxrcTNYb2hORzhvdTNuRXJfaHBSVDlCYlM3VDRMV2VmUXRla3o5dml4cDBqTjRKMXFoQXdLZUtSLUc3ekVRanIxeFYtclk5RHpCNTl0TnB2LVVfVUtDbC02MVpUZ04?oc=5",
+   "time": "2026-12-03T01:42+09:00"
+  },
+  {
+   "title": "Nio’s Operating Loss Widens as Higher Material Costs Squeeze Margins",
+   "ko": "니오, 원자재 비용 상승으로 영업 손실 확대",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc2JKN3gxZGoycFdwWXgtMTUta0RBOGtIclEzbWE4dHdpVXZPOXVQMGRRYjltOVpBZlBoSy01QzZsa2xLcG8tNGFOTGg3V2hpYU9BY3E5d3g2T0xNRVFaVm5KZ1liYzRwemV6MGRHOVJTS1k1WTdpMXJrUkdwQVhkanFxVGZMUFpkNXJFVDNMbko3b2R3TEh4YlR4R3NPRUtRYURZSzNXUUVIVmRveG42Rk1UWjdfVUx1cUpCZlB2RQ?oc=5",
+   "time": "2026-12-03T01:34+09:00"
+  },
   {
    "title": "Ripple CEO Brad Garlinghouse Predicts Crypto Could Rally After the Anthropic IPO. Here's Why He's Right.",
    "ko": "리플 최고경영자 브래드 갈링하우스, 앤서니포피아 이후 암호화폐 상승 예측",
@@ -66,12 +84,6 @@
    "ko": "",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNazhpeGE2UGRzVjNwbUlzcTlBYkJJMDd6ZjVnUTViZmlJbi1UN3dBMjl4QmlKRGlfQVhWUlFjTmEwY29QN00tTkhBaTdiUTlvUDRiV2VrSFJoUU5fOGpuQUV4cTFBaTZiZnF4OWRVSEx3V0RwckFYOTNFOF9KWldxclptSQ?oc=5",
    "time": "2026-12-03T00:34+09:00"
-  },
-  {
-   "title": "Micron Unveils Industry's First 1-Gamma 64 GB DDR5 CSODIMM and CUDIMM Modules",
-   "ko": "마이크론이 업계 최초의 1-감마 64GB DDR5 CSODIMM 및 CUDIMM 모듈 공개",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTGVLSEdNaV9wVUVqV05BcU53X3ljNlY3b2E0R041VHZScjVESk9wLXd2cVk2ZG9aa0VRMFhHdWpMR2YzS25ZSFVBMGppcjJjSlRvWWxIUzdiLU1pUFhId0ZSTi16N2pSU21FeHZEVW9GZXZXVklMTVRYZElzb0JIQ2diQWZWMkFFZGdmVC1pUy1qbE9EdnItTkNUV3hOTjN0VF9ubW1tMmpmalJiVV9hTi1zVGJQd9IBtgFBVV95cUxQTGVLSEdNaV9wVUVqV05BcU53X3ljNlY3b2E0R041VHZScjVESk9wLXd2cVk2ZG9aa0VRMFhHdWpMR2YzS25ZSFVBMGppcjJjSlRvWWxIUzdiLU1pUFhId0ZSTi16N2pSU21FeHZEVW9GZXZXVklMTVRYZElzb0JIQ2diQWZWMkFFZGdmVC1pUy1qbE9EdnItTkNUV3hOTjN0VF9ubW1tMmpmalJiVV9hTi1zVGJQdw?oc=5",
-   "time": "2026-12-03T00:12+09:00"
   },
   {
    "title": "AWS brings Anthropic's Claude agents to Bedrock in public preview (AMZN:NASDAQ)",
@@ -168,18 +180,6 @@
    "ko": "AWS와 앤써픽, 고객 온프레미스 환경에도 최첨단 AI 도입",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRmVKT19QVVBiNkgxWjVqU3Q5QmRuN3BTZGdYWDFUVzAzdVBFTUtiOEJJVXhZTVNPa3Q4MWtfd1JZcTgxUkhRaGQtTjh3WF9iUEpoRWUtRld6dzY0cE83eUtvaFhESzVBMUJNUDZTcTlzQVVGYk44VllwdFg4azdRaXhPb0pCd2JlLVdxdFZoekpOTlgyZ0tfSS1FMDc5ZkxwTThCQURvLU55b0NJc01B?oc=5",
    "time": "2026-12-02T23:00+09:00"
-  },
-  {
-   "title": "AWS, 클로드를 고객 데이터센터에 첫 설치…앤트로픽 빗장 푼 열쇠는 니트로 v7",
-   "ko": "",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1NWh5bmgwTDMtT3RBdDR1WnBpSnpDNGp2ODN3aXRWVDBZaE1PM3FFU3dhV0RHNnBUc3BpRllzYU9HQjRlcEg1bUFPZlM1R3FYbHF2NDNn?oc=5",
-   "time": "2026-12-02T23:00+09:00"
-  },
-  {
-   "title": "'Dystopian Universe': Valuation Expert Says $2.3 Trillion Anthropic Valuation Defies Reality, Warns AI Ma",
-   "ko": "'디스토피아적 우주': 평가 전문가, 앤트로픽의 2조3천억 달러 가치 평가 현실과 맞지 않다고 경고해",
-   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPNjBKZ3plbnlrSTh3RFdCTmZzZC1fRVlQVGtMdHhGMlBRdHN0WXBFeWFpQ0pkenhfMklCNEtUN1p6QmRqZXBYUFd0SVVsLTZ0dWMyVmQzUUVDcEVYTlBUY3o5aHZFaGtUTGJMZ25LX3l3dXZTbjYxdWNhVlozQWpSTlJiZlR0NXNBcWNlVURQLXBlME9DampQM0dPcWRteTdoc3hHV3A1ODZtcXR0cU8wVnRFTHlUTm9KRDNTZk5JcDN4X193Q1BCc0EzRnM5d1luVjhUeFFpR1Z3UWZNQU9VWmVjRVZtbDZ1eF9LNUU0ZE1xV1RSNndWc2R5MkxINGVnZm41SV9lajNxcWNkc0FrV1RjTDYwdUt1TmpCNEdXcF9LLV9adk84U2laXzFiRzdHVURxSDN3?oc=5",
-   "time": "2026-12-02T22:40+09:00"
   }
  ]
 }
