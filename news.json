@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-03T07:00:04+09:00",
+ "updated": "2026-12-03T07:10:09+09:00",
  "items": [
+  {
+   "title": "AWS expands AI strategy with Anthropic models, boosting valuation prospects",
+   "ko": "AWS, 앤트로픽 모델 도입으로 인공지능 전략 확장하며 기업 가치 전망 상승",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYTlxanJsQzRzd1Q2cDYteE5pNkYtUmlqNDU2bTRQU2FUazJmUmxXSU8zRWVWdU1CVU0xZHg3Q3M3Z21pZmFRUVdIUlRDeFNSdGNrZ2M5Zmh0QjdkWXBvVE51Y3JYVGlyV2lXMzB6dE4yQ3VZREZKR3hBSUhGNVplS0wwLUphM2ZJWEdfc3JZZGN5bWlucmdESWk1Zk9RSmZjOTI2RA?oc=5",
+   "time": "2026-12-03T07:00+09:00"
+  },
+  {
+   "title": "Databases and on-prem models: AWS builds out AI strategy with data management, context and Anthropic",
+   "ko": "데이터베이스 및 온프레미스 모델: AWS, 데이터 관리와 컨텍스트 강화를 통한 AI 전략 구축 중",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORUM0N0dKUGtobkp3ZDFsVzVDZlhqS1d0aFF1OTdCeloyb2VHODVHeEx4aUc0N3dCRlRyZVpNVTdpa29tbURzMWl4YW1CbV9UcjB6WGZJN05GTHJ1TzlXRnFjQ1FpWHZXTXZOWUtUR2JuRDlYUzlJMGMwN0RBM29tWldTV3VnU01xVjQtd21ldHhXR2p6dS1rTm9KblZ6aFVwVWxXb09iQWY0THhhRkszSXdSMUJmYVFHMFlka1FXTU15dnVpdTZrandpSGV4Y0Vr?oc=5",
+   "time": "2026-12-03T06:57+09:00"
+  },
+  {
+   "title": "Salesforce announces OpenAI partnership, stock sinks on guidance",
+   "ko": "세일스포크, 오픈에이아이 파트너십 발표로 주가 하락, 가이던스에 대한 우려 증가",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNczl6QmZwclZHM1pvN0lYVGJzNDA2dGdIZ3U1TG16LUFKa1cxNDFkVDI3VGVkSXdWanpOQUJQbE84elBxd0N0TlY4VWk3aV9yYnNrUW1SODhsT2NzXzJVbFB2ZGx3ZkxaT0xGRk94cm1RZU1OTy01V1pwak4tMS1HYjNfdC0wdVZGSjUzcHVaNXM3M1FFMEJ4OFBMX0llVWFTbVl2ZExpS0c5VkFXZWZZ?oc=5",
+   "time": "2026-12-03T06:51+09:00"
+  },
   {
    "title": "Anthropic: Historic Growth & A Bullish IPO Setup",
    "ko": "앤써픽: 역사적 성장과 긍정적인 IPO 준비 상황",
@@ -56,6 +74,12 @@
    "time": "2026-12-03T04:40+09:00"
   },
   {
+   "title": "Anthropic IPO: 3 ETFs That Could Soon Include ANT Stock",
+   "ko": "앤써픽 IPO: 곧 ANT 주식을 포함할 수 있는 3개의 ETF",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN19KT0NaczJ3LWdsb2paV3dsMTA0cEtfc0d4SFNvc0ZDMjEtXzZPNVdpbkN5T21PYUk3eVpBWVVfaVhOTk1WTzRKRlpqaEZxUEktcTdSeXg5QUItd01sSVNQUGxmOUkwUGI0NDl1VVdKRXhtaDhJVURWekV2M2RhZmxxaGc5THFK?oc=5",
+   "time": "2026-12-03T04:37+09:00"
+  },
+  {
    "title": "골드만삭스, 앤트로픽 투자 펀드 62억 달러 조달",
    "ko": "",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOS2ZUVVZ3TThXZlJDQV90OHNhREtqbGl1a0NjVVAwVTZFVmdRYW93dGxOSzcyNE5rUHFfWi16eGhYR2l3TjJ0OS1IajdoeUNUR0xzZ3dROXpfaFRiUWJRSUxZSXJaakVoMlpacV9MbFUxVGpZaUphYmdpVnowTlUzYUlFYURBdHdYZFd0MnFjRjk?oc=5",
@@ -77,12 +101,6 @@
    "title": "AWS and Anthropic bring Claude AI models to on-premises data centers",
    "ko": "AWS와 Anthropic이 클라우데어 AI 모델을 온프레미스 데이터 센터로 가져옵니다",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb3pibHJUaWw1YXV3MjNqSERZZTlWX0pUWWh0MUdoUlNnejNWaEYxd1BKN2tVUVpNZzgzanNIN1RtWUtFZkw2X1lhSzhpZDgxcTgwaExISm93eEtWMDRUUmJ2cncwUEdjRElUVkxMbG1QUUdGQndYWUJMd3BSVjI3ZjlfTWY2blc2NEJsMnN6dWV3cTNpakE?oc=5",
-   "time": "2026-12-03T04:17+09:00"
-  },
-  {
-   "title": "Anthropic IPO: 3 ETFs That Could Soon Include ANT Stock",
-   "ko": "앤써픽 IPO: 곧 ANT 주식을 포함할 수 있는 3개의 ETF",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOEdGbC1Nd1FlejRpd2RfYXdtcHd0NHJEVDlTRmk2MFI0al84TEZMbHFsQzB3R01RUnhpbFh1Wkg3TWROR0k4am0tZ09vcVE0UFNsSDBWM21VTFctT0NWd2psbjJPYVdvZ083eGhneFNlNm43eDIzWHpJM09iTDFhc1NTV19BejJrZGxyeUZXc1Mwd3FhUFVv?oc=5",
    "time": "2026-12-03T04:17+09:00"
   },
   {
@@ -162,24 +180,6 @@
    "ko": "오픈에이아이 지출, 2026년 450억 달러로 예상되며 지속가능성 문제 제기 중",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMVlfc1FURkhxYTNsUDNkaDVaeWhjZkdrdzVKVUpPSGdiSTJvbGxpQmtDdld6VmdkcEVTV0lOZ1VkTE1hY3pZdmg5eVdDUERNbGhiLXp5VFRWekdFS1ptYWd0S1hxWV9mc3Rvb1JIZUVIeDZuWHBvdVVtVFdKVnhWUjRxVllBSnpnenNDMUc3Vi1DRWxScVV4TzhIVlI0dU5IbUpFR2F6NVI?oc=5",
    "time": "2026-12-03T02:20+09:00"
-  },
-  {
-   "title": "AWS·앤트로픽, 온프레미스 클로드 동맹 확대…소버린 AI 시장 공략",
-   "ko": "",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLW9rZnlmbE1QWURpYUVJNVZMcEpESDFiQXV1SVdJdUJrVzdxQWJlLXJGZUJmS3VTSDBSQ09ZTHZwYU14SzlCT0Fzb2tZNk5OaXNLS1JLRmZDeU5hbFE0ZGtOaHNtOVZZQk1xbUtRRDN5VVQ4bVNxUnN0ajN6eC1SYQ?oc=5",
-   "time": "2026-12-03T02:18+09:00"
-  },
-  {
-   "title": "Nasdaq’s Friedman Sees Busy 2027 After Year-End Pause in Wake of Anthropic IPO, Volatility",
-   "ko": "나스닥의 프리드먼은 앤써픽 IPO와 변동성 이후 연말 일시 중단 후 2027년이 활발할 것으로 전망합니다.",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWFNweXZLUEp5dEpjX1oxU19vcHVxLWtjY01kTTZRTy00TlA3UDBWa0xDdkJ4OWZGekVIaFNMMU1ETnlRSTBiLTBlblRVeHVIdFFzblVSV0pxaG9qNml0RG1GM1ZnNXNuQVNBalBYZzY4WUVudlpvd1QybFo5d0hGSXpIRldQWlF3cTdweHFzaGc5S05MNEp1MzlJRjRrWHVoZ1BPOWxKVllmVnZBZk5qSmI0M191VkU1dmZFNg?oc=5",
-   "time": "2026-12-03T02:16+09:00"
-  },
-  {
-   "title": "Goldman Sachs raises $9.3b for growth fund backing Anthropic",
-   "ko": "골드만 삭스, 성장 펀드를 위해 93억 달러 조달하여 앤트로픽 지원",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOX1cwREhWeTFKa1h6djAxTUVQcmJwUDcySzFuOVd2aHVsZnA4ZEgxSWt0SXhjYkVPOGZQdm9QYTVjaGo4WkNTTjl6TkxsZV95YjFONzlzNUd3b2tDZ25uWFNKZWFsQ0Jsd3F3SWtpdjVNUGdqbTc4ekNVTnJiVHViTDM5Z09INTduaUg2TTM5bUI1eFNfYzIxV1BzOVBJNmw3ZHMwVDJmY2hQb3Z0anlpOV9ocFc1Ml9XMzRhYkxERVIxenlQU19uaklmYzktcUk?oc=5",
-   "time": "2026-12-03T02:00+09:00"
   }
  ]
 }
