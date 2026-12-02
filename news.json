@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T06:40:08+09:00",
+ "updated": "2026-12-03T06:50:07+09:00",
  "items": [
   {
    "title": "Anthropic: Historic Growth & A Bullish IPO Setup",
@@ -40,7 +40,7 @@
   {
    "title": "기업 기밀 외부반출 없이 '클로드' 쓴다…AWS·앤트로픽 협력",
    "ko": "",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uTmFSVmtUNkIwSm1TeVQ2enpINjY2WkJMX3JmV1VuMW1mTzJEWktmSmZrOVNIVUpUNU5FdzF1RjdrUzMwY3RLQjVTTVFNMHV5ZXZjR1l5d1B6dGvSAWBBVV95cUxPejhGUjhyZWZqOEdJWDVZc1lDVko5ODVYMXYzQU5YdFdGWjNRQ0RHZHoyV1dsREZkYjEwNzVteUVMSkhYUkxTTXA4ZmhpYWY5YVdaajVmcUxhbmVtOWE0dDM?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96OEZSOHJlZmo4R0lYNVlzWUNWSjk4NVgxdjNBTlh0V0ZaM1FDREdkejJXV2xERmRiMTA3NW15RUxKSFhSTFNNcDhmaGlhZjlhV1pqNWZxTGFuZW05YTR0M9IBYEFVX3lxTE96OEZSOHJlZmo4R0lYNVlzWUNWSjk4NVgxdjNBTlh0V0ZaM1FDREdkejJXV2xERmRiMTA3NW15RUxKSFhSTFNNcDhmaGlhZjlhV1pqNWZxTGFuZW05YTR0Mw?oc=5",
    "time": "2026-12-03T04:46+09:00"
   },
   {
@@ -60,6 +60,12 @@
    "ko": "",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOS2ZUVVZ3TThXZlJDQV90OHNhREtqbGl1a0NjVVAwVTZFVmdRYW93dGxOSzcyNE5rUHFfWi16eGhYR2l3TjJ0OS1IajdoeUNUR0xzZ3dROXpfaFRiUWJRSUxZSXJaakVoMlpacV9MbFUxVGpZaUphYmdpVnowTlUzYUlFYURBdHdYZFd0MnFjRjk?oc=5",
    "time": "2026-12-03T04:32+09:00"
+  },
+  {
+   "title": "AWS and OpenAI expand AI partnership across cybersecurity and infrastructure",
+   "ko": "AWS와 오픈AI가 사이버 보안과 인프라 전반에 걸친 인공지능 파트너십을 확장합니다",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaDlHUjVEZm80SjU2bngtUVBmd3dLaEVfWnc2d2xEdzhBY0w4X3JsZVZmel9tc1IxZEhmcVV5Zm9JRi1vdUw2NEdnR1NzV1lobnFvUE5Vd3RySF9aclJBTGQ5TnRxWXJEaHlZY2tXR3dnM3NiaV9mNlJIbG1vcGc5aFZqbTVZZTQ?oc=5",
+   "time": "2026-12-03T04:30+09:00"
   },
   {
    "title": "Anthropic gives the encryption industry a scare. What investors need to know",
@@ -98,6 +104,12 @@
    "time": "2026-12-03T04:02+09:00"
   },
   {
+   "title": "OpenAI Expects $45B Cash Burn, Amazon’s New AI Chips and Delays at Elon Musk’s Terafab — TITV [Video]",
+   "ko": "오픈에이아이 450억 달러 현금 소모 예상, 아마존의 신규 AI 칩 출시 및 일론 머스크의 테라팩 지연 - TITV [비디오]",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GZmxtLWRZYUhWbUFQd3lfOXZkZ1hJTDd4a1QzYTBnLTJKeGp2Rnp5YVRWMndQYkJySEp3UlgwX0JUZEJCWTdHdzE0NGoxTFlPc2cw?oc=5",
+   "time": "2026-12-03T03:54+09:00"
+  },
+  {
    "title": "OpenAI Brings Its Models to Customer Data Centers via AWS",
    "ko": "오픈에이아이가 모델을 고객 데이터 센터로 확장: AWS를 통해",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaUVRNFMzWVZCbWM0N1JJWjFYRm45VlZaTlJWT0pOaGdSRFZaQURGRWZWRUxoY3FlUkgxWXhvX0RhZXc0SEhrWVFCb0k1MWVNanJ1RmRvZGJvM3JwN2VYQ2VGZzROLURlNktjSXViWV9RVlpZTjNBMkVQekZjcVBWajZ5eThRRjZDekQ3cnNnaEsxVE5tdEE?oc=5",
@@ -134,12 +146,6 @@
    "time": "2026-12-03T03:23+09:00"
   },
   {
-   "title": "Sam Altman Bets on AWS Infrastructure for 2027 AI Growth",
-   "ko": "샘 알트만이 2027년 AI 성장을 위해 AWS 인프라에 베팅하다",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaFNqbFZXMVU3RUxvUS1ER0MxQzRlVFpLZ3MwRV9JOUFiUE9Wb1dweFlvR1VNWTcwT2NZbTFGcmxyMU5OSVFTZ0NxbDdTOWk1Q243ZkthRHlWdndDbllaQmxrTXoxVUpCeEhhc2JpQ0ZjMnByenpkUmNHSlcwbkZiS2lfRFhXajg1TFNwd2l5NVUzbFRBcVJn?oc=5",
-   "time": "2026-12-03T03:12+09:00"
-  },
-  {
    "title": "Princeton and Anthropic study finds AI agent memory can trigger unsafe actions",
    "ko": "프린스턴과 앤트로픽 연구팀은 인공지능 에이전트의 메모리가 위험한 행동을 유발할 수 있음을 발견했습니다.",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSGJoRy1sRW5GSElYMjlYdFpRVnppb3pObVlVT0daVXBnMG5yUWlxSWM4SmQ3U2JpU3Znb2Q5SFRER2FyQ2VQbW9CQ2MtRmxKdnFvdXdNX1VELUI5WW9oVFItZHZ4MENNWkhLUk55RnhWNzhfMlVKVE85ZGtyMDhIag?oc=5",
@@ -174,12 +180,6 @@
    "ko": "나스닥의 프리드먼은 앤써픽 IPO와 변동성 이후 연말 일시 중단 후 2027년이 활발할 것으로 전망합니다.",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWFNweXZLUEp5dEpjX1oxU19vcHVxLWtjY01kTTZRTy00TlA3UDBWa0xDdkJ4OWZGekVIaFNMMU1ETnlRSTBiLTBlblRVeHVIdFFzblVSV0pxaG9qNml0RG1GM1ZnNXNuQVNBalBYZzY4WUVudlpvd1QybFo5d0hGSXpIRldQWlF3cTdweHFzaGc5S05MNEp1MzlJRjRrWHVoZ1BPOWxKVllmVnZBZk5qSmI0M191VkU1dmZFNg?oc=5",
    "time": "2026-12-03T02:16+09:00"
-  },
-  {
-   "title": "'클로드' 쓰려 클라우드 갈 필요 없다…AWS, 기업 내부로 AI 영토 확장",
-   "ko": "",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5UmdqdnRMMTVqV2U4amxJdkJZV0xjQmtsbU82My1QMWpkWmk5X0pDby14d1ZvZEFNOEUxa24tcW5hNVJkVVhlRzJtcS11SDBfbE1PbHJ3?oc=5",
-   "time": "2026-12-03T01:50+09:00"
   }
  ]
 }
