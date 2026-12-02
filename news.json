@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-03T03:30:06+09:00",
+ "updated": "2026-12-03T03:40:09+09:00",
  "items": [
+  {
+   "title": "OpenAI Brings Its Models to Customer Data Centers via AWS",
+   "ko": "오픈에이아이가 모델을 고객 데이터 센터로 확장: AWS를 통해",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaUVRNFMzWVZCbWM0N1JJWjFYRm45VlZaTlJWT0pOaGdSRFZaQURGRWZWRUxoY3FlUkgxWXhvX0RhZXc0SEhrWVFCb0k1MWVNanJ1RmRvZGJvM3JwN2VYQ2VGZzROLURlNktjSXViWV9RVlpZTjNBMkVQekZjcVBWajZ5eThRRjZDekQ3cnNnaEsxVE5tdEE?oc=5",
+   "time": "2026-12-03T03:38+09:00"
+  },
+  {
+   "title": "Google unveils Gemini 4 Live and Live Translate, undercutting ElevenLabs and flagship OpenAI voice models by 3x",
+   "ko": "구글, 젬피니 4 라이브와 실시간 번역 기능 공개...일레븐랩스와 오픈에이아이 플래그십 음성 모델 대비 3배 향상된 성능으로 경쟁",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMkl4TzdtS2ViT21YSVpqaXV5UmlJbTFfZ05EaE51WUEyZXdfSU5zRGE4MFJYeGZUSUowMjlhQ0E2ckdmQVFCb1BVdVMyaEJSUnRtUWFhdFBoSHIwR0ktV0VZRjU4ZnJUYWFCdUFYaHNFSHpGSWdzZlljbndPT2tQNmYtdU9seThldlYyc2ZQTE1ic3M5dzI4Yjk0Z0JpNlo3bmNBeUNTUk54LUo5T2hxRnl1bXVmNGtlZUtBaXd5Um95WnpTQTBraG9JQ21UTksxYXVsVTByQ09iWlNhMVE?oc=5",
+   "time": "2026-12-03T03:31+09:00"
+  },
+  {
+   "title": "AWS and Anthropic team up to bring Claude to AWS’ on-prem AI offering",
+   "ko": "AWS와 앤서픽이 협력하여 클로이든을 온프레미스 AI 솔루션에 도입",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTEZTVjBGYllraV93U2szcFRVbXExcTNuZUNCR1l6TXptbE5yMkdOLTBtaEtSSGhJWkduN2I0SVBFVllFTVU4LS1QUnpoZm52c2ktSm5aQS1mek95S1hZOHRqUlZyT19hbExVRzQtLXBOaUJMd1E1dTBBSm1fR1pacEJZRmtVbnhaaUIyN25fcHFidnNqb2hqWGlJY2w0TWhVRElCeW9CMl9ieEZDelVuTVZB?oc=5",
+   "time": "2026-12-03T03:29+09:00"
+  },
   {
    "title": "Air Products Eyes $15bn in Chip Gas Projects",
    "ko": "에어 프로덕츠, 칩용 가스 프로젝트로 150억 달러 규모 목표 설정 중",
@@ -162,24 +180,6 @@
    "ko": "인공지능 건축가의 과거 긍정적 차별 옹호 발언 재부상 후 IPO 이후",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORjNrby1sWDBZU2tSVkN3dlUya0N4Mnh1b1VISFp1YzJsUG5zMmh6RWRWdkhyZ1B5Q3YyYTdOaHEtQ3kzN0VHNllpWVhfVUlYcmY1blJRMzUzTEhmMURZRGNmTFVtTS1mLWNSOU12Rmcwb1VDYzlyb1JqQUhMSk9fbUF4bXdSTjhxcWVlNHBB?oc=5",
    "time": "2026-12-02T23:58+09:00"
-  },
-  {
-   "title": "Anthropic’s Rapid $500 Billion Rally Shows Leadership Potential",
-   "ko": "앤써픽의 급격한 5000억 달러 상승은 리더십 잠재력을 보여준다",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbk1QaEo0VXBRZENZQnJNVWhxS0VfSVd5amhVWTl2Qmp3ZkRlRXFEWEZQQ3ZGc0s4eHNsWE83UUtoR3d4WFA5ZmlaNG80UWdubFAzQTZMU2N4dFJpOS1DRnFpb3VneWNoY1RUTTZyeXo2U0tyZ0pWSU5FQ19JMnZNc0NLS3ViZVpJNU9EU0xvbWxGT0FwR1FENjR6empFZ2xhbXdUWkgtemVQLXV4Tk1GZV9nYw?oc=5",
-   "time": "2026-12-02T23:55+09:00"
-  },
-  {
-   "title": "CoreWeave Is the Real Loser as OpenAI Is “Struggling to Close” Its $20 Billion Round",
-   "ko": "코어위브는 진짜 패자로, 오픈에이아이의 200억 달러 라운드가 어려움을 겪고 있습니다",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNczJfQlR3SVphWHo1YWRiZVh1b3E2S0xTZ0I1TURzbTNtSUNkOUcxYjZPbWNJOW1LekZXTkJKQmwtNmhSZ3VISEJMRDVvMnZuY1NRUW56WVVJdDJ4eHZjUmNlbnNRa2FFLUdrcFFoZVpWWXFFYWlwMVJiTDAtVUNfdlQ3VmpjNHNsdFI2TEdtbGdTb04wdXhId0dXVWNyNlJoeVRERlkzUF83eFhGRU56RQ?oc=5",
-   "time": "2026-12-02T23:51+09:00"
-  },
-  {
-   "title": "Anthropic architect admits 'unfair' guiding principle as comments resurface on heels of IPO, model delay",
-   "ko": "인류학자 건축가가 '불공정한' 지침 인정하며, IPO와 모델 지연 와중에 논란 재점화",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWHBUeEMwTU1TNHFzbDhPdl9lY0poNGNTYTRYM0dtTFpHQk5wMTdRX0U1N1RoR19fazNzdFpsVnNwUkptSnVsWkk1T3NVc3dsUjA3aldwa1hKUDhPcDg4Mjd0T3p4VTdVdVhMVzRjS0F4ekQwaTF2S2EzOXJxWEVmclM0U1otVnpQRUhGT3N2VEs5NDhjbThvQW5oaDRfSEJzTENqV29SRjlfWjkzSkVxREhJOUZrZE9HaFFHODJMZFM2eUnSAcgBQVVfeXFMUHFIcmRMNlk4ZVBzbWc0eUtvekFZTUF6VjVYMWpjbnRvN1JWS0N5a3J5SFhaX29ZUTFGaWp2WlRwWkxTUUcyY1hadDg1OE9yYjdoRTlFTklUM19CTy0zMW5FRVVNTnFhOEd4YjlQS1FueFB2dmhkTjVyMEhPMi1zLVJyMXZwWkt1UHphM2pBRi1DZEJtZTR6VmF3bXMycGVYWm4zbjFMT3RoTXdYRDVFVnp3bUNfWDVQakFDOHNYSHRZZTktY2ZTblY?oc=5",
-   "time": "2026-12-02T23:40+09:00"
   }
  ]
 }
