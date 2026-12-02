@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-03T03:00:06+09:00",
+ "updated": "2026-12-03T03:10:06+09:00",
  "items": [
+  {
+   "title": "Princeton and Anthropic study finds AI agent memory can trigger unsafe actions",
+   "ko": "프린스턴과 앤트로픽 연구팀은 인공지능 에이전트의 메모리가 위험한 행동을 유발할 수 있음을 발견했습니다.",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSGJoRy1sRW5GSElYMjlYdFpRVnppb3pObVlVT0daVXBnMG5yUWlxSWM4SmQ3U2JpU3Znb2Q5SFRER2FyQ2VQbW9CQ2MtRmxKdnFvdXdNX1VELUI5WW9oVFItZHZ4MENNWkhLUk55RnhWNzhfMlVKVE85ZGtyMDhIag?oc=5",
+   "time": "2026-12-03T03:02+09:00"
+  },
   {
    "title": "OpenAI's GPT-6.2 Astra Cracks UK's Hardest Cybersecurity Test In Five Hours",
    "ko": "오픈에이아이의 GPT-6.2 아스트라가 영국 최고 수준 사이버 보안 시험을 5시간 만에 통과했습니다.",
@@ -118,7 +124,7 @@
   {
    "title": "Anthropic Hires Max Gagliardi as It Plans Gas-Fired Data Centers",
    "ko": "앤써픽, 맥스 가글리아리 채용하며 가스 발전 데이터 센터 계획 중",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeTJTSTJxc280Z2ZvSm9rS0RBblYzS2NndVYzamQwODJZNjU1NmN0dWVkZ3hsSGp2cE9udVE1SVFlY0dBcmlXblVJeG5sT3JlLTh3RURUS1dNMk9DVHV1UUJNUVVQeGRKTVhHcGRsSUY3eXBEU0tjLXFwbkxSN3hmS3Fn?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQmx5Q2Q4em9FNElfblhyN1hQemNBdkNqWVNNa3RuM0dfbDZRb3FQZnRhT19lMmpMNXVrVENyOVJXalVkRUNQNnVyWmxnMnd5cnhvSWx6Qkd2MnE2TUlSSnNCbkxyeFllcjJKUHBjZjZodHVkcmFHOUxfNldTeTVkVDk4SS00N0k?oc=5",
    "time": "2026-12-03T00:36+09:00"
   },
   {
@@ -170,16 +176,10 @@
    "time": "2026-12-02T23:34+09:00"
   },
   {
-   "title": "OpenAI Is Burning $45 Billion This Year, 80% More Than It Planned",
-   "ko": "오픈에이아이 올해 450억 달러 지출 중, 계획 대비 80% 증가",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb2xLbFBrRW12SXJBTzZ0OWpuNkc0MERhanNERFQ0eWM3UW1kckRVMFYwd2JpSGRvcDVFQ2NGY1R3eUM3U2VMWFEyblEzV0lsaXBXV2hyWnplTTFRMjZRckJqTmU4ZDRYb09HcEhWUUhEMWZFTzlLRUNXUm1EMENsdzRuVmZOai0tSGNHb244TTdZSzB0R09uVEpaUGsxeU42bEZRSHNNQTEwQQ?oc=5",
+   "title": "AWS to bring Anthropic’s Claude to customer data centers for the first time",
+   "ko": "AWS가 처음으로 고객 데이터 센터에 앤트로픽의 클라이드를 도입합니다",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Za0Y0Q3ZtR09lYU15Z1BNci1UM0FDV2FGZzFkM0dGLVBxUmY4NEVvTkVhWnNrY3BBWmxpVThMSW1BYXRpeTQ4aE1nN1Y5OTJLVVRIUUhnZlJqRjl2OFZWM0I3cXA1YkdCUi11MFRxek1HWGtSc3ZNMktRYw?oc=5",
    "time": "2026-12-02T23:28+09:00"
-  },
-  {
-   "title": "Broadcom’s OpenAI Chips Are Being Financed “in the High Teens.” Here’s How Much Rides on It",
-   "ko": "브로드컴의 오픈에이아이 칩은 '10대 중반' 수준으로 자금 조달 중입니다. 이것이 얼마나 중요한지 살펴보겠습니다",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaTdMeTN2N0RLR2ZkV2FqWFlkZEdEaWdGNXVTYklnZFBRTzlhNHlUYW1lOThsM3F0VVJvSW4zTUExX0gzU0VKNzM4UGxNUkFoZ2ZqS0huSE9PT25pQnl0Zl9wQUlkNmRVaGN4LVFNWGR6Z0pkUmZkaXBxZ3hHRm5FSWpoSlJDVXgtMzNFYzJrVVhlWTlmMWpWRTBwMkIwQlVrcUE?oc=5",
-   "time": "2026-12-02T23:26+09:00"
   }
  ]
 }
