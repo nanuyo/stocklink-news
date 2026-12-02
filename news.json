@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-03T02:00:14+09:00",
+ "updated": "2026-12-03T02:20:07+09:00",
  "items": [
+  {
+   "title": "Finding logic bugs without general-purpose bug oracles",
+   "ko": "일반 목적 버그 오라클 없이 논리적 오류 찾기",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aVWFYbVJrZ3FjcUFkNUNLR2p5aFB1S01TS0NKN1BmN3hJa2NvaDM1WlVWbTg2S0pBVUd1cmw0MUxsQ2tBTUswaWdsZElMU29zN3AxbUVLT1NEWDNNTGgyTlA1OA?oc=5",
+   "time": "2026-12-03T02:09+09:00"
+  },
+  {
+   "title": "Goldman Sachs raises $9.3b for growth fund backing Anthropic",
+   "ko": "골드만 삭스, 성장 펀드를 위해 93억 달러 조달하여 앤트로픽 지원",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOX1cwREhWeTFKa1h6djAxTUVQcmJwUDcySzFuOVd2aHVsZnA4ZEgxSWt0SXhjYkVPOGZQdm9QYTVjaGo4WkNTTjl6TkxsZV95YjFONzlzNUd3b2tDZ25uWFNKZWFsQ0Jsd3F3SWtpdjVNUGdqbTc4ekNVTnJiVHViTDM5Z09INTduaUg2TTM5bUI1eFNfYzIxV1BzOVBJNmw3ZHMwVDJmY2hQb3Z0anlpOV9ocFc1Ml9XMzRhYkxERVIxenlQU19uaklmYzktcUk?oc=5",
+   "time": "2026-12-03T02:00+09:00"
+  },
   {
    "title": "'클로드' 쓰려 클라우드 갈 필요 없다…AWS, 기업 내부로 AI 영토 확장",
    "ko": "",
@@ -64,7 +76,7 @@
   {
    "title": "SpaceX and Anthropic First, OpenAI Next: How IPOs Drain Capital From Bitcoin",
    "ko": "스페이스X와 앤써픽 먼저, 그 다음 오픈에이아이: IPO가 비트코인 자본에서 자금 유출을 어떻게 초래하는지",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUmMtdXF3UEdTY29vekxjWW05SFRwa2dEblkzbW5oUk5NdmpYaTBJekVoYnhITkVaNWY4NktvQkpCVzhPTU5LWGl1ai1DWmkyLWZUanE5Nk05cVNUQkRkSUJ3YXhRYnVQM2k4TzFSNmhCcjh3QU5hNHg1WEFIUW51S01OWHV4Sm9mXzNjc29ISW1kSVd4OV9zOUVUMTY4NGJRT242cEV5c2xMLUR2R3R6SUhfbnM4TjEzMGsxWlg3OHB5YlpZYmtlRllHQW1MbkZnbHc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPR19CazB1YWYtZ1h0a1VQWW51bHdHb2MtbWl4VlNyV2ZHTGUtc2tsTlVBRlRnN1NBSWVfbnhFVFFON2JKQ3o2dGJsM3JzQmptNmYwSFRoeUFORGVrSDRMdEg2Vk9IS0ZFQXhfcHdGX29ERUlqWHFqX0FjdzJxQTFwRWVwa3ZQaDJpSW15SVdHQWdCNFNEaW8yV0tUTVRBUGl0ZmJnR3Z3S1JIdTlURVo2VFNOZmh3VEVUVXRycWUzRHhQaVZWbmVTMzZjTDhsUQ?oc=5",
    "time": "2026-12-03T01:00+09:00"
   },
   {
@@ -84,6 +96,12 @@
    "ko": "",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNazhpeGE2UGRzVjNwbUlzcTlBYkJJMDd6ZjVnUTViZmlJbi1UN3dBMjl4QmlKRGlfQVhWUlFjTmEwY29QN00tTkhBaTdiUTlvUDRiV2VrSFJoUU5fOGpuQUV4cTFBaTZiZnF4OWRVSEx3V0RwckFYOTNFOF9KWldxclptSQ?oc=5",
    "time": "2026-12-03T00:34+09:00"
+  },
+  {
+   "title": "Micron Unveils Industry's First 1-Gamma 64 GB DDR5 CSODIMM and CUDIMM Modules",
+   "ko": "마이크론이 업계 최초의 1-감마 64GB DDR5 CSODIMM 및 CUDIMM 모듈 공개",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTGVLSEdNaV9wVUVqV05BcU53X3ljNlY3b2E0R041VHZScjVESk9wLXd2cVk2ZG9aa0VRMFhHdWpMR2YzS25ZSFVBMGppcjJjSlRvWWxIUzdiLU1pUFhId0ZSTi16N2pSU21FeHZEVW9GZXZXVklMTVRYZElzb0JIQ2diQWZWMkFFZGdmVC1pUy1qbE9EdnItTkNUV3hOTjN0VF9ubW1tMmpmalJiVV9hTi1zVGJQd9IBtgFBVV95cUxQTGVLSEdNaV9wVUVqV05BcU53X3ljNlY3b2E0R041VHZScjVESk9wLXd2cVk2ZG9aa0VRMFhHdWpMR2YzS25ZSFVBMGppcjJjSlRvWWxIUzdiLU1pUFhId0ZSTi16N2pSU21FeHZEVW9GZXZXVklMTVRYZElzb0JIQ2diQWZWMkFFZGdmVC1pUy1qbE9EdnItTkNUV3hOTjN0VF9ubW1tMmpmalJiVV9hTi1zVGJQdw?oc=5",
+   "time": "2026-12-03T00:12+09:00"
   },
   {
    "title": "AWS brings Anthropic's Claude agents to Bedrock in public preview (AMZN:NASDAQ)",
@@ -134,12 +152,6 @@
    "time": "2026-12-02T23:28+09:00"
   },
   {
-   "title": "Broadcom’s OpenAI Chips Are Being Financed “in the High Teens.” Here’s How Much Rides on It",
-   "ko": "브로드컴의 오픈에이아이 칩은 '10대 중반' 수준으로 자금 조달 중입니다. 이것이 얼마나 중요한지 살펴보겠습니다",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaTdMeTN2N0RLR2ZkV2FqWFlkZEdEaWdGNXVTYklnZFBRTzlhNHlUYW1lOThsM3F0VVJvSW4zTUExX0gzU0VKNzM4UGxNUkFoZ2ZqS0huSE9PT25pQnl0Zl9wQUlkNmRVaGN4LVFNWGR6Z0pkUmZkaXBxZ3hHRm5FSWpoSlJDVXgtMzNFYzJrVVhlWTlmMWpWRTBwMkIwQlVrcUE?oc=5",
-   "time": "2026-12-02T23:26+09:00"
-  },
-  {
    "title": "CXMT Begins Mass Production of 32Gb DDR5",
    "ko": "CXMT 대량 생산 시작: 32GB DDR5 메모리 모듈",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qdnVYS25tQTktZDFOZGFUYlp0SlB2aEVIdEliVnJkTWRFYkg2Rkg4OExfdTBtUFFYQmJNYmpEeUU0MGsxSnc2bGd6bGhKNEpKYl9CcmZQVHpVd0wyMzVEdHdZY3FRMnFWd01GTjU2YnlSeUpa?oc=5",
@@ -167,18 +179,6 @@
    "title": "AWS and Anthropic extend partnership to help even more organizations expand their use of AI",
    "ko": "AWS와 앤써픽, 파트너십 확장을 통해 더 많은 조직들이 AI 활용 확대 지원",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQXRFa2JVZHZidS0tOUdqeDlZVktDSzBTQ2RGOElrbEw1M0hVbzNSWEhDNVlac1diRjBmeTFXODJXaWxEQ2NFd1YtNVlBa3owZlMtTnVIWmQ2NDJPcHgzTXY2R3RPR2tzdG9uTWdMdDNjX2dvNnlXQnR4aDNSQVZqZTFFYUtpd2daTEJ5OA?oc=5",
-   "time": "2026-12-02T23:00+09:00"
-  },
-  {
-   "title": "AWS is making Anthropic Claude available on-premises for the first time",
-   "ko": "AWS가 처음으로 Anthropic의 Claude를 온프레미스 환경에서 이용 가능하게 합니다",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeGREYWJVN05CNUlxR3hhTFkzRVdlU1FYVkZ6QnQ4Zjlpd25VU3RkeXZ0MjRiQjFCTmJrWEpyVy16OUw5Y3M1SW1KbnRGemdBanJMVThZeVR5NGhTal9uUGhMc08tOGR5WUd4RjlVTUFaSjlGWms1SmtTYlprUDdtSGZjTGdaMHdtVXZsNnJYdVJnak42Z1pzNVhnN3pEemEwWlZpM242S1Vkdw?oc=5",
-   "time": "2026-12-02T23:00+09:00"
-  },
-  {
-   "title": "AWS and Anthropic bring frontier AI to customers’ on-premises environments",
-   "ko": "AWS와 앤써픽, 고객 온프레미스 환경에도 최첨단 AI 도입",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRmVKT19QVVBiNkgxWjVqU3Q5QmRuN3BTZGdYWDFUVzAzdVBFTUtiOEJJVXhZTVNPa3Q4MWtfd1JZcTgxUkhRaGQtTjh3WF9iUEpoRWUtRld6dzY0cE83eUtvaFhESzVBMUJNUDZTcTlzQVVGYk44VllwdFg4azdRaXhPb0pCd2JlLVdxdFZoekpOTlgyZ0tfSS1FMDc5ZkxwTThCQURvLU55b0NJc01B?oc=5",
    "time": "2026-12-02T23:00+09:00"
   }
  ]
