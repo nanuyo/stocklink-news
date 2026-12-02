@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T07:30:08+09:00",
+ "updated": "2026-12-03T07:40:05+09:00",
  "items": [
   {
    "title": "AWS Helps OpenAI and Anthropic Models Run in Private Data Centers",
@@ -26,10 +26,28 @@
    "time": "2026-12-03T06:57+09:00"
   },
   {
+   "title": "Salesforce announces OpenAI partnership, stock sinks on guidance",
+   "ko": "세일스포크, 오픈에이아이 파트너십 발표로 주가 하락, 가이던스에 대한 우려 증가",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNczl6QmZwclZHM1pvN0lYVGJzNDA2dGdIZ3U1TG16LUFKa1cxNDFkVDI3VGVkSXdWanpOQUJQbE84elBxd0N0TlY4VWk3aV9yYnNrUW1SODhsT2NzXzJVbFB2ZGx3ZkxaT0xGRk94cm1RZU1OTy01V1pwak4tMS1HYjNfdC0wdVZGSjUzcHVaNXM3M1FFMEJ4OFBMX0llVWFTbVl2ZExpS0c5VkFXZWZZ?oc=5",
+   "time": "2026-12-03T06:51+09:00"
+  },
+  {
    "title": "Anthropic: Historic Growth & A Bullish IPO Setup",
    "ko": "앤써픽: 역사적 성장과 긍정적인 IPO 준비 상황",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ2wxbEhaV2RVMEU5dHp3dmprOXhYcTVMRkRycTljWFhLTEFTeWRrQUpKOVVXZHZpazVMWlhGTkdEalV4djJKOWJYTllBQjBTR2l3U1R0ck1ZdDlrZlEzZ3J4VzlZU0RtSXpEY09ZMGxIMkJ1ZnZYb0hBeml3amNEUUd3Qzh1V09hdVhtSnk3TQ?oc=5",
    "time": "2026-12-03T06:20+09:00"
+  },
+  {
+   "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+   "ko": "오픈에이아이와 세일즈포스 파트너십 확대...세일즈포스 워크플로우 챗지피티 및 도트스로 확장",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tR2FaTHd2QkRXLVRNWTV6MGRXNjQyY0ZCU19oVXNaOERtMThDRVpGZzNvam9KVmRMclIxbm9XYmFYRW4zRUlCY01vMEFmRVJLeGdMdEtTNkFwY2hOaFV0eUd5NkdUOTNCeXp0TTFSaw?oc=5",
+   "time": "2026-12-03T06:18+09:00"
+  },
+  {
+   "title": "[美증시 특징주] 앤트로픽, 나스닥100편입 기대감에 5일째 랠리…반도체 버팀목",
+   "ko": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGV2JCUkFUMHl1VU1fM0RGZENNblFmaUhBZ1ZEaGVWd01VSHVFRUxXTWJEb19YN1h0NXJueEtVLWRqb0N5T3NXRTVrTGY2Q2JrX2N5VWl3YXLSAVhBVV95cUxQRldiQlJBVDB5dVVNXzNERmRDTW5RZmlIQWdWRGhlVndNVUh1RUVMV01iRG9fWDdYdDVybnhLVS1kam9DeU9zV0U1a0xmNkNia19jeVVpd2Fy?oc=5",
+   "time": "2026-12-03T06:09+09:00"
   },
   {
    "title": "Following Anthropic's IPO, Rev. Al Sharpton Calls For More Inclusion To Ensure 'Qualified Minority-Owned Investment Banks Have Meaningful Opportunities'",
@@ -38,22 +56,10 @@
    "time": "2026-12-03T06:05+09:00"
   },
   {
-   "title": "FT 앤트로픽, 이달 26일 전 IPO 완료 방침…우려에도 강행",
-   "ko": "",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVOEZOdEtQUXdXNVljeWpsSVNDZ0l5UkFPT193Zkh5bk1qa0NheXc0bUhCbkNCekZ6VmZVU05pdVFheGx4N2VUMUJqeXJ4anU4MnpLdjhJa3dvU2pMTDU2WHJRSnoyUmFWMGk4cdIBWEFVX3lxTE9FU1g1czEwMkNocjFQUnlIcXFEWjJiZmYtVFJRODNmclRrdHZBank2dm9iQ2djQ3E0Z0NDb0EwY3R1UEo5VUVQVGhiY1VxSE1NbHhBNl9aNEg?oc=5",
-   "time": "2026-12-03T05:54+09:00"
-  },
-  {
    "title": "Finding logic bugs without general-purpose bug oracles",
    "ko": "일반 목적 버그 오라클 없이 논리적 오류 찾기",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aVWFYbVJrZ3FjcUFkNUNLR2p5aFB1S01TS0NKN1BmN3hJa2NvaDM1WlVWbTg2S0pBVUd1cmw0MUxsQ2tBTUswaWdsZElMU29zN3AxbUVLT1NEWDNNTGgyTlA1OA?oc=5",
    "time": "2026-12-03T05:52+09:00"
-  },
-  {
-   "title": "앤트로픽 상장 첫날 17% 급등…110조원 조달 '역대 최대 IPO' > 시애틀 뉴스/핫이슈",
-   "ko": "",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB0T05kNEF3ckFPN2duN29LNnFxeUJuYXpUc2VBOVVkS09mcnpjMzBTMTR1Y29tVVBOSGR6bmMyV0ZhdGFVTDQtVGZR?oc=5",
-   "time": "2026-12-03T05:33+09:00"
   },
   {
    "title": "The bottom may have been a day after Anthropic IPO'd: Albion Financial Group CIO",
@@ -110,6 +116,12 @@
    "time": "2026-12-03T04:23+09:00"
   },
   {
+   "title": "\"앤트로픽, 엔스케일과 60조 규모 AI 클라우드 추가 계약 협상\" > 시애틀 뉴스/핫이슈",
+   "ko": "",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ORF9CSTQ4VFFIaTg1ZUxHYU5nRjFTeWNQc0wwQ282c3g0MlhlNjZsOFRORXRqZ1JXTzBqZTNlakdjYk1iODFpTVJFWkVkRzNKQ2tKeXJFeU1PQ2wwY1pqYkpWY2lmMkJlZmFnYUtTLVk?oc=5",
+   "time": "2026-12-03T04:20+09:00"
+  },
+  {
    "title": "AWS and Anthropic bring Claude AI models to on-premises data centers",
    "ko": "AWS와 Anthropic이 클라우데어 AI 모델을 온프레미스 데이터 센터로 가져옵니다",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb3pibHJUaWw1YXV3MjNqSERZZTlWX0pUWWh0MUdoUlNnejNWaEYxd1BKN2tVUVpNZzgzanNIN1RtWUtFZkw2X1lhSzhpZDgxcTgwaExISm93eEtWMDRUUmJ2cncwUEdjRElUVkxMbG1QUUdGQndYWUJMd3BSVjI3ZjlfTWY2blc2NEJsMnN6dWV3cTNpakE?oc=5",
@@ -128,10 +140,28 @@
    "time": "2026-12-03T04:02+09:00"
   },
   {
+   "title": "OpenAI Brings Its Models to Customer Data Centers via AWS",
+   "ko": "오픈에이아이가 모델을 고객 데이터 센터로 확장: AWS를 통해",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaUVRNFMzWVZCbWM0N1JJWjFYRm45VlZaTlJWT0pOaGdSRFZaQURGRWZWRUxoY3FlUkgxWXhvX0RhZXc0SEhrWVFCb0k1MWVNanJ1RmRvZGJvM3JwN2VYQ2VGZzROLURlNktjSXViWV9RVlpZTjNBMkVQekZjcVBWajZ5eThRRjZDekQ3cnNnaEsxVE5tdEE?oc=5",
+   "time": "2026-12-03T03:47+09:00"
+  },
+  {
+   "title": "AWS Extends OpenAI Alliance into Cybersecurity Realm",
+   "ko": "아마존 웹 서비스, 오픈에이아이 동맹을 사이버 보안 영역으로 확장",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb0VReFUxVi1Gdjg0dVpxeGd5LUo4cHJXWWc1VXpaSkFJSlM1aEQxV0liV01oOG84VF9fX3puRGQ2cEpwQXdVOEdFaWQwdnlRa0JpNHIzQTQwQjYyRld0SGw3R0k3UXA4LWpCWFRtcy01dEhjOTZWcTJGX09yem51OWU3clNNcFk3a0F6a09fTjh1VEE3SHc?oc=5",
+   "time": "2026-12-03T03:45+09:00"
+  },
+  {
    "title": "AWS will let you run Claude on-prem so you don't have to trust Anthropic with your data",
    "ko": "AWS가 클라우데를 온프레미스에서 실행할 수 있게 해 주어 데이터 보안을 위해 앤트로픽에 의존하지 않아도 됩니다.",
    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNM05CazlEanp2WUJRS1hJLUFWbk54WFY3dFI0WUZHc0hFa2JWaDNFVFctZUhxRmw1WWZaMXNvdVNwYzJDWGJwcERWbzZ3Q0E5akJqdnc3LW9rQjlVLTk0ODBvRkF6cDE1QUNLNTVraTZqd0I2VzMyWmtuLUNwdnRFM0tReUJTa2xaNjl2RU5MdXBIenN1dHQ2SkFOSTg2ZFlqTTh1VlAxeVpSRGx4dklVaHk5WEFzVHdvaVdrNGpFaW9fMzVsbl9PcVdfN0x3ZUdLSW9KdXhwdVJiMEk?oc=5",
    "time": "2026-12-03T03:41+09:00"
+  },
+  {
+   "title": "Google unveils Gemini 4 Live and Live Translate, undercutting ElevenLabs and flagship OpenAI voice models by 3x",
+   "ko": "구글, 젬피니 4 라이브와 실시간 번역 기능 공개...일레븐랩스와 오픈에이아이 플래그십 음성 모델 대비 3배 향상된 성능으로 경쟁",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMkl4TzdtS2ViT21YSVpqaXV5UmlJbTFfZ05EaE51WUEyZXdfSU5zRGE4MFJYeGZUSUowMjlhQ0E2ckdmQVFCb1BVdVMyaEJSUnRtUWFhdFBoSHIwR0ktV0VZRjU4ZnJUYWFCdUFYaHNFSHpGSWdzZlljbndPT2tQNmYtdU9seThldlYyc2ZQTE1ic3M5dzI4Yjk0Z0JpNlo3bmNBeUNTUk54LUo5T2hxRnl1bXVmNGtlZUtBaXd5Um95WnpTQTBraG9JQ21UTksxYXVsVTByQ09iWlNhMVE?oc=5",
+   "time": "2026-12-03T03:31+09:00"
   },
   {
    "title": "AWS and Anthropic team up to bring Claude to AWS’ on-prem AI offering",
@@ -150,36 +180,6 @@
    "ko": "프린스턴과 앤트로픽 연구팀은 인공지능 에이전트의 메모리가 위험한 행동을 유발할 수 있음을 발견했습니다.",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSGJoRy1sRW5GSElYMjlYdFpRVnppb3pObVlVT0daVXBnMG5yUWlxSWM4SmQ3U2JpU3Znb2Q5SFRER2FyQ2VQbW9CQ2MtRmxKdnFvdXdNX1VELUI5WW9oVFItZHZ4MENNWkhLUk55RnhWNzhfMlVKVE85ZGtyMDhIag?oc=5",
    "time": "2026-12-03T03:02+09:00"
-  },
-  {
-   "title": "AWS brings Claude on-premises, racing Microsoft and Google for customers that can't use the cloud",
-   "ko": "AWS, 클라우드 사용이 불가능한 고객을 위해 클라우드 없이 클로이든 도입",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcDViMG5LSDZnMndMYzkxX3BWS2t6QXlwVldRWDVzZkdtbDI2TmZCZFZMdWc1dUFDQjFPb0pUUnNHaEI5MEdMeWJoRlJWbnVxV1dRaGhxeE1iY1FISm5YWmdsN3RiUzY1TjBxZmVhQWJrdGZBQklvNGYxNEdNV2dRWWVNbldETkJwaWVQcXRaaFpMM1M5RVR5X0xXTGxkSGxLSUp6cE9mNG1xWHlvZTNGb0NSSEhsUHN0WU5Cd01oMERlRlhO?oc=5",
-   "time": "2026-12-03T02:21+09:00"
-  },
-  {
-   "title": "AWS·앤트로픽, 온프레미스 클로드 동맹 확대…소버린 AI 시장 공략",
-   "ko": "",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLW9rZnlmbE1QWURpYUVJNVZMcEpESDFiQXV1SVdJdUJrVzdxQWJlLXJGZUJmS3VTSDBSQ09ZTHZwYU14SzlCT0Fzb2tZNk5OaXNLS1JLRmZDeU5hbFE0ZGtOaHNtOVZZQk1xbUtRRDN5VVQ4bVNxUnN0ajN6eC1SYQ?oc=5",
-   "time": "2026-12-03T02:18+09:00"
-  },
-  {
-   "title": "Nasdaq’s Friedman Sees Busy 2027 After Year-End Pause in Wake of Anthropic IPO, Volatility",
-   "ko": "나스닥의 프리드먼은 앤써픽 IPO와 변동성 이후 연말 일시 중단 후 2027년이 활발할 것으로 전망합니다.",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWFNweXZLUEp5dEpjX1oxU19vcHVxLWtjY01kTTZRTy00TlA3UDBWa0xDdkJ4OWZGekVIaFNMMU1ETnlRSTBiLTBlblRVeHVIdFFzblVSV0pxaG9qNml0RG1GM1ZnNXNuQVNBalBYZzY4WUVudlpvd1QybFo5d0hGSXpIRldQWlF3cTdweHFzaGc5S05MNEp1MzlJRjRrWHVoZ1BPOWxKVllmVnZBZk5qSmI0M191VkU1dmZFNg?oc=5",
-   "time": "2026-12-03T02:16+09:00"
-  },
-  {
-   "title": "'클로드' 쓰려 클라우드 갈 필요 없다…AWS, 기업 내부로 AI 영토 확장",
-   "ko": "",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5UmdqdnRMMTVqV2U4amxJdkJZV0xjQmtsbU82My1QMWpkWmk5X0pDby14d1ZvZEFNOEUxa24tcW5hNVJkVVhlRzJtcS11SDBfbE1PbHJ3?oc=5",
-   "time": "2026-12-03T01:50+09:00"
-  },
-  {
-   "title": "Nio’s Operating Loss Widens as Higher Material Costs Squeeze Margins",
-   "ko": "니오, 원자재 비용 상승으로 영업 손실 확대",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc2JKN3gxZGoycFdwWXgtMTUta0RBOGtIclEzbWE4dHdpVXZPOXVQMGRRYjltOVpBZlBoSy01QzZsa2xLcG8tNGFOTGg3V2hpYU9BY3E5d3g2T0xNRVFaVm5KZ1liYzRwemV6MGRHOVJTS1k1WTdpMXJrUkdwQVhkanFxVGZMUFpkNXJFVDNMbko3b2R3TEh4YlR4R3NPRUtRYURZSzNXUUVIVmRveG42Rk1UWjdfVUx1cUpCZlB2RQ?oc=5",
-   "time": "2026-12-03T01:34+09:00"
   }
  ]
 }
