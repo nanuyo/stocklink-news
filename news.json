@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-03T04:50:05+09:00",
+ "updated": "2026-12-03T05:00:09+09:00",
  "items": [
+  {
+   "title": "기업 기밀 외부반출 없이 '클로드' 쓴다…AWS·앤트로픽 협력",
+   "ko": "",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uTmFSVmtUNkIwSm1TeVQ2enpINjY2WkJMX3JmV1VuMW1mTzJEWktmSmZrOVNIVUpUNU5FdzF1RjdrUzMwY3RLQjVTTVFNMHV5ZXZjR1l5d1B6dGvSAWBBVV95cUxPejhGUjhyZWZqOEdJWDVZc1lDVko5ODVYMXYzQU5YdFdGWjNRQ0RHZHoyV1dsREZkYjEwNzVteUVMSkhYUkxTTXA4ZmhpYWY5YVdaajVmcUxhbmVtOWE0dDM?oc=5",
+   "time": "2026-12-03T04:46+09:00"
+  },
   {
    "title": "[김대호 인물] 아모데이 남매의 배신? ... 앤트로픽 IPO 주식 대량 매각",
    "ko": "",
@@ -62,6 +68,12 @@
    "time": "2026-12-03T03:47+09:00"
   },
   {
+   "title": "AWS will let you run Claude on-prem so you don't have to trust Anthropic with your data",
+   "ko": "AWS가 클라우데를 온프레미스에서 실행할 수 있게 해 주어 데이터 보안을 위해 앤트로픽에 의존하지 않아도 됩니다.",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNM05CazlEanp2WUJRS1hJLUFWbk54WFY3dFI0WUZHc0hFa2JWaDNFVFctZUhxRmw1WWZaMXNvdVNwYzJDWGJwcERWbzZ3Q0E5akJqdnc3LW9rQjlVLTk0ODBvRkF6cDE1QUNLNTVraTZqd0I2VzMyWmtuLUNwdnRFM0tReUJTa2xaNjl2RU5MdXBIenN1dHQ2SkFOSTg2ZFlqTTh1VlAxeVpSRGx4dklVaHk5WEFzVHdvaVdrNGpFaW9fMzVsbl9PcVdfN0x3ZUdLSW9KdXhwdVJiMEk?oc=5",
+   "time": "2026-12-03T03:41+09:00"
+  },
+  {
    "title": "Google unveils Gemini 4 Live and Live Translate, undercutting ElevenLabs and flagship OpenAI voice models by 3x",
    "ko": "구글, 젬피니 4 라이브와 실시간 번역 기능 공개...일레븐랩스와 오픈에이아이 플래그십 음성 모델 대비 3배 향상된 성능으로 경쟁",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMkl4TzdtS2ViT21YSVpqaXV5UmlJbTFfZ05EaE51WUEyZXdfSU5zRGE4MFJYeGZUSUowMjlhQ0E2ckdmQVFCb1BVdVMyaEJSUnRtUWFhdFBoSHIwR0ktV0VZRjU4ZnJUYWFCdUFYaHNFSHpGSWdzZlljbndPT2tQNmYtdU9seThldlYyc2ZQTE1ic3M5dzI4Yjk0Z0JpNlo3bmNBeUNTUk54LUo5T2hxRnl1bXVmNGtlZUtBaXd5Um95WnpTQTBraG9JQ21UTksxYXVsVTByQ09iWlNhMVE?oc=5",
@@ -78,6 +90,12 @@
    "ko": "에어 프로덕츠, 칩용 가스 프로젝트로 150억 달러 규모 목표 설정 중",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbzd6SWRpU000dE5hb3Z3TFdXZEc1aW1ZZEFkbkJSWDFxN2dJWkpzbDUxOElueG5PejN5MU0yNllDMkFXWUozcWNVVjRlem9mRTg2TS1ZNWFPYTdpUFJJVkJoSjNiYjNYaGlBN3BCZlZpZlZ5ekFtOWlkNmFSdWNaR1VsTzB2TmhyMm10ZzBFaHpFWldTMEpka0xB?oc=5",
    "time": "2026-12-03T03:23+09:00"
+  },
+  {
+   "title": "Sam Altman Bets on AWS Infrastructure for 2027 AI Growth",
+   "ko": "샘 알트만이 2027년 AI 성장을 위해 AWS 인프라에 베팅하다",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaFNqbFZXMVU3RUxvUS1ER0MxQzRlVFpLZ3MwRV9JOUFiUE9Wb1dweFlvR1VNWTcwT2NZbTFGcmxyMU5OSVFTZ0NxbDdTOWk1Q243ZkthRHlWdndDbllaQmxrTXoxVUpCeEhhc2JpQ0ZjMnByenpkUmNHSlcwbkZiS2lfRFhXajg1TFNwd2l5NVUzbFRBcVJn?oc=5",
+   "time": "2026-12-03T03:12+09:00"
   },
   {
    "title": "Princeton and Anthropic study finds AI agent memory can trigger unsafe actions",
@@ -162,24 +180,6 @@
    "ko": "실제로는 앤트로픽도 스페이스엑스도 아니야. 인공지능(AI) IPO 열풍의 진짜 승자들은 이 세 종목이야.",
    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORnRNakx1SVgxb0Z6SS10cERzanVRdDBzbnNZa0lCclFBZWdheXFpQm9JZ3pIWEJGdGlsdTUtTmF0YVJzUkQ2bmxBMXUwaVpGR09mM3VCaWUwcjNJdktNWEFDcnR6ZjI4OTlFSEFDWVVfSi1oY1U5RWZrWWtZWVh4UGJGN1VNV2JDXzBHTDJNSGt4RGk0WS1tN3hpMTZTT20yel9ObzFpY0FqU0k0WmpHaEpTUDQ2a25MMHNVT1pZd2U0VVBsYm1hZC1hUFZEdlVsa3o1TW8xcE11OENnUmZB?oc=5",
    "time": "2026-12-03T01:14+09:00"
-  },
-  {
-   "title": "OpenAI Foundation’s Assets Valued at $167 Billion in Tax Filing",
-   "ko": "오픈에이아이 재단 자산 1670억 달러로 평가된 세금 신고서 공개",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWkFUVkZ1ZVNqd1VYbUt6RXVidHpjVTVQbmpJSi11T1R0VFNCRVVfN1NHNkRXX1FDSlJjdHVOajJkTEZFamdqbHQ2R0g4dmYtY2F2T1lncHk5WS1iVTNKSnRzUFBqRFBRaFBmNGtNYVJxeXpvLTBmaE1zNWZyWjZJUzQySjl0aVpGN0QwdGF4cjk?oc=5",
-   "time": "2026-12-03T01:12+09:00"
-  },
-  {
-   "title": "How are Anthropic shares looking post-IPO?",
-   "ko": "앤써픽 주가 IPO 이후 어떻게 변화했나요?",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMVBMMlZEc1FpUHVOTk1WRHZ0engyN1BjTlVWdjZEZDNlWEdqYmVFb0l4NTZiSk1kaDN3UXl1cFFtcVVCNkFwNnpaX2xXMWdBT1VlcTZTOG9tVmNsR2N0S05qZWR6Y2htZm96Ml91TU5oV09PMU02SmpCSkV3TnExZVVhRENQRGZZUUE?oc=5",
-   "time": "2026-12-03T01:07+09:00"
-  },
-  {
-   "title": "Amazon, Nvidia, and OpenAI can't stay out of each other's business: Chart",
-   "ko": "아마존, 엔비디아, 오픈에이아이 서로 간섭하지 않으려 해도 안 돼: 차트",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORWtyZ3hsdFdyM2pxenJkYTU2MF9vcWNOV19rOGZaeHVnRHNwa3lWOTFEdjcycWFfY3dUcGt6b3AzNDM0R3diZzVhWkNsdjNoeHVkQUlyWGM5WlR4WkNWNldlV3FZX2dEREdQN010bGhoQ0tNTlA0SUx1WWlGdGxDRktYMHMwM1Y4dU5rYlByRVpodTgyZ0ktQnN4ZWlselFoaTVaV195YXV6WUN0OUJmOHFZdk04bzF2R012NGZJVndQYl9LRmVR?oc=5",
-   "time": "2026-12-03T01:06+09:00"
   }
  ]
 }
