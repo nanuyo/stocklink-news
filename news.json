@@ -1,11 +1,17 @@
 {
- "updated": "2026-12-03T03:40:09+09:00",
+ "updated": "2026-12-03T03:50:07+09:00",
  "items": [
   {
    "title": "OpenAI Brings Its Models to Customer Data Centers via AWS",
    "ko": "오픈에이아이가 모델을 고객 데이터 센터로 확장: AWS를 통해",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaUVRNFMzWVZCbWM0N1JJWjFYRm45VlZaTlJWT0pOaGdSRFZaQURGRWZWRUxoY3FlUkgxWXhvX0RhZXc0SEhrWVFCb0k1MWVNanJ1RmRvZGJvM3JwN2VYQ2VGZzROLURlNktjSXViWV9RVlpZTjNBMkVQekZjcVBWajZ5eThRRjZDekQ3cnNnaEsxVE5tdEE?oc=5",
-   "time": "2026-12-03T03:38+09:00"
+   "time": "2026-12-03T03:47+09:00"
+  },
+  {
+   "title": "AWS will let you run Claude on-prem so you don't have to trust Anthropic with your data",
+   "ko": "AWS가 클라우데를 온프레미스에서 실행할 수 있게 해 주어 데이터 보안을 위해 앤트로픽에 의존하지 않아도 됩니다.",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNM05CazlEanp2WUJRS1hJLUFWbk54WFY3dFI0WUZHc0hFa2JWaDNFVFctZUhxRmw1WWZaMXNvdVNwYzJDWGJwcERWbzZ3Q0E5akJqdnc3LW9rQjlVLTk0ODBvRkF6cDE1QUNLNTVraTZqd0I2VzMyWmtuLUNwdnRFM0tReUJTa2xaNjl2RU5MdXBIenN1dHQ2SkFOSTg2ZFlqTTh1VlAxeVpSRGx4dklVaHk5WEFzVHdvaVdrNGpFaW9fMzVsbl9PcVdfN0x3ZUdLSW9KdXhwdVJiMEk?oc=5",
+   "time": "2026-12-03T03:41+09:00"
   },
   {
    "title": "Google unveils Gemini 4 Live and Live Translate, undercutting ElevenLabs and flagship OpenAI voice models by 3x",
@@ -174,12 +180,6 @@
    "ko": "",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HNEZOVHp5Q0paRmYzNWRDUzA4QnF3T1l3YUtjOV9DMDNBOThjR1c3ZDlKUUhuTmIxaDJCelFJWGo3YTJjNWJ3c2djYkVoWVJDQzFFNkVaUEg?oc=5",
    "time": "2026-12-03T00:07+09:00"
-  },
-  {
-   "title": "Anthropic architect’s past defense of positive discrimination resurfaces after IPO",
-   "ko": "인공지능 건축가의 과거 긍정적 차별 옹호 발언 재부상 후 IPO 이후",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORjNrby1sWDBZU2tSVkN3dlUya0N4Mnh1b1VISFp1YzJsUG5zMmh6RWRWdkhyZ1B5Q3YyYTdOaHEtQ3kzN0VHNllpWVhfVUlYcmY1blJRMzUzTEhmMURZRGNmTFVtTS1mLWNSOU12Rmcwb1VDYzlyb1JqQUhMSk9fbUF4bXdSTjhxcWVlNHBB?oc=5",
-   "time": "2026-12-02T23:58+09:00"
   }
  ]
 }
