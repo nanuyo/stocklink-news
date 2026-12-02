@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T06:10:05+09:00",
+ "updated": "2026-12-03T06:20:08+09:00",
  "items": [
   {
    "title": "Finding logic bugs without general-purpose bug oracles",
@@ -22,7 +22,7 @@
   {
    "title": "기업 기밀 외부반출 없이 '클로드' 쓴다…AWS·앤트로픽 협력",
    "ko": "",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96OEZSOHJlZmo4R0lYNVlzWUNWSjk4NVgxdjNBTlh0V0ZaM1FDREdkejJXV2xERmRiMTA3NW15RUxKSFhSTFNNcDhmaGlhZjlhV1pqNWZxTGFuZW05YTR0M9IBYEFVX3lxTE96OEZSOHJlZmo4R0lYNVlzWUNWSjk4NVgxdjNBTlh0V0ZaM1FDREdkejJXV2xERmRiMTA3NW15RUxKSFhSTFNNcDhmaGlhZjlhV1pqNWZxTGFuZW05YTR0Mw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uTmFSVmtUNkIwSm1TeVQ2enpINjY2WkJMX3JmV1VuMW1mTzJEWktmSmZrOVNIVUpUNU5FdzF1RjdrUzMwY3RLQjVTTVFNMHV5ZXZjR1l5d1B6dGvSAWBBVV95cUxPejhGUjhyZWZqOEdJWDVZc1lDVko5ODVYMXYzQU5YdFdGWjNRQ0RHZHoyV1dsREZkYjEwNzVteUVMSkhYUkxTTXA4ZmhpYWY5YVdaajVmcUxhbmVtOWE0dDM?oc=5",
    "time": "2026-12-03T04:46+09:00"
   },
   {
@@ -52,7 +52,7 @@
   {
    "title": "EXCLUSIVE: Anthropic, SpaceX IPOs Coincide with Record Bitcoin ETF Outflows — Analyst Explains Why",
    "ko": "단독: 앤써픽과 스페이스X의 IPO가 기록적인 비트코인 ETF 유출과 맞물리다 — 분석가 해설",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOelNYbUZ4eV9CWnQzc3RNUjFVQlZhalQwQ0lhcnFZTUlkNm5qWFVUMjVGSWI3RnZielVPR0pOWGo5M3dHSm5Ra210Qk9iR0d5TS1EQzlISlhCV3NScE5IR1ZnRTg4WnptYWxhYXJLSjRzMkFyUVVvbnJvZlpLMXdkYm1nbGdkRk8tZGZXRmg3MFVsMmxKR0syS3M4TGhzWEQ0dHNITFZPNVlSQU1fd3FZT0JzV25YN2RHalM4c2lSYVdfX24zN3pkN0hZcGpqOHJ1NVpZLTdpcVVTTWNob3J1OV9LVG9VOVM4M0E?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQX3VfUFUweERYdHUwNW80NHkxMngxcGdhLUk4OXpnMnBOcW9oZzRuVzE5OXdCMW94WkFkaWZoY05kSUwzTXJQRmFJRm83MFJnS0FOUEtqdXVKem5QVDg5RFdvSVh1YlVQLWpxeW1meTVGNnZIdS1abDdmbkNYeHlkSVNPZU5EYUo5cFhYWHN1X0MwX2pFVkExQWVtcUR5VmQwMWxoVnlyRXZ4VFRZTGxnZTh5TnFjQmIxOTVZbjJsdFNEa0xfLTlDYnAwdlF4bkJzQzFpVDVBcEFZUjBENFFjUk9OV21YRE9M?oc=5",
    "time": "2026-12-03T04:23+09:00"
   },
   {
@@ -80,10 +80,22 @@
    "time": "2026-12-03T04:02+09:00"
   },
   {
+   "title": "OpenAI Expects $45B Cash Burn, Amazon’s New AI Chips and Delays at Elon Musk’s Terafab — TITV [Video]",
+   "ko": "오픈에이아이 450억 달러 현금 소모 예상, 아마존의 신규 AI 칩 출시 및 일론 머스크의 테라팩 지연 - TITV [비디오]",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1GZmxtLWRZYUhWbUFQd3lfOXZkZ1hJTDd4a1QzYTBnLTJKeGp2Rnp5YVRWMndQYkJySEp3UlgwX0JUZEJCWTdHdzE0NGoxTFlPc2cw?oc=5",
+   "time": "2026-12-03T03:54+09:00"
+  },
+  {
    "title": "OpenAI Brings Its Models to Customer Data Centers via AWS",
    "ko": "오픈에이아이가 모델을 고객 데이터 센터로 확장: AWS를 통해",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaUVRNFMzWVZCbWM0N1JJWjFYRm45VlZaTlJWT0pOaGdSRFZaQURGRWZWRUxoY3FlUkgxWXhvX0RhZXc0SEhrWVFCb0k1MWVNanJ1RmRvZGJvM3JwN2VYQ2VGZzROLURlNktjSXViWV9RVlpZTjNBMkVQekZjcVBWajZ5eThRRjZDekQ3cnNnaEsxVE5tdEE?oc=5",
    "time": "2026-12-03T03:47+09:00"
+  },
+  {
+   "title": "AWS Extends OpenAI Alliance into Cybersecurity Realm",
+   "ko": "아마존 웹 서비스, 오픈에이아이 동맹을 사이버 보안 영역으로 확장",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb0VReFUxVi1Gdjg0dVpxeGd5LUo4cHJXWWc1VXpaSkFJSlM1aEQxV0liV01oOG84VF9fX3puRGQ2cEpwQXdVOEdFaWQwdnlRa0JpNHIzQTQwQjYyRld0SGw3R0k3UXA4LWpCWFRtcy01dEhjOTZWcTJGX09yem51OWU3clNNcFk3a0F6a09fTjh1VEE3SHc?oc=5",
+   "time": "2026-12-03T03:45+09:00"
   },
   {
    "title": "AWS will let you run Claude on-prem so you don't have to trust Anthropic with your data",
@@ -108,6 +120,12 @@
    "ko": "에어 프로덕츠, 칩용 가스 프로젝트로 150억 달러 규모 목표 설정 중",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbzd6SWRpU000dE5hb3Z3TFdXZEc1aW1ZZEFkbkJSWDFxN2dJWkpzbDUxOElueG5PejN5MU0yNllDMkFXWUozcWNVVjRlem9mRTg2TS1ZNWFPYTdpUFJJVkJoSjNiYjNYaGlBN3BCZlZpZlZ5ekFtOWlkNmFSdWNaR1VsTzB2TmhyMm10ZzBFaHpFWldTMEpka0xB?oc=5",
    "time": "2026-12-03T03:23+09:00"
+  },
+  {
+   "title": "Sam Altman Bets on AWS Infrastructure for 2027 AI Growth",
+   "ko": "샘 알트만이 2027년 AI 성장을 위해 AWS 인프라에 베팅하다",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaFNqbFZXMVU3RUxvUS1ER0MxQzRlVFpLZ3MwRV9JOUFiUE9Wb1dweFlvR1VNWTcwT2NZbTFGcmxyMU5OSVFTZ0NxbDdTOWk1Q243ZkthRHlWdndDbllaQmxrTXoxVUpCeEhhc2JpQ0ZjMnByenpkUmNHSlcwbkZiS2lfRFhXajg1TFNwd2l5NVUzbFRBcVJn?oc=5",
+   "time": "2026-12-03T03:12+09:00"
   },
   {
    "title": "Princeton and Anthropic study finds AI agent memory can trigger unsafe actions",
@@ -162,24 +180,6 @@
    "ko": "니오, 원자재 비용 상승으로 영업 손실 확대",
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc2JKN3gxZGoycFdwWXgtMTUta0RBOGtIclEzbWE4dHdpVXZPOXVQMGRRYjltOVpBZlBoSy01QzZsa2xLcG8tNGFOTGg3V2hpYU9BY3E5d3g2T0xNRVFaVm5KZ1liYzRwemV6MGRHOVJTS1k1WTdpMXJrUkdwQVhkanFxVGZMUFpkNXJFVDNMbko3b2R3TEh4YlR4R3NPRUtRYURZSzNXUUVIVmRveG42Rk1UWjdfVUx1cUpCZlB2RQ?oc=5",
    "time": "2026-12-03T01:34+09:00"
-  },
-  {
-   "title": "Ripple CEO Brad Garlinghouse Predicts Crypto Could Rally After the Anthropic IPO. Here's Why He's Right.",
-   "ko": "리플 최고경영자 브래드 갈링하우스, 앤서니포피아 이후 암호화폐 상승 예측",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMDVpR0kxbzZycHpJaVpPcEczVzJPak5iTlNLTE1Sc0ZyX193MFJWZU9OYXdkUWpZMS1SY0dqS1dxaXRWRFZlazUwX0JTQmNFemlocVlVd3BsZUgtVGhQNV84MmN1WTFWUXpMVlF5SndzTFVndUZMblRGaUF6ZllnXzd1VWNxdWpOM2s0X1hIbG1uNklEYS1iWl9GVm03YTlXYzI0cU0zRWtiM01KTWNpb1lwYU1VY3huRURSVDVjX2dzcUxWUWFRMEs5T1lZQUIycVBnb2NlVXgtakxlN29wT1Z2RFlkZw?oc=5",
-   "time": "2026-12-03T01:20+09:00"
-  },
-  {
-   "title": "Nvidia, Micron, TSMC to gain from SpaceX, Anthropic AI investments",
-   "ko": "엔비디아, 마이크론, TSMC가 스페이스X와 앤트로픽 AI 투자로 이익 볼 것으로 예상됨",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQTBTNExjTldTY1ltbjhyOHBfUGE0S1l0UTlPeEMzaTBfZnp1dllSYjhhc0M1b0t0Vk83Rkk2WTdUbUpCRm5JQjUzVjRfNGl0RXpQc1hIa3UtLThMZjU1Y2twSFpLWjVPYzNQeTJmOUoxMGl6bURGMXdHMkdQblF3SGlyaHZtMENrcFFUS3pKSVhhYmRiTUE?oc=5",
-   "time": "2026-12-03T01:16+09:00"
-  },
-  {
-   "title": "Not Anthropic. Not SpaceX. The Real Winners of the Artificial Intelligence (AI) IPO Wave Are These 3 Stocks.",
-   "ko": "실제로는 앤트로픽도 스페이스엑스도 아니야. 인공지능(AI) IPO 열풍의 진짜 승자들은 이 세 종목이야.",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxORnRNakx1SVgxb0Z6SS10cERzanVRdDBzbnNZa0lCclFBZWdheXFpQm9JZ3pIWEJGdGlsdTUtTmF0YVJzUkQ2bmxBMXUwaVpGR09mM3VCaWUwcjNJdktNWEFDcnR6ZjI4OTlFSEFDWVVfSi1oY1U5RWZrWWtZWVh4UGJGN1VNV2JDXzBHTDJNSGt4RGk0WS1tN3hpMTZTT20yel9ObzFpY0FqU0k0WmpHaEpTUDQ2a25MMHNVT1pZd2U0VVBsYm1hZC1hUFZEdlVsa3o1TW8xcE11OENnUmZB?oc=5",
-   "time": "2026-12-03T01:14+09:00"
   }
  ]
 }
