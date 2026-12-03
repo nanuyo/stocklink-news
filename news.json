@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-03T08:40:07+09:00",
+ "updated": "2026-12-03T09:00:08+09:00",
  "items": [
+  {
+   "title": "Grok Build adds OpenAI’s GPT-6 models to its AI coding agent",
+   "ko": "그록 빌드가 오픈에이아이의 GPT-6 모델을 인공지능 코딩 에이전트에 추가합니다",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZWlEza01FaTV3ODF5RkxJTFh3X1piVUF4M05SNHFYX2gyblFrYXcyNWxmcUcxbF9tTk01WXpyZ2ZIcmJQNHRHLTJvb0ZzM1lOcnBGNUxFZF93X3JkRU1RbW83SnhXZXVpLTBLUWFVeGU?oc=5",
+   "time": "2026-12-03T08:50+09:00"
+  },
+  {
+   "title": "County wants public feedback after terms presented for Softbank, OpenAI data centers",
+   "ko": "군은 소프트뱅크와 오픈에이아이 데이터 센터 관련 조건 제시 후 공공 의견 수렴 예정입니다",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQazZFdmxJOFl3ak9OZGtuWHZFRGhCTlpfV2FxVEF1WTBGYXJpdm5EQjAwSkNRbGRubGZFRkVKWkFrbFVnUmJybWhoSE1CaEx6NFlVQkVVNVMtdzZlNWR0ZFlldkJGdnJrMmVkR0pBSGg5TUNkWFNBMjhoUkdCcC1KdXNrekF0MDVCQjJ3QU9pbTRFNlo2WVZoLXBrNlZSdjRuNEJqVkc5eVhlam1PRTh6bnVpYnFJUmRxaTh0T3FXeUpLemVFU08yVTBSSVpXcWtqV0ZucUsyb0JGMXNpd3Z1TlVnM2czeFVKYncyQ3lOUVpxRUVPdHdFR2Nn?oc=5",
+   "time": "2026-12-03T08:43+09:00"
+  },
   {
    "title": "Anthropic: Compute Costs Will Cannibalize AI Labs (NASDAQ:ANT)",
    "ko": "앤써픽: 컴퓨팅 비용이 AI 연구소를 흡수할 것이다 (나스닥: ANT)",
@@ -122,12 +134,6 @@
    "time": "2026-12-03T04:32+09:00"
   },
   {
-   "title": "AWS and OpenAI expand AI partnership across cybersecurity and infrastructure",
-   "ko": "AWS와 오픈AI가 사이버 보안과 인프라 전반에 걸친 인공지능 파트너십을 확장합니다",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaDlHUjVEZm80SjU2bngtUVBmd3dLaEVfWnc2d2xEdzhBY0w4X3JsZVZmel9tc1IxZEhmcVV5Zm9JRi1vdUw2NEdnR1NzV1lobnFvUE5Vd3RySF9aclJBTGQ5TnRxWXJEaHlZY2tXR3dnM3NiaV9mNlJIbG1vcGc5aFZqbTVZZTQ?oc=5",
-   "time": "2026-12-03T04:30+09:00"
-  },
-  {
    "title": "Anthropic gives the encryption industry a scare. What investors need to know",
    "ko": "앤써픽, 암호화 산업에 경보를 울린다. 투자자들이 알아야 할 사항들",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcGY5Vl9iXy0zcDh1eFp0Q013R1dNTWZOQXB0MnFDOGJkV0tFcUlRNWlDdFlGX0FRU2w3NDZ3M1Y4MlFpcHZlTm45cl82VE41d1VNR3pMQzJ6bzBNbVo1V3hWUktHcFo5dlhIa0R2cU1IajRncTZVYjY5ejQ5ckN1UWtRMjNaUFJC0gGOAUFVX3lxTE8tZDFTQXVPWTFwZDZYZ3Zmbzl2a2lFYXhkQktrZnJZRE45N2tpNFQwZHVickloeU91MGlaT3ROeG80VUdLYllDQ1FFNzlfUWFIWGJGdmxRcFZXdUdGempUZjQyRkx3U0oxYWpfdUNZNXZ6Y0l6UmRxWTBGazVldlZNMENHQmUxUC1za1hNcWc?oc=5",
@@ -174,12 +180,6 @@
    "ko": "아마존 웹 서비스, 오픈에이아이 동맹을 사이버 보안 영역으로 확장",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQb0VReFUxVi1Gdjg0dVpxeGd5LUo4cHJXWWc1VXpaSkFJSlM1aEQxV0liV01oOG84VF9fX3puRGQ2cEpwQXdVOEdFaWQwdnlRa0JpNHIzQTQwQjYyRld0SGw3R0k3UXA4LWpCWFRtcy01dEhjOTZWcTJGX09yem51OWU3clNNcFk3a0F6a09fTjh1VEE3SHc?oc=5",
    "time": "2026-12-03T03:45+09:00"
-  },
-  {
-   "title": "AWS will let you run Claude on-prem so you don't have to trust Anthropic with your data",
-   "ko": "AWS가 클라우데를 온프레미스에서 실행할 수 있게 해 주어 데이터 보안을 위해 앤트로픽에 의존하지 않아도 됩니다.",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNM05CazlEanp2WUJRS1hJLUFWbk54WFY3dFI0WUZHc0hFa2JWaDNFVFctZUhxRmw1WWZaMXNvdVNwYzJDWGJwcERWbzZ3Q0E5akJqdnc3LW9rQjlVLTk0ODBvRkF6cDE1QUNLNTVraTZqd0I2VzMyWmtuLUNwdnRFM0tReUJTa2xaNjl2RU5MdXBIenN1dHQ2SkFOSTg2ZFlqTTh1VlAxeVpSRGx4dklVaHk5WEFzVHdvaVdrNGpFaW9fMzVsbl9PcVdfN0x3ZUdLSW9KdXhwdVJiMEk?oc=5",
-   "time": "2026-12-03T03:41+09:00"
   }
  ]
 }
