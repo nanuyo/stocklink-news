@@ -1,7 +1,7 @@
 {
  "tone": "info",
- "headline": "📅 12/2(수) 실적·지표 — 밤 ADP 고용, 새벽 세일즈포스·스노우플레이크 실적",
- "summary": "오늘 밤 22:15 KST에 11월 ADP 민간고용(예상 8만)이 나옵니다. 내일 새벽 06시 이후에는 세일즈포스(CRM)·스노우플레이크(SNOW)가 실적을 내며 AI 수익화를 시험받습니다. ISM 서비스업은 목요일 10:00 ET(금 00:00 KST)라 이번 범위에서 빠집니다.",
+ "headline": "📅 12/3(목) 실적·지표 — ISM 서비스업·젠슨 황 청문회, 장후 UiPath·DocuSign",
+ "summary": "오늘 밤 핵심은 신규 실업수당청구(22:30)와 ISM 서비스업(자정)입니다. 같은 시각 젠슨 황 엔비디아 CEO의 상원 청문회가 AI주 변수입니다. 핵심 AI 대형주 실적은 없고, 장 마감 후 UiPath·DocuSign·Samsara가 발표합니다.",
  "blocks": [
   {
    "type": "table",
@@ -15,24 +15,45 @@
    ],
    "rows": [
     [
-     "12/2 21:00 / 07:00",
-     "MBA 모기지 신청(11/28주)",
+     "12/3 21:30 / 07:30 (통상 시각, 미확인)",
+     "챌린저 감원(11월, 전년비)",
      "-",
-     "+6.1%",
+     "-71.3%",
      "하"
     ],
     [
-     "12/2 22:15 / 08:15",
-     "ADP 민간고용(11월)",
-     "8.0만",
-     "8.6만",
+     "12/3 22:30 / 08:30",
+     "신규 실업수당청구(11/28 주)",
+     "188K",
+     "189K",
+     "중"
+    ],
+    [
+     "12/3 23:45 / 09:45 (통상 시각, 미확인)",
+     "S&P 서비스업 PMI 확정치(11월)",
+     "-",
+     "54.7",
+     "하"
+    ],
+    [
+     "12/4 00:00 / 10:00",
+     "ISM 서비스업 PMI(11월)",
+     "54.5~54.7",
+     "54.5",
      "상"
     ],
     [
-     "12/3 00:30 / 10:30",
-     "EIA 원유재고(11/28주)",
+     "12/4 00:00 / 10:00",
+     "ISM 서비스업 가격지수(11월)",
      "-",
-     "+111만 배럴",
+     "73.0",
+     "상"
+    ],
+    [
+     "12/4 00:00 / 10:00 (통상 시각, 미확인)",
+     "공장주문(10월)",
+     "-",
+     "+1.8%",
      "하"
     ]
    ]
@@ -49,18 +70,32 @@
    ],
    "rows": [
     [
-     "12/3 06:00 이후 / 12/2 장마감 후(AMC), 콜 07:00 / 17:00",
-     "세일즈포스(CRM) 3Q FY27",
-     "약 $3.45(1개 출처)",
-     "약 $114.6억(1개 출처)",
-     "에이전트포스 수익화, 신규 수주, cRPO(전분기 가이던스 약 +14%), 마진·현금흐름"
+     "12/4 06:00~ / 16:00~ 장후 (컨콜 17:00 ET)",
+     "UiPath (PATH)",
+     "$0.19",
+     "$443M",
+     "에이전틱 AI 자동화 수요·ARR 성장"
     ],
     [
-     "12/3 06:00 이후 / 12/2 장마감 후(AMC)",
-     "스노우플레이크(SNOW) 3Q FY27",
-     "$0.60",
-     "$16.5억(+36%)",
-     "제품매출이 가이던스 상단 $15.93억을 넘는지, 제품 총마진 74%(AI 워크로드로 하향), FCF. 옵션시장 예상 변동폭 ±13.6%"
+     "12/4 06:00~ / 16:00~ 장후",
+     "DocuSign (DOCU)",
+     "$1.18",
+     "$889M",
+     "AI 계약관리(IAM) 확산·가이던스"
+    ],
+    [
+     "12/4 06:00~ / 장후 추정",
+     "Samsara (IOT)",
+     "$0.19",
+     "$515M",
+     "AI 기반 물리 운영 플랫폼 성장률"
+    ],
+    [
+     "참고(기발표, 12/2 장후)",
+     "Salesforce (CRM)",
+     "실적 $4.14 (예상 $3.45)",
+     "실적 $11.63B (예상 $11.46B)",
+     "4분기 가이던스가 예상 하회해 주가 하락. AI 소프트웨어 투자심리에 부담"
     ]
    ]
   },
@@ -68,51 +103,50 @@
    "type": "list",
    "title": "⚠️ 체크포인트",
    "items": [
-    "ADP(22:15): 금요일 11월 고용보고서(예상 약 9만)의 전초전입니다. 12/8~9 FOMC를 앞두고 금리 기대를 흔들 수 있습니다. 화요일 JOLTS 구인은 773.9만으로 예상(746만)을 웃돌았습니다.",
-    "SNOW: 옵션시장이 ±13% 안팎의 급변을 반영하고 있습니다. AI 워크로드 성장과 총마진 하락 사이의 균형이 핵심입니다.",
-    "CRM: 에이전트포스 매출 기여와 연간 가이던스가 관건입니다. 소프트웨어주의 'AI 수혜냐 피해냐' 논쟁에 영향을 줄 수 있습니다. 전날 장후 실적을 낸 마벨(MRVL)은 시간외에서 약세였습니다.",
-    "다음 일정(범위 밖): 12/3(목) 22:30 KST 신규 실업수당청구(예상 19.5만), 12/4(금) 00:00 KST ISM 서비스업(예상 54.6, 이전 54.5)"
+    "젠슨 황 상원 은행위 청문회(12/4 00:00 KST, 10:00 ET로 보도): 수출통제와 칩 대중국 유출 의혹 관련 증언입니다. 발언에 따라 NVDA와 반도체주 변동성이 커질 수 있습니다.",
+    "ISM 서비스업 가격지수(이전 73.0): 연준이 12월 금리 인상을 거의 확정적으로 반영하고 있습니다. 물가 압력이 다시 확인되면 1월 추가 인상 기대가 커져 기술주에 부담이 됩니다.",
+    "유가 급등(브렌트 약 $91, 이란의 호르무즈 공격 재개) 속에 선물이 약세입니다. 다음 일정 미리보기: 12/4(금) 22:30 KST 11월 고용보고서(비농업 예상 9만~9.2만, 이전 16.5만, 실업률 4.1%), 12/5 00:00 KST 미시간대 소비자심리(예상 53.1)."
    ]
   }
  ],
  "sources": [
   {
-   "title": "Finviz Economic Calendar (Dec 2026)",
-   "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-01"
+   "title": "Key economic data to watch the week of Nov 30–Dec 4, 2026",
+   "url": "https://finance.yahoo.com/economy/articles/key-economic-data-watch-week-205118232.html"
   },
   {
-   "title": "US Markets Week Ahead: Jobs, ISM Data and the Fed (Univest)",
-   "url": "https://univest.in/blogs/us-markets-week-ahead-30-november-4-december-2026-ism-adp-jobs-report-fed-8-9-december-hike-odds-ist-timings-india-impact"
+   "title": "Stock market today: futures fall ahead of Nvidia CEO hearing (Dec 3)",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
   },
   {
-   "title": "Salesforce Announces Date of Third Quarter Fiscal 2027 Earnings Release and Webcast",
-   "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Date-of-Third-Quarter-Fiscal-2027-Earnings-Release-and-Webcast/default.aspx"
+   "title": "Jobless claims, services PMI, and ISM data highlight Thursday's economic agenda",
+   "url": "https://in.investing.com/news/stock-market-news/jobless-claims-services-pmi-and-ism-data-highlight-thursdays-economic-agenda-93CH-5735991"
   },
   {
-   "title": "When is Salesforce earnings? Today, December 2, after the close",
-   "url": "https://www.nacionale.com/en/articles/when-is-salesforce-earnings-what-time-is-the-webcast-q3-fiscal-2027-december-2"
+   "title": "These Are the Stocks Reporting Earnings Today (Dec 3, 2026)",
+   "url": "https://www.tipranks.com/news/these-are-the-stocks-reporting-earnings-today-december-3-2026"
   },
   {
-   "title": "Weekly Earnings Preview: Salesforce, Marvell and Snowflake Put AI Monetization to the Test (Tickeron)",
-   "url": "https://tickeron.com/blogs/weekly-earnings-preview-salesforce-marvell-and-snowflake-put-ai-monetization-to-the-test-50837/"
+   "title": "UiPath (PATH) Set to Release Quarterly Earnings on Thursday",
+   "url": "https://www.watchlistnews.com/uipath-path-set-to-release-quarterly-earnings-on-thursday/11329354.html"
   },
   {
-   "title": "Snowflake (SNOW) Q3 Earnings Preview: What Options Traders and Analysts Expect (TipRanks)",
-   "url": "https://www.tipranks.com/news/snowflake-snow-q3-earnings-preview-heres-what-options-traders-and-analysts-expect"
+   "title": "Earnings Calendar - Investing.com",
+   "url": "https://www.investing.com/earnings-calendar"
   },
   {
-   "title": "Snowflake Q3 Preview (Benzinga)",
-   "url": "https://www.benzinga.com/trading-ideas/previews/26/12/63757832/snowflake-q3-preview-stock-rallied-after-five-of-last-six-earnings-reports-setup-favors-the-bulls"
+   "title": "Huang to Testify Dec. 3 at Senate Banking on Export Controls",
+   "url": "https://fourweekmba.com/ai-huang-to-testify-dec-3-at-senate-banking-on-export-controls/"
   },
   {
-   "title": "Snowflake's December 2 Report Must Show Cash Flow (Yahoo Finance)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/snowflake-trades-sales-bill-gurley-134004430.html"
+   "title": "Marvell Announces Conference Call to Review Q3 FY2027 Results",
+   "url": "https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results"
   }
  ],
  "news_up_pct": null,
  "report": "us_events",
  "title": "AI 미국주식 실적·경제지표 일정",
- "date": "2026-12-02",
- "generated_kst": "2026-12-02T19:40+09:00",
+ "date": "2026-12-03",
+ "generated_kst": "2026-12-03T19:40+09:00",
  "disclaimer": "일정은 변경될 수 있으며 투자 자문이 아닙니다."
 }
