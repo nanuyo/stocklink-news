@@ -1,7 +1,7 @@
 {
- "tone": "down",
- "headline": "🌅 [12/2(수) ET] 간밤 미국증시 — 엔비디아 3% 급락에 나스닥 −0.45%, 다우는 7거래일 연속 상승",
- "summary": "엔비디아 칩의 중국 우회 반출 논란으로 반도체주가 하락했고(SOX −2.59%) 나스닥이 0.45% 내렸습니다. 자금이 헬스케어·금융 등 방어주로 옮겨가면서 다우는 0.63% 올라 7거래일째 상승했습니다.",
+ "tone": "up",
+ "headline": "🌅 [12/3(목)] 간밤 미국증시 — 반도체 급등에 나스닥 상승, 다우는 7일 연속 상승 마감",
+ "summary": "나스닥은 0.34% 올랐고 다우는 0.20% 내리며 지수가 엇갈렸습니다. 필라델피아 반도체지수가 3.9% 급등했지만 대형 기술주는 약세였고, NSA의 양자내성 암호 전환 권고에 보안주는 오르고 비트코인은 급락했습니다.",
  "blocks": [
   {
    "type": "table",
@@ -14,33 +14,33 @@
    "rows": [
     [
      "다우",
-     "51,257.32",
-     "+0.63%"
+     "51,156.87",
+     "-0.20%"
     ],
     [
      "S&P 500",
-     "7,401.26",
-     "−0.04%"
+     "7,405.98",
+     "+0.06%"
     ],
     [
      "나스닥 종합",
-     "24,689.01",
-     "−0.45%"
+     "24,773.02",
+     "+0.34%"
     ],
     [
      "러셀 2000",
-     "2,781.24",
-     "+0.55%"
+     "약 2,779",
+     "-0.09%"
     ],
     [
      "필라델피아 반도체(SOX)",
-     "9,626.80",
-     "−2.59%"
+     "약 10,002",
+     "+3.90%"
     ],
     [
      "VIX",
-     "18.21",
-     "−5.45%"
+     "18.60",
+     "+1.2% (출처마다 다름)"
     ]
    ]
   },
@@ -55,38 +55,38 @@
    "rows": [
     [
      "미 국채 10년물",
-     "약 5.08%",
-     "+약 2bp"
+     "5.076%",
+     "+0.8bp"
     ],
     [
      "미 국채 2년물",
-     "약 4.85%",
-     "+약 1.7bp (장중 기준)"
+     "4.858%",
+     "-0.6bp"
     ],
     [
      "달러인덱스",
-     "약 104.7~104.8",
-     "강세, 19개월 고점 보도"
+     "105 안팎",
+     "강세, 장중 연중 최고 105.10"
     ],
     [
      "원/달러(야간)",
      "확인 불가",
-     "—"
+     "-"
     ],
     [
      "WTI(1월물)",
-     "$86.99",
-     "+약 0.7%"
+     "$84.36",
+     "-$2.63 (-3.0%)"
     ],
     [
      "금",
-     "약 $3,600대 초중반",
-     "출처마다 엇갈림"
+     "약 $3,766",
+     "+2.4%"
     ],
     [
      "비트코인",
-     "약 $60,000",
-     "−약 1.8% (장중)"
+     "약 $53,800",
+     "약 -9% (장중 -11%, 2년 최저 수준)"
     ]
    ]
   },
@@ -101,113 +101,93 @@
    "rows": [
     [
      "엔비디아",
-     "−3.00%",
-     "중국 우회 반출 논란, 법무부 소환장 보도"
-    ],
-    [
-     "알파벳",
-     "−2.78%",
-     "AI주 차익실현"
+     "-0.8%",
+     "젠슨 황 상원 청문회서 칩 밀반출 사실 인정"
     ],
     [
      "애플",
-     "−0.07%",
-     "보합"
+     "-1.2%",
+     "대형 기술주 약세, 별도 사유 보도 없음"
     ],
     [
      "마이크로소프트",
-     "+0.23%",
-     "보합권"
+     "-2.0%",
+     "대형 기술주 약세, 별도 사유 보도 없음"
+    ],
+    [
+     "알파벳",
+     "보합권",
+     "웨이모 1,400억달러 가치 공개매수 협의 보도"
     ],
     [
      "아마존",
-     "보합",
-     "—"
+     "-1.4%",
+     "대형 기술주 약세"
     ],
     [
      "메타",
-     "−0.26%",
-     "—"
+     "-2.9%",
+     "커뮤니케이션 섹터 약세"
     ],
     [
      "테슬라",
-     "+0.03%",
-     "보합"
+     "+0.04%",
+     "스페이스X 합병 논의 보도, 보합 마감"
     ],
     [
      "브로드컴",
-     "−0.44%",
-     "반도체 약세"
+     "+1.1%",
+     "반도체 강세"
     ],
     [
      "AMD",
-     "−1.28%",
-     "전날 +8.4% 후 차익실현"
+     "+7.1%",
+     "반도체 랠리 주도"
     ],
     [
      "TSMC(ADR)",
-     "−2.04%",
-     "반도체 약세"
+     "+1.5%",
+     "반도체 강세"
     ],
     [
      "마이크론",
-     "−1.65%",
-     "전날 +6% 후 차익실현"
+     "+5.8%",
+     "메모리 강세"
     ],
     [
-     "인텔",
-     "−3.26%",
-     "반도체 약세"
+     "팔로알토",
+     "+14.2%",
+     "NSA 양자내성 암호 권고에 보안주 급등"
     ],
     [
-     "몽고DB",
-     "약 −17%",
-     "신규 고객 증가 둔화, 단기 전망 약함"
+     "크라우드스트라이크·클라우드플레어",
+     "+13%대",
+     "보안주 급등"
     ],
     [
-     "메이시스",
-     "−15.42%",
-     "연간 매출 전망이 예상치 하회"
+     "시스코",
+     "+7.5%",
+     "전략적 파트너십 발표"
     ],
     [
-     "넷앱",
-     "약 −9%",
-     "매출총이익률 급락"
+     "C3.ai",
+     "-34.5%",
+     "2027회계연도 가이던스 철회"
     ],
     [
-     "아스테라랩스",
-     "−8.30%",
-     "AI 반도체주 약세"
+     "덱스컴",
+     "-15.9%",
+     "메디케어 CGM 보장 정책안"
     ],
     [
-     "마벨",
-     "약 −6%",
-     "인수에 따른 지분 희석 우려, 매출 가이던스 부진"
+     "스트래티지(MSTR)",
+     "-15.5%",
+     "비트코인 급락"
     ],
     [
-     "옥타",
-     "약 −6%",
-     "수익성 가이던스 약함"
-    ],
-    [
-     "깃랩",
-     "약 +11%",
-     "3분기 매출 20% 증가"
-    ],
-    [
-     "박스",
-     "+8.47%",
-     "실적 호조"
-    ],
-    [
-     "샤크닌자",
-     "+6.50%",
-     "—"
-    ],
-    [
-     "모더나",
-     "+5.93%",
-     "헬스케어 강세"
+     "세일즈포스",
+     "-4.8%",
+     "4분기 매출 가이던스 기대 이하"
     ]
    ]
   },
@@ -215,85 +195,87 @@
    "type": "list",
    "title": "🏭 섹터 동향",
    "items": [
-    "강세: 헬스케어(일라이릴리 +2.57%, 유나이티드헬스 +2.47%)",
-    "강세: 금융(비자 +1.92%, 마스터카드 +1.63%)",
-    "강세: 필수소비재·유틸리티(P&G +1.37%)",
-    "약세: 반도체·AI 하드웨어",
-    "약세: 저장장치(WDC −4.16%, 샌디스크 −4.05%)",
-    "약세: 반도체 장비(AMAT −4.15%)"
+    "강세: 소재 +1.26%, 기술 +1.03%, 산업재 +0.86%",
+    "약세: 에너지 -1.23%, 커뮤니케이션 -1.1%, 금융 -1.04%",
+    "헬스케어 -0.65%, 임의소비재 -0.68%도 약세"
    ]
   },
   {
    "type": "list",
    "title": "🌙 장 마감 후 실적·시간외",
    "items": [
-    "세일즈포스: 3분기 매출·이익 모두 예상 상회. 다음 분기 가이던스 부진으로 시간외 약 −9~−11.5%",
-    "스노우플레이크: 제품 매출 45% 늘어난 16.8억 달러, 연간 전망 상향. EPS는 예상 하회. 시간외 약 +8%"
+    "울타뷰티: 3분기 EPS 5.90달러(예상 5.67), 매출 30.8억달러(예상 30.0억)로 예상 상회. 시간외 반응은 확인 안 됨",
+    "NXP반도체: 시간외 +9.2%로 보도됐으나 사유는 확인 안 됨",
+    "UiPath·센티넬원·도큐사인도 장 마감 후 실적 발표 예정이었으나 결과는 확인 안 됨"
    ]
   },
   {
    "type": "list",
    "title": "📰 시장을 움직인 이유",
    "items": [
-    "엔비디아 칩의 중국 우회 반출 논란, 법무부 소환장 보도. 젠슨 황의 상원 청문회(목 10시 ET)를 앞두고 반도체 매도",
-    "전날 SOX +4.71% 급등 뒤 차익실현. 자금이 기술주에서 방어주로 이동",
-    "11월 ADP 민간고용 7.6만 명(예상 8만 명) 소폭 하회, 10월치 6.7만 명으로 하향 수정",
-    "10년물 금리 5.08%, 달러 강세. 12/9 FOMC 금리 인상 확률 약 89~91% 반영",
-    "호르무즈 해협 유조선 기뢰 피격 보도로 유가 강세 지속(브렌트 약 $95)"
+    "NSA·CISA가 양자내성 암호 전환을 권고: 보안·양자주는 급등, 비트코인은 약 9~11% 급락",
+    "젠슨 황 상원 청문회: 엔비디아 칩 밀반출을 인정. 주가는 장중 -3%에서 -0.8%로 낙폭을 줄임",
+    "신규 실업수당 청구 18.1만 건(예상 19.5만)으로 1969년 이후 최저. ISM 서비스 55.8(예상 54.6)로 예상 상회",
+    "12/9 FOMC 25bp 금리 인상 확률 약 92%. 트럼프의 '강한 고용' 시사 발언에 달러 강세",
+    "미·이란 호르무즈 긴장에도 위험회피 심리 속에 WTI 3% 하락"
    ]
   },
   {
    "type": "list",
    "title": "🇰🇷 오늘 한국 증시 시사점",
    "items": [
-    "반도체: SOX −2.6%, SK하이닉스 ADR −1.94%. 삼성전자·SK하이닉스 등 차익실현 압력 예상. 목요일 젠슨 황 청문회 결과가 변수",
-    "소프트웨어·AI 플랫폼: 세일즈포스는 시간외 급락, 스노우플레이크는 급등. AI 수혜주 사이 종목별 차별화",
-    "정유·조선·해운: 호르무즈 리스크로 유가 강세. 정유는 우호적이지만 달러 강세·고금리로 외국인 수급과 원화에는 부담"
+    "반도체: SOX +3.9%, SK하이닉스 ADR +6.9%, 마이크론 +5.8%로 삼성전자·SK하이닉스에 긍정적",
+    "보안·양자 테마는 미국 보안주 급등의 영향을 받을 수 있고, 가상자산 관련주는 비트코인 급락에 부담",
+    "10년물 5%대 고금리, 달러인덱스 연중 최고, 금리 인상 전망은 외국인 수급에 부담 요인"
    ]
   }
  ],
  "sources": [
   {
-   "title": "US stocks close mixed as Dow rises and Nasdaq slips",
-   "url": "https://investinglive.com/stocks/us-stocks-close-mixed-as-dow-rises-and-nasdaq-slips/"
+   "title": "Stock Market Today, Dec. 3: Cybersecurity Stocks Soar as Nvidia Faces Congress and the Dow Slips",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
   },
   {
-   "title": "New York Stocks Close Mixed: Dow Up 0.63% as Semiconductor Selloff Weighs on Nasdaq — BigGo Finance",
-   "url": "https://finance.biggo.com/news/1fa086a7-4a63-46b0-ac2a-86c4675900fa"
+   "title": "Stock market today: Dow slips, S&P 500 and Nasdaq edge higher with Nvidia hearing, bitcoin crash in focus",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
   },
   {
-   "title": "MARKETS LIVE: Wall Street ends mixed as tech weakness offsets Dow rally",
-   "url": "https://www.proactiveinvestors.com/companies/news/1102788/markets-live-dow-up-nasdaq-down-as-ai-stocks-slide-1102788.html"
+   "title": "Nasdaq leads mixed US stock close as Nvidia slips",
+   "url": "https://investinglive.com/stocks/nasdaq-leads-mixed-us-stock-close-as-nvidia-slips/"
   },
   {
-   "title": "WTI crude oil settles at $86.99",
-   "url": "https://investinglive.com/commodities/wti-crude-oil-settles-at-86-99-as-traders-eye-the-100-and-200-day-moving-averages/"
+   "title": "US Market Wrap: Sentiment swings on AI cyber security risks as eyes turn to NFP",
+   "url": "https://www.newsquawk.com/headlines/us-market-wrap-sentiment-swings-on-ai-cyber-security-risks-as-eyes-turn-to-nfp"
   },
   {
-   "title": "Salesforce Stock Tanks Despite Earnings Beat as 2027 Forecast Disappoints - Benzinga",
-   "url": "https://www.benzinga.com/markets/earnings/26/12/63815066/salesforce-stock-sinks-as-soft-outlook-overshadows-q3-double-beat"
+   "title": "MARKETS LIVE: Wall Street closes mixed as tech volatility keeps investors cautious",
+   "url": "https://www.proactiveinvestors.com/companies/news/1102873/markets-live-bitcoin-drops-below-53-000-as-crypto-stocks-sink-and-us-futures-slide-1102873.html"
   },
   {
-   "title": "Snowflake jumps after hours as Q3 product revenue grows 45% and it raises its forecast",
-   "url": "https://stockanalysis.com/news/snow-q3-fy2027-earnings-forecast-raise/"
+   "title": "S&P 500 closes at 7,405 as tech lifts index while Dow slips",
+   "url": "https://247wallst.com/cards/money-kept-rotating-into-tech-on-the-last-day-before-the-fed-gspc-market-bell-01m8yvh2x0s7qsezjvhe6r4fqm"
   },
   {
-   "title": "[뉴욕증시] 반도체 차익실현에 다우지수만 상승…엔비디아, 3% 하락 - 파이낸셜뉴스",
-   "url": "https://www.fnnews.com/news/202612030632185578"
+   "title": "엔비디아 하락에도 나스닥 0.34%↑다우는 소폭 하락[뉴욕마감]",
+   "url": "https://news.mtn.co.kr/article/2026120406350363738"
   },
   {
-   "title": "[뉴욕증시 마감] AI주 약세 속 혼조세…다우 7거래일 연속 상승 - 아주경제",
-   "url": "https://www.ajunews.com/view/20261203070807007"
+   "title": "[속보] 뉴욕증시, 혼조로 마감⋯나스닥 0.34%↑ㆍ반도체 3.90%↑",
+   "url": "https://www.etoday.co.kr/news/view/2656717"
   },
   {
-   "title": "Gold Holds up as the Dollar's Breakout Waits for Confirmation - FXEmpire",
-   "url": "https://www.fxempire.com/forecasts/article/gold-holds-up-as-the-dollars-breakout-waits-for-confirmation-1649138"
+   "title": "[서울데이터랩]미 증시 혼조 마감…반도체 강세에 나스닥·S&P500 상승, 다우는 하락",
+   "url": "https://m.news.nate.com/view/20261204n02791"
+  },
+  {
+   "title": "ISM Services PMI November 2026: 55.8, Claims at 181K",
+   "url": "https://fattail.ai/ism-services-pmi-november-2026-jobless-claims-dec-9-hike/"
   }
  ],
  "news_up_pct": null,
  "report": "us_close",
  "title": "간밤 미국증시 브리핑",
- "date": "2026-12-03",
- "generated_kst": "2026-12-03T07:48+09:00",
+ "date": "2026-12-04",
+ "generated_kst": "2026-12-04T07:48+09:00",
  "disclaimer": "투자 자문이 아닌 정보 요약입니다."
 }
