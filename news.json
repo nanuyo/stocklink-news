@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T09:20:07+09:00",
+ "updated": "2026-12-03T09:30:10+09:00",
  "items": [
   {
    "title": "'It may be a while': OpenAI carefully manages expectations with its much-anticipated IPO announcement",
@@ -98,12 +98,6 @@
    "time": "2026-12-03T06:05+09:00"
   },
   {
-   "title": "FT 앤트로픽, 이달 26일 전 IPO 완료 방침…우려에도 강행",
-   "ko": "",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVOEZOdEtQUXdXNVljeWpsSVNDZ0l5UkFPT193Zkh5bk1qa0NheXc0bUhCbkNCekZ6VmZVU05pdVFheGx4N2VUMUJqeXJ4anU4MnpLdjhJa3dvU2pMTDU2WHJRSnoyUmFWMGk4cdIBWEFVX3lxTE9FU1g1czEwMkNocjFQUnlIcXFEWjJiZmYtVFJRODNmclRrdHZBank2dm9iQ2djQ3E0Z0NDb0EwY3R1UEo5VUVQVGhiY1VxSE1NbHhBNl9aNEg?oc=5",
-   "time": "2026-12-03T05:54+09:00"
-  },
-  {
    "title": "Finding logic bugs without general-purpose bug oracles",
    "ko": "일반 목적 버그 오라클 없이 논리적 오류 찾기",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aVWFYbVJrZ3FjcUFkNUNLR2p5aFB1S01TS0NKN1BmN3hJa2NvaDM1WlVWbTg2S0pBVUd1cmw0MUxsQ2tBTUswaWdsZElMU29zN3AxbUVLT1NEWDNNTGgyTlA1OA?oc=5",
@@ -180,6 +174,12 @@
    "ko": "AWS와 Anthropic이 클라우데어 AI 모델을 온프레미스 데이터 센터로 가져옵니다",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNb3pibHJUaWw1YXV3MjNqSERZZTlWX0pUWWh0MUdoUlNnejNWaEYxd1BKN2tVUVpNZzgzanNIN1RtWUtFZkw2X1lhSzhpZDgxcTgwaExISm93eEtWMDRUUmJ2cncwUEdjRElUVkxMbG1QUUdGQndYWUJMd3BSVjI3ZjlfTWY2blc2NEJsMnN6dWV3cTNpakE?oc=5",
    "time": "2026-12-03T04:17+09:00"
+  },
+  {
+   "title": "How Might Anthropic’s Other IPO Winners Give?",
+   "ko": "앤드리포픽의 다른 IPO 성공이 어떻게 이어질까?",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWE0wSUE3ZHo3NDVJU3BXazQwSUZPeU91UjBMNEplSzhkNDNUWUZDYnA3VU5HeTFnQ2phZU04ZGJwWW9IQjdxUEIzYWVlY3BkUld0TmV1elNWdGpQckFMT1BpcGFvMlNlaUpHczhmcnkzQmtXVE1MVkpGYVpSRjB0UG5jZzJlaXpJTkJV?oc=5",
+   "time": "2026-12-03T04:04+09:00"
   }
  ]
 }
