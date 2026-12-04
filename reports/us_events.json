@@ -1,7 +1,7 @@
 {
  "tone": "info",
- "headline": "📅 12/3(목) 실적·지표 — ISM 서비스업·젠슨 황 청문회, 장후 UiPath·DocuSign",
- "summary": "오늘 밤 핵심은 신규 실업수당청구(22:30)와 ISM 서비스업(자정)입니다. 같은 시각 젠슨 황 엔비디아 CEO의 상원 청문회가 AI주 변수입니다. 핵심 AI 대형주 실적은 없고, 장 마감 후 UiPath·DocuSign·Samsara가 발표합니다.",
+ "headline": "📅 12/4(금) 실적·지표 — 밤 10시 30분 11월 고용보고서가 핵심, AI주 실적 없음",
+ "summary": "오늘 밤 22:30 KST에 11월 고용보고서가 나옵니다. 컨센서스는 비농업 +9만 명(이전 +16.5만), 실업률 4.1%입니다. 0시에는 미시간대 소비자심리 예비치가 나옵니다. 연준이 다음 주 FOMC(12/9)에서 금리를 올릴 것으로 예상되는 가운데 나오는 마지막 고용 지표입니다.",
  "blocks": [
   {
    "type": "table",
@@ -15,46 +15,46 @@
    ],
    "rows": [
     [
-     "12/3 21:30 / 07:30 (통상 시각, 미확인)",
-     "챌린저 감원(11월, 전년비)",
-     "-",
-     "-71.3%",
-     "하"
+     "12/4 22:30 / 08:30",
+     "11월 비농업 고용",
+     "+9만 (GS +8만, DB +7.5만)",
+     "+16.5만",
+     "상"
     ],
     [
-     "12/3 22:30 / 08:30",
-     "신규 실업수당청구(11/28 주)",
-     "188K",
-     "189K",
+     "12/4 22:30 / 08:30",
+     "11월 실업률",
+     "4.1%",
+     "4.1%",
+     "상"
+    ],
+    [
+     "12/4 22:30 / 08:30",
+     "11월 평균시급(전월비)",
+     "+0.3% (DB +0.4%)",
+     "+0.4%",
+     "상"
+    ],
+    [
+     "12/4 22:30 / 08:30",
+     "11월 민간 고용",
+     "+9만",
+     "+15.9만",
      "중"
     ],
     [
-     "12/3 23:45 / 09:45 (통상 시각, 미확인)",
-     "S&P 서비스업 PMI 확정치(11월)",
-     "-",
-     "54.7",
-     "하"
+     "12/5 00:00 / 12/4 10:00",
+     "미시간대 소비자심리(12월 예비)",
+     "53.0",
+     "51.5",
+     "중"
     ],
     [
-     "12/4 00:00 / 10:00",
-     "ISM 서비스업 PMI(11월)",
-     "54.5~54.7",
-     "54.5",
-     "상"
-    ],
-    [
-     "12/4 00:00 / 10:00",
-     "ISM 서비스업 가격지수(11월)",
-     "-",
-     "73.0",
-     "상"
-    ],
-    [
-     "12/4 00:00 / 10:00 (통상 시각, 미확인)",
-     "공장주문(10월)",
-     "-",
-     "+1.8%",
-     "하"
+     "12/5 00:00 / 12/4 10:00",
+     "미시간대 5~10년 기대인플레(12월 예비)",
+     "3.3% (GS 전망)",
+     "3.3%",
+     "중"
     ]
    ]
   },
@@ -70,32 +70,11 @@
    ],
    "rows": [
     [
-     "12/4 06:00~ / 16:00~ 장후 (컨콜 17:00 ET)",
-     "UiPath (PATH)",
-     "$0.19",
-     "$443M",
-     "에이전틱 AI 자동화 수요·ARR 성장"
-    ],
-    [
-     "12/4 06:00~ / 16:00~ 장후",
-     "DocuSign (DOCU)",
-     "$1.18",
-     "$889M",
-     "AI 계약관리(IAM) 확산·가이던스"
-    ],
-    [
-     "12/4 06:00~ / 장후 추정",
-     "Samsara (IOT)",
-     "$0.19",
-     "$515M",
-     "AI 기반 물리 운영 플랫폼 성장률"
-    ],
-    [
-     "참고(기발표, 12/2 장후)",
-     "Salesforce (CRM)",
-     "실적 $4.14 (예상 $3.45)",
-     "실적 $11.63B (예상 $11.46B)",
-     "4분기 가이던스가 예상 하회해 주가 하락. AI 소프트웨어 투자심리에 부담"
+     "-",
+     "해당 없음",
+     "-",
+     "-",
+     "12/4 AI주 실적 발표 없음. 이번 주 MRVL(12/1), CRM·SNOW(12/2)는 발표 완료"
     ]
    ]
   },
@@ -103,50 +82,43 @@
    "type": "list",
    "title": "⚠️ 체크포인트",
    "items": [
-    "젠슨 황 상원 은행위 청문회(12/4 00:00 KST, 10:00 ET로 보도): 수출통제와 칩 대중국 유출 의혹 관련 증언입니다. 발언에 따라 NVDA와 반도체주 변동성이 커질 수 있습니다.",
-    "ISM 서비스업 가격지수(이전 73.0): 연준이 12월 금리 인상을 거의 확정적으로 반영하고 있습니다. 물가 압력이 다시 확인되면 1월 추가 인상 기대가 커져 기술주에 부담이 됩니다.",
-    "유가 급등(브렌트 약 $91, 이란의 호르무즈 공격 재개) 속에 선물이 약세입니다. 다음 일정 미리보기: 12/4(금) 22:30 KST 11월 고용보고서(비농업 예상 9만~9.2만, 이전 16.5만, 실업률 4.1%), 12/5 00:00 KST 미시간대 소비자심리(예상 53.1)."
+    "고용보고서(22:30): 12/9 FOMC 전 마지막 고용 지표입니다. 고용이 강하고 시급이 +0.4%를 넘으면 인상 폭이나 추가 인상 우려가 커져 금리가 오르고, 기술주에는 부담이 될 수 있습니다.",
+    "실업률: 10월 반올림 전 수치가 4.14%라 4.0%로 내려가기는 쉽지 않다고 GS가 봤습니다. 4.2% 이상이면 둔화 신호로 읽힙니다.",
+    "미시간대 기대인플레(0시): 근원 PCE가 전년비 3.3%로 높은 상태라 기대인플레가 오르면 매파 해석이 커집니다. 연준은 블랙아웃 기간이라 위원 발언은 없습니다.",
+    "다음 거래일 미리보기: 12/7(월)에는 확인된 주요 지표·AI 실적이 없습니다. 다음 주 일정은 12/9 FOMC 결정(한국시간 12/10 04:00), 12/9 ADBE(추정), 12/10 AVGO(추정)입니다."
    ]
   }
  ],
  "sources": [
   {
-   "title": "Key economic data to watch the week of Nov 30–Dec 4, 2026",
-   "url": "https://finance.yahoo.com/economy/articles/key-economic-data-watch-week-205118232.html"
+   "title": "BLS December 2026 Release Schedule",
+   "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
   },
   {
-   "title": "Stock market today: futures fall ahead of Nvidia CEO hearing (Dec 3)",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html"
+   "title": "Key Events This Week: Jobs, ISMs And Jensen Testifies (ZeroHedge)",
+   "url": "https://www.zerohedge.com/economics/key-events-week-jobs-isms-and-jensen-testifies"
   },
   {
-   "title": "Jobless claims, services PMI, and ISM data highlight Thursday's economic agenda",
-   "url": "https://in.investing.com/news/stock-market-news/jobless-claims-services-pmi-and-ism-data-highlight-thursdays-economic-agenda-93CH-5735991"
+   "title": "Axios: November jobs economic data preview",
+   "url": "https://www.axios.com/2026/11/30/november-jobs-economic-data-preview"
   },
   {
-   "title": "These Are the Stocks Reporting Earnings Today (Dec 3, 2026)",
-   "url": "https://www.tipranks.com/news/these-are-the-stocks-reporting-earnings-today-december-3-2026"
+   "title": "Jobs, consumers and businesses will be in focus this week (Boston Globe/AP)",
+   "url": "https://www.bostonglobe.com/2026/11/28/business/us-economy-jobs-consumers-businesses-will-be-in-focus-this-week/"
   },
   {
-   "title": "UiPath (PATH) Set to Release Quarterly Earnings on Thursday",
-   "url": "https://www.watchlistnews.com/uipath-path-set-to-release-quarterly-earnings-on-thursday/11329354.html"
+   "title": "TipRanks: Broadcom earnings date",
+   "url": "https://www.tipranks.com/stocks/CH:1YD/earnings"
   },
   {
-   "title": "Earnings Calendar - Investing.com",
-   "url": "https://www.investing.com/earnings-calendar"
-  },
-  {
-   "title": "Huang to Testify Dec. 3 at Senate Banking on Export Controls",
-   "url": "https://fourweekmba.com/ai-huang-to-testify-dec-3-at-senate-banking-on-export-controls/"
-  },
-  {
-   "title": "Marvell Announces Conference Call to Review Q3 FY2027 Results",
-   "url": "https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results"
+   "title": "TheStreet: Earnings, Week of Dec 7 – Dec 11",
+   "url": "https://pro.thestreet.com/earnings/week/2026-12-07"
   }
  ],
  "news_up_pct": null,
  "report": "us_events",
  "title": "AI 미국주식 실적·경제지표 일정",
- "date": "2026-12-03",
- "generated_kst": "2026-12-03T19:40+09:00",
+ "date": "2026-12-04",
+ "generated_kst": "2026-12-04T19:40+09:00",
  "disclaimer": "일정은 변경될 수 있으며 투자 자문이 아닙니다."
 }
