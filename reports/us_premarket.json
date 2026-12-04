@@ -1,11 +1,11 @@
 {
  "tone": "down",
- "headline": "📉 하락 우세 54% (상승 46%)",
- "summary": "오늘 열리는 젠슨 황의 상원 청문회가 핵심 부담입니다. 엔비디아의 대중국 수출통제 준수 여부를 따지는 자리입니다. 시간외에서도 NVDA(-0.86%)·AVGO(-1.23%)·SOXX(-0.64%)가 약했습니다. 반면 SK하이닉스(+3.56%)와 삼성전자는 메모리 수요 기대와 외국인 순매수로 반등했습니다. 스노우플레이크의 가이던스 상향도 일부 버팀목입니다. 나스닥100 선물 +0.22%(12/03 02:50 ET).",
+ "headline": "📉 하락 우세 80% (상승 20%)",
+ "summary": "WSJ 보도가 밤사이 AI주 투자심리를 크게 꺾었습니다. 내용은 OpenAI의 11월 말 연환산 매출이 약 500억달러로 두 달째 제자리이고, 4분기 내부 목표보다 약 20% 낮다는 것입니다. SK하이닉스(-6.28%)·삼성전자(-6.07%)·TSMC(-2.38%)가 아시아장에서 급락했습니다. 반면 전일 시간외에서는 SOXX +0.48%, MU +2.06%로 강세였습니다. 이 시세는 보도 이전 가격이라 오늘 장에 그대로 이어지기는 어려워 보입니다. 오전 8:30(ET) 고용보고서와 금리인상 베팅도 변수입니다. 나스닥100 선물 -2.45% (12/04 02:50 ET 확인).",
  "blocks": [
   {
    "type": "table",
-   "title": "📊 시장 가격 신호 (합성 -0.10% → 상승 48%)",
+   "title": "📊 시장 가격 신호 (합성 -0.81% → 상승 30%)",
    "columns": [
     "지표",
     "직전 종가 대비",
@@ -14,53 +14,53 @@
    "rows": [
     [
      "나스닥100 선물",
-     "+0.22%",
-     "12/03 02:50 EST"
+     "-2.45%",
+     "12/04 02:50 EST"
     ],
     [
      "SOXX",
-     "-0.64%",
-     "12/02 19:55 EST"
+     "+0.48%",
+     "12/03 19:55 EST"
     ],
     [
      "NVDA",
-     "-0.86%",
-     "12/02 19:55 EST"
+     "-0.71%",
+     "12/03 19:55 EST"
     ],
     [
      "AVGO",
-     "-1.23%",
-     "12/02 19:55 EST"
+     "+0.35%",
+     "12/03 19:55 EST"
     ],
     [
      "AMD",
-     "-0.64%",
-     "12/02 19:55 EST"
+     "+0.47%",
+     "12/03 19:55 EST"
     ],
     [
      "TSM",
-     "-0.25%",
-     "12/02 19:55 EST"
+     "+0.45%",
+     "12/03 19:55 EST"
     ],
     [
      "MU",
-     "-0.42%",
-     "12/02 19:55 EST"
+     "+2.06%",
+     "12/03 19:55 EST"
     ],
     [
      "TSMC(대만)",
-     "+0.22%",
-     "12/03 13:30 CST"
+     "-2.38%",
+     "12/04 13:30 CST"
     ],
     [
      "SK하이닉스",
-     "+3.56%",
-     "12/03 15:00 KST"
+     "-6.28%",
+     "12/04 15:00 KST"
     ],
     [
      "ASML(암스테르담)",
-     "-0.71%",
-     "12/02 17:30 CET"
+     "+4.65%",
+     "12/03 17:30 CET"
     ]
    ]
   },
@@ -76,18 +76,11 @@
    ],
    "rows": [
     [
-     "SK하이닉스 약 +4%, 삼성 약 +2%로 장중 반전. 메모리 수요 기대와 외국인 대규모 순매수 덕분",
-     "MU, SNDK, 메모리주",
-     "2",
-     "0.8",
-     "1.6"
-    ],
-    [
-     "스노우플레이크, 가이던스 상향 뒤 시간외 약 +7~8%. AI 데이터 수요가 견조하다는 신호",
-     "SNOW, AI 소프트웨어",
+     "전일 시간외 메모리주 강세(SNDK +5.8%, SKHY ADR +2.76%, MU +2.06%). 단, OpenAI 보도 이전 시세",
+     "MU, SNDK",
      "1",
-     "0.7",
-     "0.7"
+     "0.8",
+     "0.8"
     ]
    ]
   },
@@ -103,88 +96,101 @@
    ],
    "rows": [
     [
-     "오늘 황 CEO 상원 은행위 청문회. 칩의 중국 우회 유출과 법무부 소환장 등 워싱턴의 압박 계속",
-     "NVDA, SOX 전반",
+     "WSJ: OpenAI 11월 연환산 매출 약 500억달러로 내부 목표 대비 약 20% 부족. GPT-6.2 부진·Anthropic 경쟁 영향. AI 인프라 투자 지속성 우려 확산",
+     "NVDA, ORCL, MSFT, AMD, AVGO, CRWV",
      "3",
-     "0.7",
-     "2.1"
+     "1.0",
+     "3.0"
     ],
     [
-     "세일즈포스, 가이던스 미달로 시간외 -10% 이상. AI 수익화에 대한 우려",
-     "CRM, 소프트웨어",
-     "1",
+     "아시아 반도체 급락: SK하이닉스 -6.28%, 삼성전자 -6.07%, TSMC -2.38%. 코스피는 장중 +3%에서 -5%로 뒤집힘",
+     "MU, TSM, SOX",
+     "2",
+     "1.0",
+     "2.0"
+    ],
+    [
+     "다음 주 금리인상 베팅 확대. 오늘 고용지표가 강하면 금리 상승으로 기술주 부담",
+     "기술주 전반",
+     "2",
      "0.7",
-     "0.7"
+     "1.4"
+    ],
+    [
+     "NVDA 對중국 칩 밀수 관련 의회 추궁 이어짐('고의적 외면' 비판)",
+     "NVDA",
+     "1",
+     "0.6",
+     "0.6"
     ]
    ]
   },
   {
    "type": "text",
    "title": "🧮 뉴스 점수 계산",
-   "text": "U = 1.6 + 0.7 = 2.3, D = 2.1 + 0.7 = 2.8 → 뉴스 상승 45% / 하락 55%. 마벨 실적(12/1 발표)은 시간창 밖이라 점수에서 뺐습니다."
+   "text": "U = 0.8, D = 3.0 + 2.0 + 1.4 + 0.6 = 7.0 → 뉴스 상승 10% / 하락 90%"
   },
   {
    "type": "list",
    "title": "⏰ 오늘 장중 체크포인트",
    "items": [
-    "08:30 ET (22:30 KST): 주간 신규 실업수당 청구건수",
-    "10:00 ET (12/4 00:00 KST): ISM 서비스업 PMI",
-    "젠슨 황 상원 은행위원회 공개 청문회(시각 미확인). 수출통제 관련 발언 주목",
-    "러트닉 상무장관의 엔비디아 수출 관련 의회 증언 예정(날짜 미확인)",
-    "내일 12/4 08:30 ET (22:30 KST): 11월 고용보고서"
+    "08:30 ET (22:30 KST) 11월 고용보고서. 컨센서스 +8.6만명(다우존스 집계)",
+    "09:30 ET (23:30 KST) 개장 직후 NVDA·ORCL·CRWV·MSFT가 OpenAI 악재를 어디까지 반영할지",
+    "다음 주 FOMC를 앞둔 금리인상 베팅·국채금리 흐름",
+    "다음 일정: 12/17(목) 마이크론 실적. HBM·AI 메모리 수요를 확인할 시험대"
    ]
   },
   {
    "type": "text",
    "title": "🧮 최종 확률",
-   "text": "뉴스 45% × 0.5 + 시장 신호 48% × 0.5 = 상승 46% / 하락 54%"
+   "text": "뉴스 10% × 0.5 + 시장 신호 30% × 0.5 = 상승 20% / 하락 80%"
   },
   {
    "type": "text",
    "title": "🎯 최근 적중률",
-   "text": "최근 14회 최종 확률 적중 86% (12/14) · 뉴스만 79% (11/14) · 시장 신호만 79% (11/14)"
+   "text": "최근 15회 최종 확률 적중 80% (12/15) · 뉴스만 73% (11/15) · 시장 신호만 73% (11/15)"
   }
  ],
  "sources": [
   {
-   "title": "Nvidia leads chip stocks lower after a $2 trillion rebound as Washington scrutiny builds",
-   "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-after-a-2-trillion-rebound-as-washington-scrutiny-builds-alphacheck-144328031.html"
+   "title": "Nasdaq futures drop 2.5% as OpenAI reportedly struggles to meet revenue targets: Live updates (CNBC)",
+   "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html"
   },
   {
-   "title": "Stock Market Today, December 2, 2026: Salesforce Falls After Hours",
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026"
+   "title": "OpenAI falls short of internal revenue targets as year-end push intensifies, WSJ reports (Seeking Alpha)",
+   "url": "https://seekingalpha.com/news/4679421-openai-falls-short-of-internal-revenue-targets-as-year-end-push-intensifies-wsj-reports"
   },
   {
-   "title": "U.S. markets mixed on Dec 2: NVDA drops 3%, Salesforce plunges 10% after hours",
-   "url": "https://www.kucoin.com/news/flash/us-markets-mixed-on-dec-2-dow-hits-7-day-high-nvda-falls-3-salesforce-plummets-10-after-hours"
+   "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target (TradingView)",
+   "url": "https://www.tradingview.com/news/stocktwits:4e740b66a094b:0-nvda-crwv-orcl-amd-avgo-stocks-plunge-after-report-says-openai-trails-internal-sales-target/"
   },
   {
-   "title": "Why SK Hynix is jumping 4% and Samsung 2% despite aggressive retail selling",
-   "url": "https://invezz.com/pk/news/2026/12/03/why-sk-hynix-is-jumping-4percent-and-samsung-2percent-despite-aggressive-retail-selling/"
+   "title": "Roller-Coaster KOSPI Jumps 3%, Then Plunges 5% as Sell Sidecars Hit Both Markets (Seoul Economic Daily)",
+   "url": "https://en.sedaily.com/market/2026/12/04/roller-coaster-kospi-jumps-3-percent-then-plunges-5-percent"
   },
   {
-   "title": "Samsung Electronics and SK hynix Slip in Premarket as AI Stocks Pause",
-   "url": "https://en.fnnews.com/news/202612030815508126"
+   "title": "Why is SK Hynix stock sliding today? (Investing.com)",
+   "url": "https://www.investing.com/news/stock-market-news/why-is-sk-hynix-stock-sliding-today-93CH-5066211"
   },
   {
-   "title": "Nvidia stock slides as lawmakers accuse Huang of \"willful blindness\"",
-   "url": "https://www.investing.com/news/stock-market-news/nvidia-shares-fall-premarket-as-lawmakers-accuse-huang-of-willful-blindness-5061086"
+   "title": "SK Hynix Shares Gain 2.76% After Hours as Chip Rally Lifts South Korea's Kospi (Benzinga)",
+   "url": "https://www.benzinga.com/markets/equities/26/12/63861241/sk-hynix-shares-rise-after-hours-chip-rally"
   },
   {
-   "title": "Marvell Technology Reports Third Quarter of Fiscal Year 2027 Financial Results",
-   "url": "https://investor.marvell.com/news-events/press-releases/detail/1045/marvell-technology-inc-reports-third-quarter-of-fiscal-year-2027-financial-results-and-provides-update-on-lumentum-transaction"
+   "title": "U.S. stock futures fall as Nvidia faces more scrutiny, rate hike jitters grow (Investing.com)",
+   "url": "https://uk.investing.com/news/stock-market-news/us-stock-futures-fall-as-nvidia-faces-more-scrutiny-rate-hike-jitters-grow-5015059"
   },
   {
-   "title": "Economic indicators calendar December 2026",
-   "url": "https://www.financecalendar.com/events/category/economic-indicators/2026-12/"
+   "title": "Nasdaq 100 Slips With Chips Under Pressure After Marvell Miss (Bloomberg)",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-02/nasdaq-futures-fall-with-chips-under-pressure-after-marvell-miss"
   }
  ],
- "news_up_pct": 45,
+ "news_up_pct": 10,
  "report": "us_premarket",
  "title": "미국장 개장 전 AI·반도체 브리핑",
- "date": "2026-12-03",
- "generated_kst": "2026-12-03T17:00+09:00",
+ "date": "2026-12-04",
+ "generated_kst": "2026-12-04T17:00+09:00",
  "disclaimer": "확률은 뉴스 점수 기반의 단순 추정치이며 투자 자문이 아닙니다.",
- "final_up": 46,
- "market_up": 48
+ "final_up": 20,
+ "market_up": 30
 }
