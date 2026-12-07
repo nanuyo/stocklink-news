@@ -1,11 +1,11 @@
 {
  "tone": "down",
- "headline": "📉 하락 우세 86% (상승 14%)",
- "summary": "엔비디아는 분기보고서(10-Q) 제출을 미루고 내부통제 중대 결함을 공시했습니다. 같은 날 WSJ는 OpenAI 매출이 내부 목표보다 약 20% 낮다고 보도했습니다. 두 악재에 직전 미국장 SOX가 -6.4% 급락했고, 나스닥100 선물도 -2.6%로 약세입니다(금요일 마감 기준, 일요일 밤 재개 전). 한국은 금요일 이미 -5% 급락해 일부 반영됐지만, 엔비디아 시간외 추가 하락과 솔리다임 공장 철회가 SK하이닉스에 부담입니다. 삼성의 대형 인수 추진 보도와 하이닉스 자사주 매입 확대는 하락 폭을 줄이는 정도입니다.",
+ "headline": "📉 하락 우세 90% (상승 10%)",
+ "summary": "엔비디아 악재가 겹치며 간밤 미국 반도체주가 약세였습니다. 엔비디아는 분기보고서 제출을 미뤘고 내부통제의 중대한 결함을 인정했습니다. 대만 출하분의 미국법 준수 여부도 재검토 중입니다. 직전 미국장에서 SOX는 -3.96%였고 나스닥100 선물도 -1.69%로 약해, 삼성전자·SK하이닉스 등 국내 반도체주에 하방 압력이 예상됩니다. 이번 주 FOMC와 브로드컴 실적이 다음 변수입니다.",
  "blocks": [
   {
    "type": "table",
-   "title": "📊 시장 가격 신호 (합성 -4.08% → 상승 5%)",
+   "title": "📊 시장 가격 신호 (합성 -2.13% → 상승 5%)",
    "columns": [
     "지표",
     "직전 종가 대비",
@@ -14,50 +14,50 @@
    "rows": [
     [
      "SOX 지수",
-     "-6.40%",
-     "12/04 16:00 EST"
+     "-3.96%",
+     "12/07 16:00 EST"
     ],
     [
      "나스닥100 선물",
-     "-2.60%",
-     "12/04 16:55 EST"
+     "-1.69%",
+     "12/07 16:36 EST"
     ],
     [
      "NVDA",
-     "-3.73%",
-     "12/04 19:55 EST"
+     "-0.50%",
+     "12/07 16:45 EST"
     ],
     [
      "AVGO",
-     "-1.57%",
-     "12/04 19:55 EST"
+     "-0.02%",
+     "12/07 16:45 EST"
     ],
     [
      "AMD",
-     "-2.23%",
-     "12/04 19:55 EST"
+     "-0.16%",
+     "12/07 16:45 EST"
     ],
     [
      "TSM",
-     "-1.76%",
-     "12/04 19:55 EST"
+     "-0.00%",
+     "12/07 16:40 EST"
     ],
     [
      "MU",
-     "-2.34%",
-     "12/04 19:55 EST"
+     "-0.59%",
+     "12/07 16:45 EST"
     ],
     [
      "EWY",
-     "-2.76%",
-     "12/04 19:55 EST"
+     "+0.10%",
+     "12/07 16:25 EST"
     ]
    ]
   },
   {
    "type": "text",
    "title": "🌙 간밤 한국 야간선물",
-   "text": "코스피200 야간선물(12/5 06:00 마감): 826.30, 주간 종가 813.30 대비 +1.60%. 개인 블로그 한 곳에서만 확인된 수치로, 교차 확인은 안 됐습니다. 금요일 주간장에서 OpenAI 악재를 이미 반영했고, 미국 고용 -6천 명 발표로 금리가 내린 영향이라는 설명입니다. 다만 같은 블로그는 장 마감 뒤 나온 SK하이닉스 ADR -5.77%, 엔비디아 시간외 추가 하락은 이 가격에 반영되지 않았다고 짚습니다. EWY도 -2.76%였습니다."
+   "text": "오늘 06:00에 마감한 코스피200 야간선물 종가와 등락률은 검색으로 확인하지 못했습니다. 참고로 7일 아침 마감분은 826.3(+1.60%)이었습니다. 다만 그 뒤 미국 반도체주가 추가로 급락했고 대만 증시도 -5.07%였습니다. 이번 마감분은 이 하락분을 반영했을 가능성이 큽니다."
   },
   {
    "type": "table",
@@ -71,29 +71,22 @@
    ],
    "rows": [
     [
-     "삼성전자, 데이터센터 냉각업체 모덱서스(옛 모딘)를 약 150억 달러 현금 인수 막바지 협상(블룸버그, 미확정)",
-     "삼성전자",
+     "엔비디아, 내부통제 결함으로 과거 재무제표가 잘못되지는 않았다고 밝힘",
+     "NVDA",
      "1",
      "0.7",
      "0.7"
     ],
     [
-     "SK하이닉스, 하루 자사주 매입량을 35만→70만 주로 두 배 확대(블로그만 확인)",
-     "SK하이닉스",
+     "엔비디아, 늦어진 10-Q를 수요일까지 제출 예정",
+     "NVDA·SOX",
      "1",
      "0.6",
      "0.6"
     ],
     [
-     "애널리스트 길 루리아: 엔비디아 10-Q 지연은 의회 증언에 따른 공시 보완 때문일 가능성, '중대하지 않을 수도'",
-     "NVDA",
-     "1",
-     "0.6",
-     "0.6"
-    ],
-    [
-     "브로드컴 12/9 실적 기대(AI 매출 가이던스 217억 달러, 구글 8세대 TPU 출하)",
-     "AVGO, 한미반도체",
+     "테슬라, 인텔과 AI칩 위탁생산 예비 논의(확정 아님)",
+     "INTC",
      "1",
      "0.5",
      "0.5"
@@ -112,116 +105,111 @@
    ],
    "rows": [
     [
-     "엔비디아 NT 10-Q 제출(분기보고서 지연)과 내부통제 중대 결함 공시. 젠슨 황 이해충돌·수출통제 위반 여부 조사, 대만향 통제품 선적 재검토. 정규장 -7.8%, 시간외 추가 하락",
-     "NVDA, SOX 전반",
+     "엔비디아, 10-Q 제출 지연과 내부통제 중대 결함 공시(젠슨 황 관련 이사회 조사). 월요일 약 -5.7%",
+     "NVDA·SOX 전반",
      "3",
      "1.0",
      "3.0"
     ],
     [
-     "WSJ: OpenAI 11월 말 연환산 매출 500억 달러로 2개월째 정체, 4분기 내부 목표보다 약 20% 낮음 → AI 인프라 투자 의구심",
-     "NVDA, AMD, AVGO, MU, 삼성전자, SK하이닉스",
+     "엔비디아, 대만 출하분 수출규정 준수 재검토. 대만 정부도 첨단칩 수출통제 강화 검토. 대만 증시 -5%, TSMC -5.3%",
+     "TSM·NVDA·아시아 공급망",
      "3",
      "0.9",
      "2.7"
     ],
     [
-     "SK하이닉스 자회사 솔리다임, 450억 달러 뉴욕 낸드 공장 계획 철회. 다롄 공장 장비 수출 허가 지연과 2027년 낸드 공급과잉 전망 때문(로이터)",
-     "SK하이닉스, MU",
+     "씨티, 지배구조 우려로 엔비디아 목표가 하향",
+     "NVDA",
      "2",
-     "1.0",
-     "2.0"
+     "0.7",
+     "1.4"
     ],
     [
-     "엔비디아 CEO 재교체 우려(예측시장 확률 40~51%)와 짐 크레이머 클럽 비중 축소 예고",
-     "NVDA",
-     "1",
-     "0.5",
-     "0.5"
+     "번스타인, 메모리 가격 약세 전망으로 마이크론 하향(AP 보도). MU 약 -6.8%",
+     "MU·메모리",
+     "2",
+     "0.7",
+     "1.4"
+    ],
+    [
+     "오픈AI 매출 부진 보도와 아모데이의 AI 감속 발언으로 AI 수요 의구심 확산",
+     "AI 반도체 전반",
+     "2",
+     "0.6",
+     "1.2"
     ]
    ]
   },
   {
    "type": "text",
    "title": "🧮 뉴스 점수 계산",
-   "text": "U = 0.7 + 0.6 + 0.6 + 0.5 = 2.4, D = 3.0 + 2.7 + 2.0 + 0.5 = 8.2 → 뉴스 상승 23% / 하락 77%"
+   "text": "U = 0.7+0.6+0.5 = 1.8, D = 3.0+2.7+1.4+1.4+1.2 = 9.7 → 뉴스 상승 16% / 하락 84%"
   },
   {
    "type": "list",
    "title": "🇰🇷 오늘 한국 AI·반도체주 시사점",
    "items": [
-    "SK하이닉스가 가장 취약합니다. 금요일 외국인이 약 7,700억 원을 순매도했고, ADR 급락과 솔리다임 철회까지 겹쳤습니다. 커진 자사주 매입이 하단을 받칠지 확인하세요.",
-    "삼성전자는 모덱서스 인수 보도로 데이터센터 사업 확장 기대와 대규모 현금 지출 부담이 엇갈립니다. 공식 발표가 나오는지 보세요.",
-    "이번 주 고비는 12/9 엔비디아 10-Q 제출 기한과 브로드컴 실적, 12/10 새벽 FOMC(금리 인상 예상), 같은 날 선물·옵션 만기와 미국 CPI입니다. 한미반도체 등 HBM 장비주는 엔비디아 리스크에 크게 출렁일 수 있습니다."
+    "SK하이닉스·삼성전자: 엔비디아 공급망 불확실성과 마이크론 하향(메모리 가격 약세 전망)이 겹쳐 HBM·메모리주에 부담이 예상됩니다.",
+    "한미반도체 등 엔비디아 밸류체인: 대만 출하 재검토와 수출통제 강화 논의로 변동성이 커질 수 있습니다.",
+    "반등의 계기는 수요일 엔비디아 10-Q 제출, 목요일 새벽 FOMC, 브로드컴 실적입니다. 공격적인 저가매수보다 확인 후 대응이 낫습니다."
    ]
   },
   {
    "type": "text",
    "title": "🧮 최종 확률",
-   "text": "뉴스 23% × 0.5 + 시장 신호 5% × 0.5 = 상승 14% / 하락 86%"
+   "text": "뉴스 16% × 0.5 + 시장 신호 5% × 0.5 = 상승 10% / 하락 90%"
   },
   {
    "type": "text",
    "title": "🎯 최근 적중률",
-   "text": "최근 17회 최종 확률 적중 65% (11/17) · 뉴스만 59% (10/17) · 시장 신호만 71% (12/17)"
+   "text": "최근 18회 최종 확률 적중 67% (12/18) · 뉴스만 61% (11/18) · 시장 신호만 72% (13/18)"
   }
  ],
  "sources": [
   {
-   "title": "KOSPI Nears 5,700, Then Tumbles to 5,200 as U.S. Chip Stocks Plunge - Seoul Economic Daily",
-   "url": "https://en.sedaily.com/market/2026/12/06/kospi-nears-5700-then-tumbles-to-5200-as-us-chip-stocks"
+   "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments - Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments"
   },
   {
-   "title": "월요일이 진짜 승부처 아니다... 코스피 5,200선과 12월 10일 슈퍼 목요일의 진실",
-   "url": "https://blog.ai-fortunate.com/2026/12/5200-12-10.html"
+   "title": "Nvidia Delays Its 10-Q and Says Past Internal-Control Sign-Offs “Should No Longer Be Relied Upon”",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-delays-10-q-says-122219396.html"
   },
   {
-   "title": "S&P 500 drops 1.47% as Nasdaq falls 2.37% and chip stocks tumble",
-   "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-04"
+   "title": "TSMC Falls 4% on Nvidia’s Taiwan Shipment Review",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-falls-4-nvidia-taiwan-151949339.html"
   },
   {
-   "title": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs",
-   "url": "https://www.ajc.com/news/2026/12/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/"
+   "title": "Nvidia and other AI stocks drag Wall Street lower as Tesla tumbles 10%",
+   "url": "https://vernonreporter.com/nvidia-and-other-ai-stocks-drag-wall-street-lower-as-tesla-tumbles-10/"
   },
   {
-   "title": "Nvidia delays quarterly filing as board probes CEO Huang export control practices",
-   "url": "https://www.thestandard.com.hk/finance/article/350521/Nvidia-delays-quarterly-filing-as-board-probes-CEO-Huang-export-control-practices"
+   "title": "Nasdaq 100 falls 1.7% as Tesla sinks 11% and Nvidia extends slide",
+   "url": "https://stockanalysis.com/news/nasdaq-100-falls-tesla-nvidia-ai-doubts/"
   },
   {
-   "title": "OpenAI's revenue stalls 20% below its internal target, WSJ reports",
-   "url": "https://thenextweb.com/news/openai-revenue-target-wsj-ai-stocks-fall"
+   "title": "Why Is NVIDIA Stock Sinking Monday? - Benzinga",
+   "url": "https://benzinga.com/markets/tech/26/12/63909970/why-is-nvidia-stock-sinking-monday"
   },
   {
-   "title": "Taipei Times - US chip stocks fall on OpenAI report",
-   "url": "https://taipeitimes.com/News/biz/archives/2026/12/05/2003868893"
+   "title": "US Chip Stocks Fall on Nvidia Filing and Export Concerns",
+   "url": "https://grafa.com/en/news/united-states/us-chip-stocks-fall-nvidia-filing-export-controls"
   },
   {
-   "title": "SK hynix drops $45 bil.-plus New York chip factory, sources say",
-   "url": "https://www.koreatimes.co.kr/business/20261204/sk-hynix-drops-45-bil-plus-new-york-chip-factory-sources-say"
+   "title": "Elon Musk quietly lines up Intel as Tesla's chip backup plan",
+   "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-quietly-lines-intel-163300323.html"
   },
   {
-   "title": "Samsung (005930 KS) is reportedly nearing a USD 15bln Modexus (MOD) deal - Newsquawk",
-   "url": "https://www.newsquawk.com/headlines/samsung-005930-ks-is-reportedly-nearing-a-usd-15bln-modexus-deal-in-data-centre-push"
-  },
-  {
-   "title": "MOD Stock Soars After-Hours On $15B Samsung Buyout Report",
-   "url": "https://stocktwits.com/news-articles/markets/equity/mod-stock-soars-after-hours-on-15-b-samsung-buyout-report/cN5IOIqR9sZ"
-  },
-  {
-   "title": "Nvidia stock erases most of Jensen Huang return gains as Polymarket exit odds hit 40%",
-   "url": "https://finance.yahoo.com/markets/article/nvidia-stock-erases-most-of-jensen-huang-return-gains-as-polymarket-exit-odds-hit-40-122745137.html"
-  },
-  {
-   "title": "Broadcom Guided $21.7B AI Chip Sales; It Reports Wednesday - FourWeekMBA",
-   "url": "https://fourweekmba.com/ai-broadcom-guided-21-7b-ai-chip-sales-it-reports-wednesday/"
+   "title": "AI 악재에 코스피 5% 급락, 삼성전자·SK하이닉스 6%대 하락 — 12월 7일 (월) 증시 이슈",
+   "url": "https://sonmul.co.kr/news/2026-12-07"
   }
  ],
- "news_up_pct": 23,
+ "news_up_pct": 16,
  "report": "kr_morning",
  "title": "AI·반도체 한국 아침 브리핑",
- "date": "2026-12-07",
- "generated_kst": "2026-12-07T06:46+09:00",
+ "date": "2026-12-08",
+ "generated_kst": "2026-12-08T06:46+09:00",
  "disclaimer": "확률은 뉴스 점수 기반의 단순 추정치이며 투자 자문이 아닙니다.",
- "final_up": 14,
+ "final_up": 10,
  "market_up": 5
 }
