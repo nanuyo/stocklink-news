@@ -1,7 +1,7 @@
 {
  "tone": "info",
- "headline": "📅 12/4(금) 실적·지표 — 밤 10시 30분 11월 고용보고서가 핵심, AI주 실적 없음",
- "summary": "오늘 밤 22:30 KST에 11월 고용보고서가 나옵니다. 컨센서스는 비농업 +9만 명(이전 +16.5만), 실업률 4.1%입니다. 0시에는 미시간대 소비자심리 예비치가 나옵니다. 연준이 다음 주 FOMC(12/9)에서 금리를 올릴 것으로 예상되는 가운데 나오는 마지막 고용 지표입니다.",
+ "headline": "📅 12/7(월) 실적·지표 — 오늘 밤 큰 지표·AI 실적 없음, 수요일 FOMC 금리 인상 경계감",
+ "summary": "오늘 밤(미국 월요일)에는 주요 지표와 AI 실적이 없습니다. 미국 지표는 새벽 5시 소비자신용 정도로 보입니다. 시장의 관심은 12/9(수) FOMC 금리 인상 가능성, 12/10(목) 11월 CPI, Broadcom 실적에 쏠려 있습니다.",
  "blocks": [
   {
    "type": "table",
@@ -15,46 +15,18 @@
    ],
    "rows": [
     [
-     "12/4 22:30 / 08:30",
-     "11월 비농업 고용",
-     "+9만 (GS +8만, DB +7.5만)",
-     "+16.5만",
-     "상"
+     "12/8(화) 05:00 / 12/7(월) 15:00",
+     "10월 소비자신용(연준 G.19) — 매달 다섯째 영업일 발표 규칙으로 추정, 공식 확인 안 됨",
+     "확인 안 됨",
+     "9월 연율 +6.4%",
+     "하"
     ],
     [
-     "12/4 22:30 / 08:30",
-     "11월 실업률",
-     "4.1%",
-     "4.1%",
-     "상"
-    ],
-    [
-     "12/4 22:30 / 08:30",
-     "11월 평균시급(전월비)",
-     "+0.3% (DB +0.4%)",
-     "+0.4%",
-     "상"
-    ],
-    [
-     "12/4 22:30 / 08:30",
-     "11월 민간 고용",
-     "+9만",
-     "+15.9만",
-     "중"
-    ],
-    [
-     "12/5 00:00 / 12/4 10:00",
-     "미시간대 소비자심리(12월 예비)",
-     "53.0",
-     "51.5",
-     "중"
-    ],
-    [
-     "12/5 00:00 / 12/4 10:00",
-     "미시간대 5~10년 기대인플레(12월 예비)",
-     "3.3% (GS 전망)",
-     "3.3%",
-     "중"
+     "12/7(월) 장중",
+     "미 국채 입찰(규모·시각 확인 안 됨)",
+     "-",
+     "-",
+     "하"
     ]
    ]
   },
@@ -71,10 +43,10 @@
    "rows": [
     [
      "-",
-     "해당 없음",
+     "시간창 안에 AI 주요 종목 실적 없음",
      "-",
      "-",
-     "12/4 AI주 실적 발표 없음. 이번 주 MRVL(12/1), CRM·SNOW(12/2)는 발표 완료"
+     "Synopsys(SNPS)는 12/9(수) 06:00경 KST(12/8 장 마감 후) 발표. 예상 EPS 4.12달러, 매출 25.6억 달러(Newsquawk)"
     ]
    ]
   },
@@ -82,43 +54,46 @@
    "type": "list",
    "title": "⚠️ 체크포인트",
    "items": [
-    "고용보고서(22:30): 12/9 FOMC 전 마지막 고용 지표입니다. 고용이 강하고 시급이 +0.4%를 넘으면 인상 폭이나 추가 인상 우려가 커져 금리가 오르고, 기술주에는 부담이 될 수 있습니다.",
-    "실업률: 10월 반올림 전 수치가 4.14%라 4.0%로 내려가기는 쉽지 않다고 GS가 봤습니다. 4.2% 이상이면 둔화 신호로 읽힙니다.",
-    "미시간대 기대인플레(0시): 근원 PCE가 전년비 3.3%로 높은 상태라 기대인플레가 오르면 매파 해석이 커집니다. 연준은 블랙아웃 기간이라 위원 발언은 없습니다.",
-    "다음 거래일 미리보기: 12/7(월)에는 확인된 주요 지표·AI 실적이 없습니다. 다음 주 일정은 12/9 FOMC 결정(한국시간 12/10 04:00), 12/9 ADBE(추정), 12/10 AVGO(추정)입니다."
+    "AI주 투자심리: 지난 금요일 나스닥 -2.37%, S&P500 -1.47%. AI주 약세에 11월 고용 -6천 명 쇼크(예상 +9만)가 겹쳤습니다. 월요일 선물도 약세 출발.",
+    "12/10(목) 04:00 KST(12/9 수 14:00 ET) FOMC 결정: 0.25%p 금리 인상이 거의 확실시됩니다. 점도표에 내년 추가 인상이 2회쯤 찍힐지 주목.",
+    "12/10(목) 22:30 KST(08:30 ET) 11월 CPI: 전년 대비 헤드라인 3.7%, 근원 2.9% 예상. Broadcom(EPS 3.83달러, 매출 348.8억 달러 예상)과 Adobe는 12/9(수) 장 마감 후, 국내 시간 12/10(목) 아침에 발표."
    ]
   }
  ],
  "sources": [
   {
-   "title": "BLS December 2026 Release Schedule",
-   "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+   "title": "Newsquawk Weekly Economic Release 7th-11th December 2026",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-7th-11th-december-2026"
   },
   {
-   "title": "Key Events This Week: Jobs, ISMs And Jensen Testifies (ZeroHedge)",
-   "url": "https://www.zerohedge.com/economics/key-events-week-jobs-isms-and-jensen-testifies"
+   "title": "Newsquawk Weekly US Earnings Estimates 7-11th December 2026",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-us-earnings-estimates-7-11th-december-2026-snps-adbe-avgo-the-highlights"
   },
   {
-   "title": "Axios: November jobs economic data preview",
-   "url": "https://www.axios.com/2026/11/30/november-jobs-economic-data-preview"
+   "title": "Trading Economics - Week Ahead Dec 7th",
+   "url": "https://tradingeconomics.com/articles/12042026175734.htm"
   },
   {
-   "title": "Jobs, consumers and businesses will be in focus this week (Boston Globe/AP)",
-   "url": "https://www.bostonglobe.com/2026/11/28/business/us-economy-jobs-consumers-businesses-will-be-in-focus-this-week/"
+   "title": "Wall St Week Ahead-Fed interest rate outlook set to test US stocks (Reuters via Fidelity)",
+   "url": "https://www.fidelity.com/news/article/us-markets/202612060900RTRSNEWSCOMBINED_L6N47F13P_1"
   },
   {
-   "title": "TipRanks: Broadcom earnings date",
-   "url": "https://www.tipranks.com/stocks/CH:1YD/earnings"
+   "title": "US stock futures fall as Fed decision and CPI data loom",
+   "url": "https://scanx.trade/stock-market-news/global/us-stock-futures-fall-fed-decision-cpi-data-loom/58170682"
   },
   {
-   "title": "TheStreet: Earnings, Week of Dec 7 – Dec 11",
-   "url": "https://pro.thestreet.com/earnings/week/2026-12-07"
+   "title": "Federal Reserve Consumer Credit G.19 (2026-11-06)",
+   "url": "https://www.federalreserve.gov/releases/g19/20261106/"
+  },
+  {
+   "title": "StockTitan Earnings Calendar Week of December 7 2026",
+   "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-7-2026"
   }
  ],
  "news_up_pct": null,
  "report": "us_events",
  "title": "AI 미국주식 실적·경제지표 일정",
- "date": "2026-12-04",
- "generated_kst": "2026-12-04T19:40+09:00",
+ "date": "2026-12-07",
+ "generated_kst": "2026-12-07T19:40+09:00",
  "disclaimer": "일정은 변경될 수 있으며 투자 자문이 아닙니다."
 }
