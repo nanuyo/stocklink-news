@@ -1,7 +1,7 @@
 {
  "tone": "info",
- "headline": "📅 12/7(월) 실적·지표 — 오늘 밤 큰 지표·AI 실적 없음, 수요일 FOMC 금리 인상 경계감",
- "summary": "오늘 밤(미국 월요일)에는 주요 지표와 AI 실적이 없습니다. 미국 지표는 새벽 5시 소비자신용 정도로 보입니다. 시장의 관심은 12/9(수) FOMC 금리 인상 가능성, 12/10(목) 11월 CPI, Broadcom 실적에 쏠려 있습니다.",
+ "headline": "📅 12/8(화) 실적·지표 — 밤 10시 반 생산성 수정치, 새벽 6시경 시놉시스(SNPS) 실적",
+ "summary": "오늘 밤 FOMC 회의가 시작됩니다. 지표는 3분기 생산성·단위노동비용 수정치(22:30 KST)가 핵심입니다. AI 관련 실적은 장 마감 후 반도체 설계(EDA) 업체 시놉시스뿐입니다. FOMC 결정과 브로드컴 실적은 목요일 새벽(KST)이라 이번 범위 밖입니다.",
  "blocks": [
   {
    "type": "table",
@@ -15,18 +15,32 @@
    ],
    "rows": [
     [
-     "12/8(화) 05:00 / 12/7(월) 15:00",
-     "10월 소비자신용(연준 G.19) — 매달 다섯째 영업일 발표 규칙으로 추정, 공식 확인 안 됨",
-     "확인 안 됨",
-     "9월 연율 +6.4%",
+     "12/8 20:00 / 12/8 06:00",
+     "NFIB 소기업 낙관지수(11월)",
+     "확인 불가",
+     "97.8",
      "하"
     ],
     [
-     "12/7(월) 장중",
-     "미 국채 입찰(규모·시각 확인 안 됨)",
+     "12/8 22:30 / 12/8 08:30",
+     "3분기 비농업 생산성 수정치(전기비 연율)",
+     "+4.3% (FXEmpire, 다른 출처로 미확인)",
+     "+3.6% (잠정치)",
+     "중"
+    ],
+    [
+     "12/8 22:30 / 12/8 08:30",
+     "3분기 단위노동비용 수정치",
+     "-1.4% (FXEmpire, 다른 출처로 미확인)",
+     "-0.7% (잠정치)",
+     "중"
+    ],
+    [
+     "12/8 종일 / 12/8 종일",
+     "FOMC 정례회의 1일차(결정은 12/10 04:00 KST)",
      "-",
-     "-",
-     "하"
+     "기준금리 3.75~4.00%",
+     "상"
     ]
    ]
   },
@@ -42,11 +56,11 @@
    ],
    "rows": [
     [
-     "-",
-     "시간창 안에 AI 주요 종목 실적 없음",
-     "-",
-     "-",
-     "Synopsys(SNPS)는 12/9(수) 06:00경 KST(12/8 장 마감 후) 발표. 예상 EPS 4.12달러, 매출 25.6억 달러(Newsquawk)"
+     "12/9 06:00경 / 12/8 장후(AMC)",
+     "시놉시스(SNPS)",
+     "$4.12 (위스퍼 $4.28)",
+     "$25.6억",
+     "2027회계연도 가이던스. 회사 제시 EPS $19.04~19.12로 컨센서스 $17.43보다 높음. AI 칩 설계 수요와 앤시스 통합 효과"
     ]
    ]
   },
@@ -54,46 +68,58 @@
    "type": "list",
    "title": "⚠️ 체크포인트",
    "items": [
-    "AI주 투자심리: 지난 금요일 나스닥 -2.37%, S&P500 -1.47%. AI주 약세에 11월 고용 -6천 명 쇼크(예상 +9만)가 겹쳤습니다. 월요일 선물도 약세 출발.",
-    "12/10(목) 04:00 KST(12/9 수 14:00 ET) FOMC 결정: 0.25%p 금리 인상이 거의 확실시됩니다. 점도표에 내년 추가 인상이 2회쯤 찍힐지 주목.",
-    "12/10(목) 22:30 KST(08:30 ET) 11월 CPI: 전년 대비 헤드라인 3.7%, 근원 2.9% 예상. Broadcom(EPS 3.83달러, 매출 348.8억 달러 예상)과 Adobe는 12/9(수) 장 마감 후, 국내 시간 12/10(목) 아침에 발표."
+    "생산성·단위노동비용(22:30): 단위노동비용 하락폭이 커지면 임금발 인플레이션 우려가 줄어듭니다. FOMC 직전 금리 기대에 영향을 줄 수 있습니다.",
+    "시놉시스(새벽 6시경): AI 칩 설계 투자가 이어지는지 확인할 수 있습니다. 2027년 가이던스를 유지하는지에 따라 반도체 장비·설계 종목 심리가 갈립니다.",
+    "FOMC 1일차: 결정은 12/10(목) 04:00 KST, 파월 회견은 04:30입니다. 뉴스퀵은 인상 가능성까지 거론했습니다. 브로드컴(AVGO, EPS $3.83·매출 $349억 예상)은 같은 날 장 마감 후 발표합니다. 오라클 발표일은 아직 공식 확정 전입니다."
    ]
   }
  ],
  "sources": [
   {
-   "title": "Newsquawk Weekly Economic Release 7th-11th December 2026",
-   "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-7th-11th-december-2026"
+   "title": "Week in Focus: December 7-11th 2026 - FOMC, US CPI (Newsquawk)",
+   "url": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
   },
   {
-   "title": "Newsquawk Weekly US Earnings Estimates 7-11th December 2026",
-   "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-us-earnings-estimates-7-11th-december-2026-snps-adbe-avgo-the-highlights"
+   "title": "Economic Calendar December 7-11 2026: Fed First, Then CPI",
+   "url": "https://fattail.ai/fattail-week-ahead-dec-7-11-2026/"
   },
   {
-   "title": "Trading Economics - Week Ahead Dec 7th",
-   "url": "https://tradingeconomics.com/articles/12042026175734.htm"
+   "title": "The Week Ahead: Fed Decision, CPI and Broadcom Test Stock Market Rebound (FXEmpire)",
+   "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-fed-decision-cpi-and-broadcom-test-stock-market-rebound-1650084"
   },
   {
-   "title": "Wall St Week Ahead-Fed interest rate outlook set to test US stocks (Reuters via Fidelity)",
-   "url": "https://www.fidelity.com/news/article/us-markets/202612060900RTRSNEWSCOMBINED_L6N47F13P_1"
+   "title": "Fed and Bank of Canada rate decisions, U.S. inflation data: Crypto Week Ahead (CoinDesk)",
+   "url": "https://coindesk.com/markets/2026/12/07/fed-and-bank-of-canada-rate-decisions-u-s-inflation-data-crypto-week-ahead"
   },
   {
-   "title": "US stock futures fall as Fed decision and CPI data loom",
-   "url": "https://scanx.trade/stock-market-news/global/us-stock-futures-fall-fed-decision-cpi-data-loom/58170682"
+   "title": "Productivity and Costs, Third Quarter 2026, Preliminary (BLS)",
+   "url": "https://www.bls.gov/news.release/pdf/prod2.pdf"
   },
   {
-   "title": "Federal Reserve Consumer Credit G.19 (2026-11-06)",
-   "url": "https://www.federalreserve.gov/releases/g19/20261106/"
+   "title": "U.S. Small Business Confidence Held Steady in October (Morningstar/Dow Jones)",
+   "url": "https://www.morningstar.com/news/dow-jones/202611103314/us-small-business-confidence-held-steady-in-october"
   },
   {
-   "title": "StockTitan Earnings Calendar Week of December 7 2026",
-   "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-7-2026"
+   "title": "Companies Reporting After the Close: Tuesday, December 8, 2026 (Earnings Whispers)",
+   "url": "https://www.earningswhispers.com/calendar/20261208/3"
+  },
+  {
+   "title": "Synopsys, AutoZone, Lululemon, and more set to report earnings Tuesday (Investing.com)",
+   "url": "https://uk.investing.com/news/stock-market-news/synopsys-autozone-lululemon-and-more-set-to-report-earnings-tuesday-93CH-5022959"
+  },
+  {
+   "title": "Synopsys earnings preview (Earnings Whispers)",
+   "url": "https://www.earningswhispers.com/article/SNPS/23360"
+  },
+  {
+   "title": "Key earnings reports to watch this week: Broadcom, Adobe and more (Investing.com)",
+   "url": "https://www.investing.com/news/stock-market-news/key-earnings-reports-to-watch-this-week-broadcom-adobe-and-more-93CH-5071729"
   }
  ],
  "news_up_pct": null,
  "report": "us_events",
  "title": "AI 미국주식 실적·경제지표 일정",
- "date": "2026-12-07",
- "generated_kst": "2026-12-07T19:40+09:00",
+ "date": "2026-12-08",
+ "generated_kst": "2026-12-08T19:40+09:00",
  "disclaimer": "일정은 변경될 수 있으며 투자 자문이 아닙니다."
 }
