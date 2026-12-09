@@ -1,11 +1,11 @@
 {
  "tone": "down",
- "headline": "📉 하락 우세 57% (상승 43%)",
- "summary": "엔비디아는 야간거래에서 4일 연속 하락 뒤 약 2% 반등했습니다. 하지만 10-Q 제출 지연과 내부통제 문제는 아직 풀리지 않았습니다. 삼성전자·SK하이닉스 목표가 하향과 메모리 고점 우려, 수요일 FOMC 금리 인상 전망이 하락 요인입니다. 시장 신호는 엇갈립니다. 정규장 마감 후 SOXX·NVDA·AVGO·AMD는 약보합이었습니다. SK하이닉스는 장 초반 약세를 뒤집고 +2.92%로 마감했고, TSMC(대만)는 -0.47%, ASML은 -1.00%였습니다. 나스닥100 선물 +0.78% (02:45 ET 기준).",
+ "headline": "📉 하락 우세 77% (상승 23%)",
+ "summary": "엔비디아는 오늘(12/9)까지 미뤄진 분기보고서(10-Q)를 내야 합니다. 그 직전 미 법무부가 엔비디아 칩 25억달러어치 대중국 우회 사건의 추가 기소를 공개했습니다. 오늘 연준 금리 인상(25bp 예상)과 내일 젠슨 황의 하원 정보위 출석도 남아 경계 심리가 큽니다. 밤사이 SK하이닉스(-3.23%)와 TSMC(-0.47%)가 내렸고, 시간외 SOXX(-0.63%)·MU(-1.03%)도 약세입니다. NVDA만 시간외 +0.11%로 버텼습니다. 나스닥100 선물 -0.87% (12/09 02:50 ET).",
  "blocks": [
   {
    "type": "table",
-   "title": "📊 시장 가격 신호 (합성 +0.27% → 상승 57%)",
+   "title": "📊 시장 가격 신호 (합성 -0.76% → 상승 31%)",
    "columns": [
     "지표",
     "직전 종가 대비",
@@ -14,53 +14,53 @@
    "rows": [
     [
      "나스닥100 선물",
-     "+0.78%",
-     "12/08 02:45 EST"
+     "-0.87%",
+     "12/09 02:50 EST"
     ],
     [
      "SOXX",
-     "-0.14%",
-     "12/07 19:55 EST"
+     "-0.63%",
+     "12/08 19:55 EST"
     ],
     [
      "NVDA",
-     "-0.42%",
-     "12/07 19:55 EST"
+     "+0.11%",
+     "12/08 19:55 EST"
     ],
     [
      "AVGO",
-     "-0.45%",
-     "12/07 19:55 EST"
+     "-0.39%",
+     "12/08 19:55 EST"
     ],
     [
      "AMD",
-     "-0.44%",
-     "12/07 19:55 EST"
+     "-0.58%",
+     "12/08 19:55 EST"
     ],
     [
      "TSM",
-     "+0.35%",
-     "12/07 19:55 EST"
+     "-0.19%",
+     "12/08 19:55 EST"
     ],
     [
      "MU",
-     "+0.01%",
-     "12/07 19:55 EST"
+     "-1.03%",
+     "12/08 19:55 EST"
     ],
     [
      "TSMC(대만)",
      "-0.47%",
-     "12/08 13:30 CST"
+     "12/09 13:30 CST"
     ],
     [
      "SK하이닉스",
-     "+2.92%",
-     "12/08 15:00 KST"
+     "-3.23%",
+     "12/09 15:00 KST"
     ],
     [
      "ASML(암스테르담)",
-     "-1.00%",
-     "12/07 17:30 CET"
+     "+0.03%",
+     "12/08 17:30 CET"
     ]
    ]
   },
@@ -76,18 +76,25 @@
    ],
    "rows": [
     [
-     "나스닥100 선물 상승 전환, 엔비디아 야간거래 약 2% 반등(4일 연속 하락 후). 10-Q는 수요일 제출 예정 보도",
-     "NVDA, SOX 전반",
-     "2",
-     "0.7",
-     "1.4"
+     "NVDA 시간외 +0.11%, 추가 급락 없이 안정",
+     "NVDA",
+     "1",
+     "0.6",
+     "0.6"
     ],
     [
-     "SK하이닉스 하루 자사주 매입 확대. 장 초반 약세 뒤 +2.92%로 반전 마감",
-     "SK하이닉스, MU",
+     "FOMC 25bp 인상은 대부분 선반영(FedWatch 인상 확률 약 95%)",
+     "SOX 전반",
      "1",
-     "0.8",
-     "0.8"
+     "0.6",
+     "0.6"
+    ],
+    [
+     "브로드컴 오늘 장 마감 후 실적. 컨센서스 매출 349억달러, 회사 가이던스 348억달러로 기대감",
+     "AVGO",
+     "1",
+     "0.5",
+     "0.5"
     ]
    ]
   },
@@ -103,107 +110,125 @@
    ],
    "rows": [
     [
-     "엔비디아 10-Q 아직 미제출(기한 12/9). 내부통제 '중대한 약점'과 감사의견 철회 문제 계속",
-     "NVDA, SOX 전반",
+     "엔비디아 10-Q 제출 기한 오늘. 내부통제 문제와 수출통제 위반 조사, 공시 수정 가능성",
+     "NVDA·SOX 전반",
      "3",
-     "0.7",
-     "2.1"
-    ],
-    [
-     "번스타인, 삼성전자 목표가 44만→23만원·SK하이닉스 270만→160만원 하향. 노무라도 SK하이닉스 하향. 메모리 고점론 확산",
-     "MU, 메모리·HBM",
-     "2",
      "0.9",
-     "1.8"
+     "2.7"
     ],
     [
-     "FOMC 회의 시작. 12/9 금리 0.25%p 인상 전망 우세(일부 보도 약 95% 반영)",
-     "AI 성장주·고밸류 전반",
+     "미 법무부, 엔비디아 칩 탑재 서버 25억달러 대중국 우회 혐의로 중국인 CEO 추가 기소(12/8)",
+     "NVDA·AMD",
      "2",
      "0.8",
      "1.6"
+    ],
+    [
+     "오늘 FOMC 25bp 인상 예상, 2027년 추가 인상 전망",
+     "나스닥·고밸류 AI주",
+     "2",
+     "0.8",
+     "1.6"
+    ],
+    [
+     "SK하이닉스 -3.23%, 삼성전자 -2.46%. 외국인이 하이닉스 6,294억원 순매도",
+     "MU·메모리",
+     "2",
+     "1.0",
+     "2.0"
+    ],
+    [
+     "젠슨 황 12/10 하원 정보위 출석 예정, 불확실성 확대",
+     "NVDA",
+     "2",
+     "0.7",
+     "1.4"
+    ],
+    [
+     "스티펠, 마이크론 목표가 1,500→1,000달러 하향(보도 시점 불명확)",
+     "MU",
+     "1",
+     "0.6",
+     "0.6"
     ]
    ]
   },
   {
    "type": "text",
    "title": "🧮 뉴스 점수 계산",
-   "text": "U = 1.4 + 0.8 = 2.2, D = 2.1 + 1.8 + 1.6 = 5.5 → 뉴스 상승 29% / 하락 71%"
+   "text": "U = 0.6+0.6+0.5 = 1.7, D = 2.7+1.6+1.6+2.0+1.4+0.6 = 9.9 → 뉴스 상승 15% / 하락 85%"
   },
   {
    "type": "list",
    "title": "⏰ 오늘 장중 체크포인트",
    "items": [
-    "12/8 06:00 ET (20:00 KST) NFIB 소기업 낙관지수",
-    "12/8 08:30 ET (22:30 KST) 미국 무역수지",
-    "12/8 FOMC 이틀 회의 시작 (결정은 12/9 14:00 ET = 12/10 04:00 KST)",
-    "엔비디아 10-Q 제출 여부 (기한 12/9, 수요일 제출 예정 보도)",
-    "12/9 장 마감 후 브로드컴(AVGO) 실적 (12/10 오전 KST). 이번 주 어도비 실적도 예정"
+    "09:30 ET (23:30 KST) 미국 정규장 개장. 엔비디아·반도체 첫 흐름 확인",
+    "오늘 중 엔비디아 10-Q 제출 여부와 공시 내용(리스크·내부통제·매출 재분류)",
+    "14:00 ET (12/10 04:00 KST) FOMC 금리 결정(25bp 인상 예상)",
+    "14:30 ET (12/10 04:30 KST) 워시 연준 의장 기자회견",
+    "장 마감 후 브로드컴 4분기 실적. 콜 17:00 ET (12/10 07:00 KST)",
+    "12/10 젠슨 황 하원 정보위 출석"
    ]
   },
   {
    "type": "text",
    "title": "🧮 최종 확률",
-   "text": "뉴스 29% × 0.5 + 시장 신호 57% × 0.5 = 상승 43% / 하락 57%"
+   "text": "뉴스 15% × 0.5 + 시장 신호 31% × 0.5 = 상승 23% / 하락 77%"
   },
   {
    "type": "text",
    "title": "🎯 최근 적중률",
-   "text": "최근 17회 최종 확률 적중 82% (14/17) · 뉴스만 76% (13/17) · 시장 신호만 76% (13/17)"
+   "text": "최근 18회 최종 확률 적중 83% (15/18) · 뉴스만 78% (14/18) · 시장 신호만 72% (13/18)"
   }
  ],
  "sources": [
   {
-   "title": "Fed Decision Looms, Nasdaq Futures Rebound, NVIDIA Up 2.5% in After-Hours Trading",
-   "url": "https://longbridge.com/en/news/308043826"
+   "title": "Nvidia delays 10-Q, admits management failings as scrutiny over Huang mounts",
+   "url": "https://www.brecorder.com/news/40452196/nvidia-delays-10-q-admits-management-failings-as-scrutiny-over-huang-mounts"
   },
   {
-   "title": "Nasdaq Futures Rebound on Nvidia Relief Ahead of Fed Decision",
-   "url": "https://www.atfxcapital.com/en/analysis/market-news/20261207-daily-market-highlight"
+   "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China (CNBC)",
+   "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
   },
   {
-   "title": "Nasdaq futures rise as Nvidia shares rebound before Fed decision",
-   "url": "https://web.matrixnews.in/news/ebdfsgxo6adpi/nasdaq-futures-rise-as-nvidia-shares-rebound-before-fed-decision"
+   "title": "Justice Department indicts Chinese executive in Nvidia chip smuggling case (Yahoo Finance)",
+   "url": "https://finance.yahoo.com/technology/article/justice-department-indicts-chinese-executive-in-nvidia-chip-smuggling-case-174533464.html"
   },
   {
-   "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
-   "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+   "title": "US Stock Futures Rise as Nvidia Gains After Four-Day Rout (Bloomberg)",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-stock-futures-rise-as-nvidia-gains-after-four-day-rout"
   },
   {
-   "title": "Nvidia discloses material weaknesses, delays 10-Q",
-   "url": "https://www.cfodive.com/news/nvidia-discloses-material-weaknesses-delays-10-q-Jensen-Huang/876614/"
+   "title": "U.S. stock futures dip with Fed rate hike, Nvidia filing in focus (Investing.com)",
+   "url": "https://ca.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5003110"
   },
   {
-   "title": "Stock market today: Dow, S&P 500, Nasdaq fall as Nvidia leads chip stocks lower",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html"
+   "title": "삼전·SK하닉 동반 2%대 하락…美 반도체주 약세 지속 (뉴스1)",
+   "url": "https://www.news1.kr/finance/market-exr/6380681"
   },
   {
-   "title": "[특징주] 삼성전자·SK하이닉스 동반 약세…美 반도체주 급락에 메모리 고점론까지",
-   "url": "https://www.ajunews.com/view/20261208090524474"
+   "title": "코스피, FOMC 경계·반도체 약세에 1.27% 하락 마감",
+   "url": "https://www.ziksir.com/news/articleView.html?idxno=156399"
   },
   {
-   "title": "[특징주] 美 반도체 급락에 '삼전닉스' 장 초반 1%대 약세",
-   "url": "https://m.inews24.com/v/2034898"
+   "title": "What to Expect from the Fed's Last Meeting of 2026 (Morningstar)",
+   "url": "https://www.morningstar.com/economy/what-expect-feds-last-meeting-2026"
   },
   {
-   "title": "삼성전자·SK하이닉스 67만원·470만원 부르더니…노무라가 돌연 바꾼 전망",
-   "url": "https://www.wikitree.co.kr/articles/1181304"
+   "title": "Broadcom (AVGO) Q4 2026 Earnings Date (MarketBeat)",
+   "url": "https://www.marketbeat.com/earnings/reports/2026-12-9-broadcom-inc-stock/"
   },
   {
-   "title": "Preview — Barron's",
-   "url": "https://www.morningstar.com/news/dow-jones/202612048627/preview-barrons"
-  },
-  {
-   "title": "The week ahead: Fed meeting, US CPI, Broadcom earnings",
-   "url": "https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-fed-meeting-us-cpi-broadcom-earnings"
+   "title": "Dolphin Daily (Longbridge)",
+   "url": "https://longbridge.com/en/dolphin/post/45646624"
   }
  ],
- "news_up_pct": 29,
+ "news_up_pct": 15,
  "report": "us_premarket",
  "title": "미국장 개장 전 AI·반도체 브리핑",
- "date": "2026-12-08",
- "generated_kst": "2026-12-08T17:00+09:00",
+ "date": "2026-12-09",
+ "generated_kst": "2026-12-09T17:00+09:00",
  "disclaimer": "확률은 뉴스 점수 기반의 단순 추정치이며 투자 자문이 아닙니다.",
- "final_up": 43,
- "market_up": 57
+ "final_up": 23,
+ "market_up": 31
 }
