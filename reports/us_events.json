@@ -1,7 +1,7 @@
 {
  "tone": "info",
- "headline": "📅 12/10(목) KST 실적·지표 — 새벽 4시 FOMC 금리 인상 여부, 6시대 브로드컴·어도비 실적",
- "summary": "Fed는 0.25%p 인상(상단 4.00%→4.25%)이 유력하다는 전망이 우세하고, 워시 의장의 기자회견이 핵심입니다. 장 마감 후에는 브로드컴(AVGO)의 AI 매출과 가이던스가 AI 반도체주 방향을 가를 전망입니다.",
+ "headline": "📅 12/11(금) KST 실적·지표 — 오늘 밤 22:30 미국 11월 CPI가 핵심, AI주는 시에나(CIEN) 장전 실적",
+ "summary": "연준이 어제(12/9) 금리를 25bp 올린 것으로 보도된 직후라 오늘 밤 22:30 CPI와 실업수당청구에 시선이 쏠립니다. AI 관련 실적은 21:00 시에나(광통신) 장전 발표 한 건입니다. 브로드컴·어도비는 어제 장 마감 후 이미 발표했습니다.",
  "blocks": [
   {
    "type": "table",
@@ -15,39 +15,46 @@
    ],
    "rows": [
     [
-     "12/10 00:00 / 12/9 10:00",
-     "11월 기존주택판매",
-     "368만 건",
-     "375만 건",
-     "하"
-    ],
-    [
-     "12/10 00:00 / 12/9 10:00",
-     "10월 도매재고(확정)",
-     "0.9%",
-     "0.9%",
-     "하"
-    ],
-    [
-     "12/10 00:30 / 12/9 10:30",
-     "EIA 원유재고",
-     "500만 배럴",
-     "330만 배럴",
-     "하"
-    ],
-    [
-     "12/10 04:00 / 12/9 14:00",
-     "FOMC 금리결정(현 3.75~4.00%)",
-     "4.25%(0.25%p 인상)",
-     "4.00%",
+     "22:30 / 08:30",
+     "11월 CPI (전월비)",
+     "0.0% (-0.1% 전망도 있음)",
+     "0.4%",
      "상"
     ],
     [
-     "12/10 04:30 / 12/9 14:30",
-     "워시 의장 기자회견",
-     "-",
-     "-",
+     "22:30 / 08:30",
+     "11월 CPI (전년비)",
+     "3.7%",
+     "3.7%",
      "상"
+    ],
+    [
+     "22:30 / 08:30",
+     "11월 근원 CPI (전월비)",
+     "0.2% (0.3% 전망도 있음)",
+     "0.3%",
+     "상"
+    ],
+    [
+     "22:30 / 08:30",
+     "11월 근원 CPI (전년비)",
+     "2.9%",
+     "2.6%",
+     "상"
+    ],
+    [
+     "22:30 / 08:30",
+     "신규 실업수당청구 (12/4 주간)",
+     "19.3만",
+     "18.1만",
+     "중"
+    ],
+    [
+     "익일 04:00 / 14:00",
+     "11월 재무부 월간 재정수지",
+     "-",
+     "-",
+     "하"
     ]
    ]
   },
@@ -63,74 +70,67 @@
    ],
    "rows": [
     [
-     "12/10 06:15 / 12/9 16:15 (장후)",
-     "AVGO 브로드컴 FY26 4Q",
-     "$3.83",
-     "$348.8억",
-     "회사 가이던스: AI 매출 $217억. FY27 AI 매출 2배($1,150억) 목표 유지 여부, 구글 주문 관련 루머"
-    ],
-    [
-     "12/10 06:05 / 12/9 16:05 (장후)",
-     "ADBE 어도비 FY26 4Q",
-     "$6.33",
-     "$68.3억",
-     "생성형 AI(Firefly) 수익화, FY27 가이던스(다음 분기 EPS 예상 $6.78)"
+     "21:00 / 07:00 (장전)",
+     "CIEN 시에나",
+     "$2.08",
+     "17.6억 달러",
+     "회사 가이던스는 17.5억±0.5억 달러. AI 클라우드 광통신 주문, 85억 달러 수주잔고, 2027년 공급 제약 여부"
     ]
    ]
   },
   {
    "type": "list",
-   "title": "⚠️ 체크포인트",
+   "title": "⚠️체크포인트",
    "items": [
-    "FOMC(KST 04:00): 시장은 인상을 기본으로 봅니다. 동결하거나 2027년 추가 인상을 시사하는지에 따라 금리와 기술주 변동성이 커질 수 있습니다. 결정은 다음 날 CPI 발표 전에 나옵니다.",
-    "브로드컴(KST 06:15): AI 매출이 $217억을 넘는지와 다음 분기 가이던스(매출 예상 $370.5억)가 핵심입니다. NVDA·MRVL 등 AI 반도체주 시간외 거래에 바로 반영됩니다.",
-    "배경: 'OpenAI가 연말 매출 목표에 미달했다'는 보도로 AI 성장 우려가 다시 나오는 중입니다.",
-    "다음 일정 미리보기: 12/10(목) 22:30 KST(08:30 ET)에 11월 CPI가 나옵니다(헤드라인 전년비 예상 3.7%). 신규 실업수당청구(예상 19.3만), 시에나(CIEN) 장전 실적도 같은 날입니다. 오라클은 12/14(월) 장후에 발표합니다."
+    "22:30 CPI: 연준이 25bp 인상(4.00~4.25%)한 다음 날입니다. 근원 CPI 전년비가 2.9%면 5월 이후 최고라 추가 인상 우려를 키울 수 있습니다. 전월비 예상치가 기관마다 달라 결과에 따른 변동성에 주의하세요.",
+    "CPI 연간 비교는 왜곡될 수 있습니다: 2025년 셧다운으로 기저가 낮아 근원 전년비가 올라 보이는 효과가 있습니다.",
+    "21:00 시에나 실적: 어제 브로드컴이 실적·전망 모두 예상을 넘겨 AI 네트워킹 기대가 높습니다. 수주와 가이던스가 광통신·AI 인프라주 분위기를 좌우할 수 있습니다.",
+    "참고: 오라클 실적은 12/14(월) 장 마감 후입니다. 금요일(12/11)에는 미국 주요 지표가 없고, 같은 날 정부 예산 시한이 있습니다."
    ]
   }
  ],
  "sources": [
   {
-   "title": "Newsquawk Weekly Economic Release 7th-11th December 2026",
-   "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-7th-11th-december-2026"
+   "title": "Week in Focus: December 7-11th 2026 (Newsquawk)",
+   "url": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
   },
   {
-   "title": "Newsquawk Weekly US Earnings Estimates: 7-11th December 2026",
+   "title": "Newsquawk Weekly US Earnings Estimates 7-11th December 2026",
    "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-us-earnings-estimates-7-11th-december-2026-snps-adbe-avgo-the-highlights"
   },
   {
-   "title": "ActionForex Economic Calendar 12/7-12/11",
+   "title": "ActionForex Economic Calendar Dec 7-11, 2026",
    "url": "https://www.actionforex.com/economic-calendar/663156-summary-12-7-12-11-2/"
   },
   {
-   "title": "What to Expect from the Fed's Last Meeting of 2026 (Morningstar)",
-   "url": "https://www.morningstar.com/economy/what-expect-feds-last-meeting-2026"
+   "title": "Trading Economics Week Ahead - Dec 7th",
+   "url": "https://tradingeconomics.com/articles/12042026175734.htm"
   },
   {
-   "title": "December Fed Meeting 2026 (Kiplinger)",
-   "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+   "title": "Finviz: The Week Ahead - Fed Meeting, Broadcom Earnings",
+   "url": "https://finviz.com/news/429896/the-week-ahead-fed-meeting-broadcom-earnings"
   },
   {
-   "title": "What to expect from the Fed as Warsh weighs hot inflation (Euronews)",
-   "url": "https://www.euronews.com/2026/10/27/what-to-expect-from-the-fed-as-warsh-weighs-hot-inflation-oil-and-us-midterms"
+   "title": "Preview: Due December 10 - U.S. November CPI (Continuum Economics)",
+   "url": "https://continuumeconomics.com/a/709c624a/preview-due-december-10-us-november-cpi-gasoline-to-slip-but-core-rate-to-remain-firm"
   },
   {
-   "title": "Broadcom Earnings Due Dec 9, AI Sales Guided to $21.7B",
-   "url": "https://www.heygotrade.com/en/news/broadcom-earnings-preview-ai-revenue-guidance/"
+   "title": "Consumer Price Index Seen Down 0.1% Over Month — Data Week Ahead (Morningstar/Dow Jones)",
+   "url": "https://www.morningstar.com/news/dow-jones/202612046105/consumer-price-index-seen-down-01-over-month-data-week-ahead"
   },
   {
-   "title": "What to Watch When Broadcom Reports on Dec. 9 (Motley Fool)",
-   "url": "https://fool.com/investing/2026/12/02/what-to-watch-when-broadcom-reports-on-dec-9"
+   "title": "Ciena announces reporting date for fiscal Q4 and year end 2026 results",
+   "url": "https://finviz.com/news/421814/ciena-announces-reporting-date-and-web-broadcast-for-fiscal-fourth-quarter-and-year-end-2026-results"
   },
   {
-   "title": "Oracle Sets the Date for its Q2 FY2027 Earnings Announcement",
+   "title": "Oracle Sets the Date for its Second Quarter Fiscal Year 2027 Earnings Announcement",
    "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
   }
  ],
  "news_up_pct": null,
  "report": "us_events",
  "title": "AI 미국주식 실적·경제지표 일정",
- "date": "2026-12-09",
- "generated_kst": "2026-12-09T19:40+09:00",
+ "date": "2026-12-10",
+ "generated_kst": "2026-12-10T19:40+09:00",
  "disclaimer": "일정은 변경될 수 있으며 투자 자문이 아닙니다."
 }
