@@ -1,7 +1,7 @@
 {
  "tone": "info",
- "headline": "📅 12/11(금) KST 실적·지표 — 오늘 밤 22:30 미국 11월 CPI가 핵심, AI주는 시에나(CIEN) 장전 실적",
- "summary": "연준이 어제(12/9) 금리를 25bp 올린 것으로 보도된 직후라 오늘 밤 22:30 CPI와 실업수당청구에 시선이 쏠립니다. AI 관련 실적은 21:00 시에나(광통신) 장전 발표 한 건입니다. 브로드컴·어도비는 어제 장 마감 후 이미 발표했습니다.",
+ "headline": "📅 12/11(금) 실적·지표 — 오늘 밤 AI 실적·주요 지표 없음, 연준 위원 발언과 셧다운 마감만 체크",
+ "summary": "12/11(금) 미국 장에는 AI주 실적도, 주요 경제지표도 없습니다. 연준 위원 4명의 발언과 연방 예산 시한(금요일 자정 만료)이 변수입니다. 다음 큰 이벤트는 월요일 오라클 실적(장 마감 후)과 화요일 PPI(12/15 08:30 ET)입니다.",
  "blocks": [
   {
    "type": "table",
@@ -15,46 +15,39 @@
    ],
    "rows": [
     [
-     "22:30 / 08:30",
-     "11월 CPI (전월비)",
-     "0.0% (-0.1% 전망도 있음)",
-     "0.4%",
-     "상"
-    ],
-    [
-     "22:30 / 08:30",
-     "11월 CPI (전년비)",
-     "3.7%",
-     "3.7%",
-     "상"
-    ],
-    [
-     "22:30 / 08:30",
-     "11월 근원 CPI (전월비)",
-     "0.2% (0.3% 전망도 있음)",
-     "0.3%",
-     "상"
-    ],
-    [
-     "22:30 / 08:30",
-     "11월 근원 CPI (전년비)",
-     "2.9%",
-     "2.6%",
-     "상"
-    ],
-    [
-     "22:30 / 08:30",
-     "신규 실업수당청구 (12/4 주간)",
-     "19.3만",
-     "18.1만",
-     "중"
-    ],
-    [
-     "익일 04:00 / 14:00",
-     "11월 재무부 월간 재정수지",
+     "12/11 23:40 / 09:40",
+     "바킨 리치먼드 연은 총재 발언",
      "-",
      "-",
      "하"
+    ],
+    [
+     "12/11 23:40 / 09:40",
+     "굴스비 시카고 연은 총재 발언",
+     "-",
+     "-",
+     "하"
+    ],
+    [
+     "12/12 04:00 / 14:00",
+     "월러 연준 이사 발언",
+     "-",
+     "-",
+     "중"
+    ],
+    [
+     "12/12 04:15 / 14:15",
+     "쿡 연준 이사 발언",
+     "-",
+     "-",
+     "하"
+    ],
+    [
+     "12/12 14:00 / 00:00(토)",
+     "연방정부 예산 시한 만료(셧다운 여부)",
+     "예측시장 셧다운 확률 약 16%",
+     "11월 중순 약 44%",
+     "중"
     ]
    ]
   },
@@ -70,67 +63,55 @@
    ],
    "rows": [
     [
-     "21:00 / 07:00 (장전)",
-     "CIEN 시에나",
-     "$2.08",
-     "17.6억 달러",
-     "회사 가이던스는 17.5억±0.5억 달러. AI 클라우드 광통신 주문, 85억 달러 수주잔고, 2027년 공급 제약 여부"
+     "-",
+     "해당 없음",
+     "-",
+     "-",
+     "금요일 장전·장후 모두 주요 실적 없음"
     ]
    ]
   },
   {
    "type": "list",
-   "title": "⚠️체크포인트",
+   "title": "⚠️ 체크포인트",
    "items": [
-    "22:30 CPI: 연준이 25bp 인상(4.00~4.25%)한 다음 날입니다. 근원 CPI 전년비가 2.9%면 5월 이후 최고라 추가 인상 우려를 키울 수 있습니다. 전월비 예상치가 기관마다 달라 결과에 따른 변동성에 주의하세요.",
-    "CPI 연간 비교는 왜곡될 수 있습니다: 2025년 셧다운으로 기저가 낮아 근원 전년비가 올라 보이는 효과가 있습니다.",
-    "21:00 시에나 실적: 어제 브로드컴이 실적·전망 모두 예상을 넘겨 AI 네트워킹 기대가 높습니다. 수주와 가이던스가 광통신·AI 인프라주 분위기를 좌우할 수 있습니다.",
-    "참고: 오라클 실적은 12/14(월) 장 마감 후입니다. 금요일(12/11)에는 미국 주요 지표가 없고, 같은 날 정부 예산 시한이 있습니다."
+    "월러 이사 발언(KST 토 04:00): 12/9 연준이 금리를 0.25%p 올려 4.00~4.25%가 됐습니다. 추가 인상 신호가 나오는지 봐야 합니다.",
+    "예산 시한: 금요일 자정에 만료됩니다. 셧다운이 되면 12/15 PPI 등 지표 발표가 늦어질 수 있습니다. 상원은 3월까지의 임시예산을 논의 중입니다.",
+    "시장 분위기: 11월 CPI(전월비 -0.1%, 전년비 3.7%, 근원 2.9%)는 예상과 같았습니다. 그래도 목요일 S&P500은 -2.9%로 급락했습니다. 반등할지 확인이 필요합니다.",
+    "다음 거래일 미리보기: 12/14(월) 장 마감 후(KST 12/15 06시 이후) 오라클(ORCL) FY27 2분기 실적. 12/15(화) 08:30 ET(KST 22:30) 11월 PPI."
    ]
   }
  ],
  "sources": [
   {
-   "title": "Week in Focus: December 7-11th 2026 (Newsquawk)",
-   "url": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
+   "title": "Stock Market Week Ahead (Dec 7-11): Fed Decision Wednesday, November CPI Thursday, Broadcom, Adobe and Costco Report",
+   "url": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026"
   },
   {
-   "title": "Newsquawk Weekly US Earnings Estimates 7-11th December 2026",
-   "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-us-earnings-estimates-7-11th-december-2026-snps-adbe-avgo-the-highlights"
+   "title": "The Week Ahead: Fed Decision, CPI and Broadcom Test Stock Market Rebound",
+   "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-fed-decision-cpi-and-broadcom-test-stock-market-rebound-1650084"
   },
   {
-   "title": "ActionForex Economic Calendar Dec 7-11, 2026",
-   "url": "https://www.actionforex.com/economic-calendar/663156-summary-12-7-12-11-2/"
+   "title": "BLS PPI release schedule",
+   "url": "https://www.bls.gov/schedule/news_release/ppi.htm"
   },
   {
-   "title": "Trading Economics Week Ahead - Dec 7th",
-   "url": "https://tradingeconomics.com/articles/12042026175734.htm"
-  },
-  {
-   "title": "Finviz: The Week Ahead - Fed Meeting, Broadcom Earnings",
-   "url": "https://finviz.com/news/429896/the-week-ahead-fed-meeting-broadcom-earnings"
-  },
-  {
-   "title": "Preview: Due December 10 - U.S. November CPI (Continuum Economics)",
-   "url": "https://continuumeconomics.com/a/709c624a/preview-due-december-10-us-november-cpi-gasoline-to-slip-but-core-rate-to-remain-firm"
-  },
-  {
-   "title": "Consumer Price Index Seen Down 0.1% Over Month — Data Week Ahead (Morningstar/Dow Jones)",
-   "url": "https://www.morningstar.com/news/dow-jones/202612046105/consumer-price-index-seen-down-01-over-month-data-week-ahead"
-  },
-  {
-   "title": "Ciena announces reporting date for fiscal Q4 and year end 2026 results",
-   "url": "https://finviz.com/news/421814/ciena-announces-reporting-date-and-web-broadcast-for-fiscal-fourth-quarter-and-year-end-2026-results"
+   "title": "BLS December 2026 release schedule",
+   "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
   },
   {
    "title": "Oracle Sets the Date for its Second Quarter Fiscal Year 2027 Earnings Announcement",
    "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
+  },
+  {
+   "title": "Broadcom and Adobe Earnings on 9 December: What to Watch",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/broadcom-adobe-earnings-december-9-2026"
   }
  ],
  "news_up_pct": null,
  "report": "us_events",
  "title": "AI 미국주식 실적·경제지표 일정",
- "date": "2026-12-10",
- "generated_kst": "2026-12-10T19:40+09:00",
+ "date": "2026-12-11",
+ "generated_kst": "2026-12-11T19:40+09:00",
  "disclaimer": "일정은 변경될 수 있으며 투자 자문이 아닙니다."
 }
