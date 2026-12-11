@@ -1,7 +1,7 @@
 {
- "tone": "down",
- "headline": "🌅 [12/10(목)] 간밤 미국증시 — AI 자금난·추가 긴축 공포에 3대 지수 3% 안팎 급락",
- "summary": "엔비디아가 투자한 엔스케일이 AI 데이터센터 공사를 멈춘 데다 연준 추가 인상 우려까지 겹치면서 다우는 3.13% 내려 11월 5일 이후 최악의 하루를 보냈습니다. 나스닥은 3.03%, 반도체지수는 4.7% 급락했고, 브로드컴만 실적 호조로 올랐습니다.",
+ "tone": "up",
+ "headline": "🌅 [12/11(금) ET] 간밤 미국증시 — 브로드컴 9% 급등에 반도체 반등, 나스닥 +1.09%·다우는 유가 급락에 약세",
+ "summary": "전날 폭락 뒤 반도체주가 반등해 나스닥은 1.09% 올랐습니다. 반면 유가가 6% 급락하며 에너지주가 다우를 끌어내렸습니다. 연준 금리 인상과 AI 자금조달 우려로 3대 지수 모두 주간 기준 3% 안팎 하락했습니다.",
  "blocks": [
   {
    "type": "table",
@@ -14,33 +14,33 @@
    "rows": [
     [
      "다우",
-     "49,148.59",
-     "-3.13%"
+     "48,993.88",
+     "-0.31%"
     ],
     [
      "S&P 500",
-     "7,046.57",
-     "-2.91%"
+     "7,066.17",
+     "+0.28%"
     ],
     [
      "나스닥 종합",
-     "23,334.34",
-     "-3.03%"
+     "23,587.96",
+     "+1.09%"
     ],
     [
      "러셀 2000",
-     "2,653.03",
-     "-2.99%"
+     "2,646.16",
+     "-0.26%"
     ],
     [
      "필라델피아 반도체(SOX)",
-     "확인 불가",
-     "약 -4.7%"
+     "종가 확인 불가",
+     "장중 +4% 이상 (SMH +3.27%)"
     ],
     [
      "VIX",
-     "약 26.2",
-     "+26%대"
+     "23.25",
+     "-11.36%"
     ]
    ]
   },
@@ -55,38 +55,38 @@
    "rows": [
     [
      "미 국채 10년물",
-     "약 4.93%",
-     "소폭 하락 (CPI 직후 4.99%까지 상승)"
+     "4.88%",
+     "-4.6bp (이투데이 4.89%, -2bp)"
     ],
     [
      "미 국채 2년물",
-     "약 4.78%",
-     "보합"
+     "확인 불가",
+     "-"
     ],
     [
      "달러인덱스",
-     "약 105.7",
-     "+1.0% (2025년 3월 이후 최고)"
+     "105.49",
+     "-0.17%"
     ],
     [
      "원/달러(야간)",
      "확인 불가",
-     "달러 강세로 원화 약세 압력"
+     "-"
     ],
     [
      "WTI",
-     "약 $81.4~81.9",
-     "소폭 하락"
+     "$77 안팎",
+     "-6% 안팎 (8월 이후 최저)"
     ],
     [
      "금",
-     "약 $3,705~3,714",
-     "-2.3~2.5%"
+     "$3,745 안팎",
+     "보합"
     ],
     [
      "비트코인",
-     "약 $47,000",
-     "-5~7%"
+     "$46,700 안팎",
+     "-1.3% 안팎"
     ]
    ]
   },
@@ -100,99 +100,99 @@
    ],
    "rows": [
     [
-     "엔비디아",
-     "-5.5%",
-     "엔스케일 공사 중단과 젠슨 황 의회 출석 부담. 연중 최저가 근접"
+     "브로드컴(AVGO)",
+     "+8.72%",
+     "4분기 AI 칩 매출 245% 증가, 4거래일 연속 상승"
     ],
     [
-     "마이크로소프트",
-     "-3.56%",
-     "AI 투자 자금난 우려로 빅테크 동반 약세"
+     "마이크론(MU)",
+     "+6.62%",
+     "AI 자동차용 칩 출하 시작"
     ],
     [
-     "애플",
-     "-3.08%",
-     "시장 전반 매도"
-    ],
-    [
-     "아마존",
-     "-2.97%",
-     "시장 전반 매도"
-    ],
-    [
-     "알파벳",
-     "약 -3%",
-     "빅테크 동반 약세 (정확한 수치 미확인)"
-    ],
-    [
-     "메타",
-     "확인 불가",
-     "정확한 수치 미확인"
-    ],
-    [
-     "테슬라",
-     "-0.33%",
-     "상대적으로 선방"
-    ],
-    [
-     "브로드컴",
-     "+2.0%",
-     "AI 반도체 매출 245% 증가. 가이던스 상향"
+     "메타(META)",
+     "+5.85%",
+     "JP모건 2027년 인터넷 최선호주 선정"
     ],
     [
      "AMD",
-     "-6.9%",
-     "반도체주 투매"
+     "+3%대",
+     "반도체 저가매수"
     ],
     [
-     "인텔",
-     "-7.4%",
-     "반도체주 투매"
+     "엔비디아(NVDA)",
+     "+1.56%",
+     "장중 52주 신저가 뒤 반등"
     ],
     [
-     "마이크론",
-     "-3.97%",
-     "전날 11% 급등 뒤 반락"
+     "아마존(AMZN)",
+     "+1.00%",
+     "JP모건 최선호주"
     ],
     [
-     "SK하이닉스 ADR",
-     "-6.85%",
-     "AI 메모리주 동반 급락"
+     "테슬라(TSLA)",
+     "+0.4%",
+     "보합권"
     ],
     [
-     "캐터필러",
-     "-7.8%",
-     "엔스케일 데이터센터에 발전기 공급 예정. 다우 최대 낙폭"
+     "마이크로소프트(MSFT)",
+     "-0.38%",
+     "약보합"
     ],
     [
-     "네비우스",
-     "-9.9%",
-     "네오클라우드 자금 조달 우려"
+     "애플(AAPL)",
+     "-0.81%",
+     "약세"
     ],
     [
-     "코어위브",
-     "-6.4%",
-     "네오클라우드 자금 조달 우려"
+     "알파벳(GOOGL)",
+     "-1.15%",
+     "약세"
     ],
     [
-     "GE 버노바",
-     "-6.7%",
-     "AI 전력 인프라주 약세"
+     "TSMC(TSM)",
+     "확인 불가",
+     "-"
     ],
     [
-     "샌디스크",
-     "-8.5%",
-     "메모리주 약세"
+     "RH",
+     "-22.61%",
+     "4분기 매출 성장 전망 하향"
     ],
     [
-     "시에나",
-     "-11.6%",
-     "이익이 예상에 못 미침"
+     "게임스톱(GME)",
+     "-17.56%",
+     "신주 최대 6억주 발행 신청"
     ],
     [
-     "버켄스탁",
-     "-23%",
-     "2027 회계연도 전망이 예상 하회"
+     "아이렌(IREN)",
+     "-12.23%",
+     "Nscale 데이터센터 중단, 네오클라우드 약세"
+    ],
+    [
+     "델(DELL)",
+     "-8.85%",
+     "Nscale 익스포저 우려"
+    ],
+    [
+     "코어위브(CRWV)",
+     "-7.24%",
+     "AI 인프라 자금조달 우려"
+    ],
+    [
+     "유나이티드항공(UAL)",
+     "+10.81%",
+     "유가 급락에 항공주 강세"
+    ],
+    [
+     "쇼피파이(SHOP)",
+     "+10.31%",
+     "실적 후 급락 뒤 반등"
+    ],
+    [
+     "엑슨모빌·셰브론",
+     "-5.26%·-5.53%",
+     "유가 급락"
     ]
    ]
   },
@@ -200,89 +200,70 @@
    "type": "list",
    "title": "🏭 섹터 동향",
    "items": [
-    "S&P 500 11개 섹터 모두 하락. 올해 가장 광범위한 매도세",
-    "가장 약했던 곳: 반도체·네오클라우드·AI 전력 인프라(캐터필러·GE 버노바)",
-    "은행주(KBW 은행 ETF -3%)와 주택건설주(레나 -4.3%)도 약세. 금리 부담 때문",
-    "상대적 선방: 브로드컴(실적 효과)과 테슬라"
-   ]
-  },
-  {
-   "type": "list",
-   "title": "🌙 장 마감 후 실적·시간외",
-   "items": [
-    "코스트코: 주당순이익 $5.66로 예상($4.94) 상회. 일회성 이익 포함. 시간외 +0.3~0.9%",
-    "RH: 매출·이익 모두 예상 하회, 연간 전망 하향. 시간외 약 -11%",
-    "플래닛랩스: 실적은 예상 상회했지만 4분기 가이던스가 기대 이하. 시간외 약 -17%",
-    "스티치픽스: 매출·주당순이익 모두 예상 상회"
+    "강세: 커뮤니케이션 +1.32%, 기술 +1.21%, 임의소비재 +0.80%",
+    "약세: 에너지 -4.81%, 유틸리티 -2.50%, 필수소비재 -0.70%",
+    "항공주는 연료비 하락 기대로 급등, 네오클라우드는 이틀째 약세"
    ]
   },
   {
    "type": "list",
    "title": "📰 시장을 움직인 이유",
    "items": [
-    "엔비디아가 투자한 엔스케일이 자금 조달 문제로 웨스트버지니아 AI 데이터센터(앤트로픽용) 공사를 중단. 'AI 돈맥경화' 우려 확산",
-    "11월 CPI는 전월비 -0.1%, 전년비 +3.7%로 예상 부합. 근원 CPI는 전년비 2.9%로 10월(2.6%)보다 상승폭 확대(일부 보도)",
-    "연준은 전날 금리를 4.00~4.25%로 0.25%p 올리고 2027년 두 차례 추가 인상을 시사. 1월 인상 확률 약 80%",
-    "신규 실업수당 청구 19.3만 건으로 예상(19.2만)에 대체로 부합",
-    "트럼프 대통령이 연준의 금리 정책을 '미쳤다'고 비판. 머스크는 'AI 부채 위기가 이미 왔다'고 언급"
+    "브로드컴 AI 칩 호실적이 반도체 저가매수를 불렀습니다. SOXL은 10.37% 급등했습니다.",
+    "유가 6% 급락: 미 하원이 이란 전쟁 권한 제한 결의안을 통과시켰고 이스라엘 정권이 교체됐습니다. 호르무즈 해협 통행도 늘었습니다.",
+    "연준이 9일 0.25%p 올려 금리를 4.00~4.25%로 맞췄습니다. 월러·굴스비는 추가 인상을 시사하는 매파 발언을 했습니다.",
+    "11월 CPI는 전년 대비 3.7%로 전월과 같았습니다(10일 발표, 예상치 확인 불가). 인플레이션 정체 우려가 남아 있습니다.",
+    "Nscale 데이터센터 중단과 텍사스 AI 프로젝트 지연으로 AI 인프라 자금조달 우려가 이어졌습니다."
    ]
   },
   {
    "type": "list",
    "title": "🇰🇷 오늘 한국 증시 시사점",
    "items": [
-    "반도체: SOX가 약 4.7% 내리고 SK하이닉스 ADR이 6.85% 급락. 삼성전자·SK하이닉스 등 메모리주 하락 압력이 큼",
-    "전력기기·AI 인프라: 캐터필러·GE 버노바 급락으로 국내 전력기기·변압기주 투자심리 위축 가능",
-    "환율·수급: 달러인덱스가 1% 올라 원화 약세 압력. 외국인 매도 주의. 2차전지는 테슬라가 선방해 상대적으로 영향이 작을 수 있음"
+    "반도체: 마이크론 +6.6%, SK하이닉스 ADR +3.39%로 삼성전자·SK하이닉스 반등 기대가 큽니다. 11일 코스피는 -5.36%, 하이닉스는 -8.12% 폭락했습니다(12일은 토요일이라 첫 반영은 14일 월요일).",
+    "외국인 수급: 11일 약 2조7천억원 순매도. 14일 매도세가 진정되는지가 관건입니다. 18일 마이크론 실적이 다음 분수령입니다.",
+    "정유·항공: 유가 급락으로 정유주는 부담, 항공주는 수혜가 예상됩니다. 2차전지 관련 직접 재료는 없었습니다."
    ]
   }
  ],
  "sources": [
   {
-   "title": "Dow drops 1,500 points for worst day since early November as Nvidia nears new 2026 low (CNBC)",
-   "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+   "title": "Stock Market Today, Dec. 11: Broadcom Jumps Nearly 9% as Nasdaq Bounces, but Dow Slips",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/"
   },
   {
-   "title": "How major US stock indexes fared Thursday 12/10/2026 (AP via Yahoo Finance)",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html"
+   "title": "Stock market today: Dow, S&P 500, Nasdaq post weekly losses after volatile sell-off",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
   },
   {
-   "title": "Dow plummets after inflation report as interest rate, AI fears mount (Yahoo Finance)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/dow-plummets-1-100-points-172815623.html"
+   "title": "S&P 500 +0.28% as chips rebound and oil falls 6%",
+   "url": "https://swingfolio.com/daily/us/2026-12-11/afternoon"
   },
   {
-   "title": "Dow sinks 1,587 points, its worst day since Nov. 5, as S&P 500 drops 2.9% (MLQ/AP)",
-   "url": "https://mlq.ai/news/dow-sinks-1587-points-its-worst-day-since-nov-5-as-sp-500-drops-29/"
+   "title": "Weekly Market Summary: Wall Street Ends a Turbulent Week (Dec 11, 2026)",
+   "url": "https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/"
   },
   {
-   "title": "뉴욕증시, AIㆍ인플레이션ㆍ긴축 삼중고에 급락⋯나스닥 3.03%↓ (이투데이)",
-   "url": "https://www.etoday.co.kr/news/view/2659629"
+   "title": "너무 떨어졌나…반도체주 반등에 나스닥 1.09%↑[뉴욕마감]",
+   "url": "https://news.mtn.co.kr/article/2026121206444323638"
   },
   {
-   "title": "뉴욕증시, 추가 긴축·AI '돈맥경화' 불안에 급락…다우 3.1%↓ (글로벌이코노믹)",
-   "url": "https://www.getnews.co.kr/news/articleView.html?idxno=890353"
+   "title": "뉴욕증시, 기술주 반등·에너지주 급락에 혼조⋯나스닥 1.1%↑ [종합]",
+   "url": "https://www.etoday.co.kr/news/view/2660010"
   },
   {
-   "title": "'근원 CPI+AI 자금난' 더블악재 美 증시 강타 … 반도체 지수 4.69% 급락 (뉴데일리)",
-   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/11/2026121150005.html"
+   "title": "마이크론 6%·브로드컴 8% 급등…삼성전자·SK하이닉스, 월요일 반등할까",
+   "url": "https://www.daily25news.com/news/articleView.html?idxno=10106"
   },
   {
-   "title": "Broadcom Shares Rise as Quarterly Revenue Increases 97% (Yahoo Finance)",
-   "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-shares-rise-quarterly-revenue-104840799.html"
-  },
-  {
-   "title": "Which companies reported earnings after the bell today? Costco, RH, Planet Labs (aktiencheck)",
-   "url": "https://aktiencheck.de/artikel/quartalszahlen-nachboerslich-10-dezember-2026-costco-rh-planet-labs-en"
-  },
-  {
-   "title": "Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027 (Yahoo Finance)",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html"
+   "title": "뉴욕증시, 반도체주 반등에 혼조 마감…나스닥 1.09%↑",
+   "url": "https://bloomingbit.io/feed/news/126442"
   }
  ],
  "news_up_pct": null,
  "report": "us_close",
  "title": "간밤 미국증시 브리핑",
- "date": "2026-12-11",
- "generated_kst": "2026-12-11T07:48+09:00",
+ "date": "2026-12-12",
+ "generated_kst": "2026-12-12T07:48+09:00",
  "disclaimer": "투자 자문이 아닌 정보 요약입니다."
 }
