@@ -1,11 +1,11 @@
 {
- "tone": "neutral",
- "headline": "⚖️ 중립 50%",
- "summary": "브로드컴이 4분기 실적과 가이던스 모두 예상을 넘었고, 엔비디아가 늦어진 분기보고서(10-Q)를 냈습니다. 이 덕분에 AVGO는 시간외 +2.73%, NVDA는 +1.18% 올랐습니다. 반면 연준은 금리를 0.25%p 올리면서 2027년 추가 인상을 시사했습니다. 엔비디아 10-Q에는 SEC 조사 사실도 공개돼 부담입니다. 오늘 밤 11월 CPI를 앞두고 경계 심리가 큽니다. ASML(암스테르담)은 -1.88%, SK하이닉스는 +3.17%로 마감했습니다. 나스닥100 선물 -0.92% (02:50 ET 확인).",
+ "tone": "down",
+ "headline": "📉 하락 우세 84% (상승 16%)",
+ "summary": "어제 미국 장에서 SOX가 -4.69% 급락했고, 밤사이 아시아 반도체주가 그 충격을 이어받았습니다. 대만은 -5% 안팎, SK하이닉스는 -8.12%를 기록했습니다. 블루아울의 스택 아시아 데이터센터 매각 보류까지 겹치며 AI 인프라 자금 조달 우려가 더 커졌습니다. 시간외에서도 SOXX·NVDA·AVGO·AMD·TSM이 약세였고, MU만 소폭 상승했습니다. 나스닥100 선물 -1.04% (12/11 02:50 ET)",
  "blocks": [
   {
    "type": "table",
-   "title": "📊 시장 가격 신호 (합성 -0.03% → 상승 49%)",
+   "title": "📊 시장 가격 신호 (합성 -1.31% → 상승 17%)",
    "columns": [
     "지표",
     "직전 종가 대비",
@@ -14,53 +14,53 @@
    "rows": [
     [
      "나스닥100 선물",
-     "-0.92%",
-     "12/10 02:50 EST"
+     "-1.04%",
+     "12/11 02:50 EST"
     ],
     [
      "SOXX",
-     "+0.30%",
-     "12/09 19:55 EST"
+     "-0.52%",
+     "12/10 19:55 EST"
     ],
     [
      "NVDA",
-     "+1.18%",
-     "12/09 19:55 EST"
+     "-0.33%",
+     "12/10 19:55 EST"
     ],
     [
      "AVGO",
-     "+2.73%",
-     "12/09 19:55 EST"
+     "-0.98%",
+     "12/10 19:55 EST"
     ],
     [
      "AMD",
-     "-0.02%",
-     "12/09 19:55 EST"
+     "-0.45%",
+     "12/10 19:55 EST"
     ],
     [
      "TSM",
-     "+0.36%",
-     "12/09 19:55 EST"
+     "-0.62%",
+     "12/10 19:55 EST"
     ],
     [
      "MU",
-     "-0.56%",
-     "12/09 19:55 EST"
+     "+0.31%",
+     "12/10 19:55 EST"
     ],
     [
      "TSMC(대만)",
-     "-0.14%",
-     "12/10 13:30 CST"
+     "-4.74%",
+     "12/11 13:30 CST"
     ],
     [
      "SK하이닉스",
-     "+3.17%",
-     "12/10 15:00 KST"
+     "-8.12%",
+     "12/11 15:00 KST"
     ],
     [
      "ASML(암스테르담)",
-     "-1.88%",
-     "12/09 17:30 CET"
+     "-1.25%",
+     "12/10 17:30 CET"
     ]
    ]
   },
@@ -76,25 +76,18 @@
    ],
    "rows": [
     [
-     "브로드컴 4분기 매출 354억 달러·AI 매출 223억 달러로 예상 상회. 1분기 AI 매출 260억 달러 제시, 2027회계연도 AI 매출 전망 1,150억→1,250억 달러 상향",
-     "AVGO, SOX, TSM",
-     "3",
-     "0.9",
-     "2.7"
-    ],
-    [
-     "엔비디아가 지연됐던 10-Q 제출. 공시 지연 부담 해소, 시간외 상승",
-     "NVDA",
-     "2",
-     "0.8",
-     "1.6"
-    ],
-    [
-     "TSMC 11월 매출 5,619억 대만달러, 전년 대비 +63.5%",
-     "TSM",
+     "Nscale \"자금 조달 27년 1분기 마무리 예상\"·분석가 \"프로젝트 1건 중단이 칩 출하를 바꾸진 않아\"",
+     "NVDA, AMD, SOX",
      "1",
-     "0.7",
-     "0.7"
+     "0.5",
+     "0.5"
+    ],
+    [
+     "TSMC 11월 매출 전년 대비 +63.5% (펀더멘털 견조, 전월 대비 -4.3%)",
+     "TSM, ASML",
+     "1",
+     "0.5",
+     "0.5"
     ]
    ]
   },
@@ -110,99 +103,115 @@
    ],
    "rows": [
     [
-     "연준 0.25%p 인상, 2027년 2차례 추가 인상 시사. 나스닥100 선물 약세",
-     "기술주 전반, SOX",
-     "3",
-     "0.8",
-     "2.4"
+     "아시아 반도체 폭락: 코스피 -5.36%, SK하이닉스 -8.12%, 삼성전자 -5.89%, TSMC 약 -5%, 대만 지수 약 -5%",
+     "SOX, MU, TSM, NVDA",
+     "2",
+     "1.0",
+     "2.0"
     ],
     [
-     "엔비디아 10-Q에서 SEC·주 당국의 'Megaspeed' 관련 조사 공개. 예상 손실은 추정 불가",
-     "NVDA",
+     "블루아울, 스택 아시아·태평양 데이터센터 매각(200억~250억 달러) 보류 — 매수자들이 가격에 이견",
+     "MSFT, NVDA, AVGO, ORCL",
      "2",
      "0.9",
      "1.8"
     ],
     [
-     "TSMC 11월 매출 전월 대비 -4.3%",
-     "TSM",
+     "Nscale, 앤트로픽 450억 달러 WV 데이터센터 '관리된 축소' — AI 자금 조달 불안 확산 (일부 이미 반영)",
+     "NVDA, AMD, AVGO, MU",
+     "2",
+     "0.8",
+     "1.6"
+    ],
+    [
+     "연준 추가 금리 인상 전망이 성장주를 계속 압박",
+     "나스닥 기술주 전반",
      "1",
-     "0.6",
-     "0.6"
+     "0.7",
+     "0.7"
     ]
    ]
   },
   {
    "type": "text",
    "title": "🧮 뉴스 점수 계산",
-   "text": "U = 2.7 + 1.6 + 0.7 = 5.0, D = 2.4 + 1.8 + 0.6 = 4.8 → 뉴스 상승 51% / 하락 49%"
+   "text": "U = 0.5 + 0.5 = 1.0, D = 2.0 + 1.8 + 1.6 + 0.7 = 6.1 → 뉴스 상승 14% / 하락 86%"
   },
   {
    "type": "list",
    "title": "⏰ 오늘 장중 체크포인트",
    "items": [
-    "08:30 ET (22:30 KST) 미국 11월 CPI 발표. 10월 CPI가 예상보다 높았던 만큼 결과가 중요",
-    "09:30 ET (23:30 KST) 정규장 개장. AVGO·NVDA가 시간외 상승폭을 지키는지 확인",
-    "엔비디아 SEC 조사 관련 추가 보도와 애널리스트 반응",
-    "MU 흐름: 전날 +11% 급등 뒤 시간외 -0.56%",
-    "참고: 오라클 실적은 12/14(월) 장 마감 후 (KST 12/15 새벽)"
+    "09:30 ET (23:30 KST) 정규장 개장 — 어제 SOX -4.69% 이후 반등할지, 추가로 밀릴지",
+    "오늘(금) 확인된 미국 주요 경제지표 발표 없음",
+    "Nscale·앤트로픽·엔비디아 자금 조달(대출 보증) 관련 추가 보도",
+    "유럽 장 ASML 등 반도체 장비주 흐름",
+    "다음 주 화 12/15 08:30 ET (22:30 KST) 11월 PPI",
+    "다음 주 목 12/17 마이크론 실적 (장 마감 후, 12/18 오전 KST)"
    ]
   },
   {
    "type": "text",
    "title": "🧮 최종 확률",
-   "text": "뉴스 51% × 0.5 + 시장 신호 49% × 0.5 = 상승 50% / 하락 50%"
+   "text": "뉴스 14% × 0.5 + 시장 신호 17% × 0.5 = 상승 16% / 하락 84%"
   },
   {
    "type": "text",
    "title": "🎯 최근 적중률",
-   "text": "최근 19회 최종 확률 적중 79% (15/19) · 뉴스만 74% (14/19) · 시장 신호만 68% (13/19)"
+   "text": "최근 19회 최종 확률 적중 79% (15/19) · 뉴스만 70% (14/20) · 시장 신호만 70% (14/20)"
   }
  ],
  "sources": [
   {
-   "title": "Broadcom Posts Q4 Double Beat, Strong Outlook as AI Revenue Soars (Benzinga)",
-   "url": "https://www.benzinga.com/markets/earnings/26/12/64018871/broadcom-posts-q4-double-beat-strong-outlook-as-ai-revenue-soars"
+   "title": "[마감시황] 코스피, 외인 2.7조 매도에 5.36% 급락…삼전·SK하이닉스 동반 추락",
+   "url": "https://www.ajunews.com/view/20261211153840200"
   },
   {
-   "title": "Broadcom surges as AI chip growth drives stronger-than-expected outlook (Yahoo Finance)",
-   "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-surges-ai-chip-growth-215220244.html"
+   "title": "[속보] SK하이닉스 -8% 털썩…코스피 5%대 급락 마감",
+   "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/11/20261211500184"
   },
   {
-   "title": "Broadcom Form 8-K (SEC)",
-   "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
+   "title": "Taiwan, Korea Stocks Lead Tech Rout in Asia as AI Jitters Deepen - Bloomberg",
+   "url": "https://bloomberg.com/news/articles/2026-12-11/taiwan-korea-stocks-lead-tech-rout-in-asia-as-ai-jitters-deepen"
   },
   {
-   "title": "Nvidia files delayed 10-Q after Jensen Huang return (CNBC)",
-   "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+   "title": "Asian chip stocks tumble on renewed AI bubble fears (Reuters via MarketScreener)",
+   "url": "https://www.marketscreener.com/news/asian-chip-stocks-tumble-on-renewed-ai-bubble-fears-ce7d5eded18ef524"
   },
   {
-   "title": "Stock market today: Live updates (CNBC)",
-   "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+   "title": "Asia stocks tumble as AI funding fears hammer chipmakers",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-tumble-ai-funding-034638381.html"
   },
   {
-   "title": "Stock Market Today, Dec. 9: Micron Jumps as CHIPS Act Buyback Restriction Expires (Motley Fool)",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-micron-jumps-as-chips-act-buyback-restriction-expires/"
+   "title": "Blue Owl Shelves $20 Billion to $25 Billion Sale of Stack's Asia Data Centers",
+   "url": "https://www.marketscreener.com/news/blue-owl-shelves-20-billion-to-25-billion-sale-of-stack-s-asia-data-centers-ce7850dbd188f32c"
   },
   {
-   "title": "Nasdaq, Dow, S&P 500 Futures Slip As Fed Delivers Rate Hike, CPI Looms (Yahoo Finance)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-dow-p-500-futures-042457925.html"
+   "title": "Nscale begins 'managed ramp-down' at data center Anthropic promised $45B toward",
+   "url": "https://finance.yahoo.com/technology/article/nscale-begins-managed-ramp-down-at-data-center-anthropic-promised-45b-toward-160310846.html"
   },
   {
-   "title": "TSMC November Revenue Hits NT$561.907 Billion, Up 63.5% YoY (moomoo)",
-   "url": "https://www.moomoo.com/news/flash/1007201891/tsmc-november-revenue-hits-nt-561-907-billion-up-63"
+   "title": "Caterpillar Shares Drop as Nscale Pause Raises AI Trade Fears - Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-10/caterpillar-shares-drop-as-nscale-pause-raises-ai-trade-fears"
   },
   {
-   "title": "Oracle Sets the Date for its Second Quarter Fiscal Year 2027 Earnings Announcement (Oracle IR)",
-   "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
+   "title": "S&P 500 sinks 2.91% as Dow slides 3.13% and Nasdaq falls 3.03%",
+   "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-10"
+  },
+  {
+   "title": "What's Going On With TSMC Stock Thursday? - Benzinga",
+   "url": "https://www.benzinga.com/markets/tech/26/12/64023860/tsmcs-november-sales-show-strong-annual-growth-sequential-weakness"
+  },
+  {
+   "title": "Economic Calendar: Fed, CPI, PPI and Key Dates December 2026",
+   "url": "https://journalarta.com/en/2026/12/10/economic-calendar-fed-cpi-ppi-key-dates-december-2026/"
   }
  ],
- "news_up_pct": 51,
+ "news_up_pct": 14,
  "report": "us_premarket",
  "title": "미국장 개장 전 AI·반도체 브리핑",
- "date": "2026-12-10",
- "generated_kst": "2026-12-10T17:00+09:00",
+ "date": "2026-12-11",
+ "generated_kst": "2026-12-11T17:00+09:00",
  "disclaimer": "확률은 뉴스 점수 기반의 단순 추정치이며 투자 자문이 아닙니다.",
- "final_up": 50,
- "market_up": 49
+ "final_up": 16,
+ "market_up": 17
 }
