@@ -1,11 +1,11 @@
 {
- "tone": "down",
- "headline": "📉 하락 우세 89% (상승 11%)",
- "summary": "연준의 매파적 금리 인상 여파에 엔비디아 수출통제 벌금·조사 리스크, AI 데이터센터 자금조달 불안이 겹쳐 간밤 미국 AI·반도체주가 급락했습니다(다우 -1,586p, 나스닥 -3.03%, SOX -4.69%). 나스닥100 선물도 -3.49%로 약하고, 장 마감 후 NVDA·MU 등은 소폭 추가 하락해 한국 반도체주는 약세 출발 부담이 큽니다. 브로드컴 호실적만 버팀목입니다.",
+ "tone": "up",
+ "headline": "📈 상승 우세 71% (하락 29%)",
+ "summary": "금요일 SOX가 +4.24% 반등했습니다. 브로드컴·마이크론 급등과 유가 급락 덕분이고, 나스닥100 선물(+1.18%)과 코스피200 야간선물(+1.99%)도 올랐습니다. 다만 AI 데이터센터 자금조달 우려, 연준의 1월 인상 시사, 엔비디아 임대 전환·수출 규제 강화가 남아 있어 뉴스만 보면 하락 쪽이 조금 더 무겁습니다. 일요일 밤 선물 재개장 방향은 확인하지 못했습니다.",
  "blocks": [
   {
    "type": "table",
-   "title": "📊 시장 가격 신호 (합성 -2.98% → 상승 5%)",
+   "title": "📊 시장 가격 신호 (합성 +2.22% → 상승 95%)",
    "columns": [
     "지표",
     "직전 종가 대비",
@@ -14,50 +14,50 @@
    "rows": [
     [
      "SOX 지수",
-     "-4.69%",
-     "12/10 16:00 EST"
+     "+4.24%",
+     "12/11 16:00 EST"
     ],
     [
      "나스닥100 선물",
-     "-3.49%",
-     "12/10 16:35 EST"
+     "+1.18%",
+     "12/11 16:55 EST"
     ],
     [
      "NVDA",
-     "-0.38%",
-     "12/10 16:45 EST"
+     "+0.59%",
+     "12/11 19:55 EST"
     ],
     [
      "AVGO",
-     "-0.12%",
-     "12/10 16:45 EST"
+     "+0.34%",
+     "12/11 19:55 EST"
     ],
     [
      "AMD",
-     "-0.22%",
-     "12/10 16:45 EST"
+     "+0.34%",
+     "12/11 19:55 EST"
     ],
     [
      "TSM",
-     "-0.12%",
-     "12/10 16:45 EST"
+     "+0.30%",
+     "12/11 19:55 EST"
     ],
     [
      "MU",
-     "-0.64%",
-     "12/10 16:45 EST"
+     "+1.10%",
+     "12/11 19:55 EST"
     ],
     [
      "EWY",
-     "+0.06%",
-     "12/10 16:40 EST"
+     "+0.63%",
+     "12/11 19:55 EST"
     ]
    ]
   },
   {
    "type": "text",
    "title": "🌙 간밤 한국 야간선물",
-   "text": "코스피200 야간선물 종가·등락률은 신뢰할 만한 출처에서 확인하지 못했습니다. 다만 간밤 미국 증시가 급락하고(S&P500 -2.91%, 나스닥 -3.03%) EWY는 +0.06%로 보합이라, 야간선물도 약세였을 가능성이 높습니다(미확인)."
+   "text": "코스피200 야간선물은 12일 오전 6시 789.00(+15.40p, +1.99%)으로 마감했습니다(블로그·뉴스 보도 기준). 다른 시세 사이트는 05:55 기준 789.50(+2.06%)으로 표시합니다. 직전 주 코스피는 3.38% 내린 5,064.32였습니다."
   },
   {
    "type": "table",
@@ -71,15 +71,29 @@
    ],
    "rows": [
     [
-     "브로드컴 4분기 AI 반도체 매출 223억달러(+245%), 1분기 AI 매출 가이던스 260억달러(수요일 장 마감 후 발표)",
-     "AVGO, 커스텀 ASIC·HBM",
+     "금요일 반도체 반등: 브로드컴 +8.7%(AI 칩 가이던스 재평가), SOX +4.24%",
+     "AVGO, SOX 전반",
      "2",
-     "0.7",
-     "1.4"
+     "1.0",
+     "2.0"
     ],
     [
-     "엔비디아 지연 10-Q 제출, 과거 재무 수정 없음 — BofA \"숫자는 유지\"",
-     "NVDA",
+     "마이크론 +6.6%, SK하이닉스 ADR +3.39%. 17일 MU 실적 기대",
+     "MU, SK하이닉스, 삼성전자",
+     "2",
+     "0.9",
+     "1.8"
+    ],
+    [
+     "유가 약 6% 급락(4개월 저점), 장기금리 하락으로 기술주 부담 완화",
+     "나스닥, 반도체 전반",
+     "1",
+     "0.8",
+     "0.8"
+    ],
+    [
+     "SK 회장, AI 에이전트·휴머노이드발 메모리 수요 견조 전망(로이터, 다이제스트 인용)",
+     "SK하이닉스, 메모리",
      "1",
      "0.6",
      "0.6"
@@ -98,110 +112,112 @@
    ],
    "rows": [
     [
-     "엔비디아, 대만 칩 출하 관련 '중대한' 수출통제 벌금 가능성 경고. SEC·법무부·상무부 조사와 젠슨 황 하원 정보위 비공개 청문회가 겹쳐 주가 -5%대, 연중 저점 근접",
-     "NVDA, 반도체 전반",
-     "3",
-     "0.9",
-     "2.7"
-    ],
-    [
-     "연준 0.25%p 인상(4.00~4.25%)과 2027년 추가 인상 2회 시사, 10년물 금리 4.93% — 기술주 급락",
-     "SOX, 나스닥 전반",
+     "AI 데이터센터 자금조달 우려 지속: Nscale 프로젝트 중단 여파로 네오클라우드 이틀째 약세",
+     "NVDA, AMD, CRWV, 반도체 전반",
      "3",
      "0.8",
      "2.4"
     ],
     [
-     "Nscale이 앤트로픽 450억달러 계약과 연계된 웨스트버지니아 캠퍼스 가동을 축소 → CoreWeave -6%, Nebius -10%",
-     "AI 인프라·네오클라우드",
+     "연준 매파 기조, 1월 추가 인상 시사",
+     "기술주 전반",
      "2",
-     "0.9",
-     "1.8"
+     "0.8",
+     "1.6"
     ],
     [
-     "AI 부채 위기 우려 확산(머스크 \"이미 왔다\", 오라클 CDS 급등)",
-     "AI capex 관련주",
+     "엔비디아, 베라 루빈부터 지역 클라우드에 판매 대신 임대 추진. BIS는 동남아·브라질 수출허가 강화",
+     "NVDA, 공급망",
      "2",
-     "0.6",
-     "1.2"
-    ],
-    [
-     "어도비 연간 매출 전망 실망, 프리마켓 -6.5%",
-     "AI 소프트웨어",
-     "1",
-     "0.9",
-     "0.9"
-    ],
-    [
-     "Rowan Digital, 텍사스 데이터센터 프로젝트 중단(전력망 접속 지연)",
-     "데이터센터 인프라",
-     "1",
      "0.7",
-     "0.7"
+     "1.4"
+    ],
+    [
+     "AI 칩 위치추적 의무화 법안(Chip Security Act) 진척 보도(미확인)",
+     "NVDA, AMD",
+     "1",
+     "0.5",
+     "0.5"
     ]
    ]
   },
   {
    "type": "text",
    "title": "🧮 뉴스 점수 계산",
-   "text": "U = 1.4 + 0.6 = 2.0, D = 2.7 + 2.4 + 1.8 + 1.2 + 0.9 + 0.7 = 9.7 → 뉴스 상승 17% / 하락 83%"
+   "text": "U = 2.0+1.8+0.8+0.6 = 5.2, D = 2.4+1.6+1.4+0.5 = 5.9 → 뉴스 상승 47% / 하락 53%"
   },
   {
    "type": "list",
    "title": "🇰🇷 오늘 한국 AI·반도체주 시사점",
    "items": [
-    "SOX -4.69%, AMD·인텔 -7%대 — 삼성전자·SK하이닉스는 갭하락 출발 가능성이 큽니다.",
-    "엔비디아 수출통제·지배구조 리스크는 HBM 공급망(SK하이닉스, 한미반도체)의 투자심리에 부담입니다.",
-    "브로드컴 AI 매출 급증은 커스텀 ASIC용 HBM 수요를 뒷받침해, 낙폭이 줄어들 때 하단을 지지할 요인입니다."
+    "야간선물 +1.99%, 하이닉스 ADR +3.39%라 삼성전자·SK하이닉스는 반등 출발 가능성이 있습니다. 다만 직전 외국인 대규모 순매도 흐름은 확인이 필요합니다.",
+    "오늘 밤 오라클(14일), 17일 마이크론 실적이 AI 자금조달 우려를 풀지가 핵심입니다. 메모리·HBM주 변동성이 커질 수 있습니다.",
+    "한미반도체 등 HBM 장비주는 엔비디아 공급 방식 변화와 연준 금리 경로에 민감합니다. 추격 매수보다 장중 확인이 유리합니다."
    ]
   },
   {
    "type": "text",
    "title": "🧮 최종 확률",
-   "text": "뉴스 17% × 0.5 + 시장 신호 5% × 0.5 = 상승 11% / 하락 89%"
+   "text": "뉴스 47% × 0.5 + 시장 신호 95% × 0.5 = 상승 71% / 하락 29%"
   },
   {
    "type": "text",
    "title": "🎯 최근 적중률",
-   "text": "최근 20회 최종 확률 적중 65% (13/20) · 뉴스만 60% (12/20) · 시장 신호만 70% (14/20)"
+   "text": "최근 20회 최종 확률 적중 70% (14/20) · 뉴스만 65% (13/20) · 시장 신호만 75% (15/20)"
   }
  ],
  "sources": [
   {
-   "title": "Stock market today: Dow falls 1,500 points, S&P 500 and Nasdaq tank as Fed, AI angst returns (Yahoo Finance)",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
+   "title": "너무 떨어졌나…반도체주 반등에 나스닥 1.09%↑[뉴욕마감] (MTN)",
+   "url": "https://news.mtn.co.kr/article/2026121206444323638"
   },
   {
-   "title": "Stock market news for Dec. 10, 2026 (CNBC)",
-   "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+   "title": "美 증시, 반도체주 반등에 나스닥 1.1%↑…엔비디아 'AI 반도체 임대' 전환 주목 (디지털데일리)",
+   "url": "https://www.ddaily.co.kr/page/view/2026121207174908017"
   },
   {
-   "title": "Nvidia Warns of 'Material' Fines Tied to Taiwan Chip Flows (Bloomberg)",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline"
+   "title": "[서울데이터랩] 나스닥 1%대 상승 마감…반도체 급등에 기술주 강세",
+   "url": "https://seoul.co.kr/news/economy/securities/2026/12/12/20261212500008"
   },
   {
-   "title": "Nvidia says it may owe large fines as it reviews chip shipments in Taiwan (Washington Post)",
-   "url": "https://www.washingtonpost.com/technology/2026/12/09/nvidia-says-it-may-owe-large-fines-it-reviews-chip-shipments-taiwan/"
+   "title": "Stocks slide on AI financing worries; bonds and dollar gain (Reuters via Investing.com)",
+   "url": "https://www.investing.com/news/economy-news/stocks-slide-on-ai-financing-worries-bonds-and-dollar-gain-5080850"
   },
   {
-   "title": "NVIDIA Form 10-Q (SEC)",
-   "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+   "title": "Chip stocks mixed as market digests AI financing concerns, hawkish Fed signals (Yahoo Finance)",
+   "url": "https://finance.yahoo.com/markets/article/chip-stock-declines-as-market-digests-hawkish-fed-133138667.html"
   },
   {
-   "title": "Broadcom Inc. Form 8-K FY2026 Q4 실적 (SEC)",
-   "url": "https://www.sec.gov/Archives/edgar/data/0001730168/000173016826000089/avgo-11012026x8kxex99.htm"
+   "title": "Nvidia eyes shift to AI hardware rentals for regional clouds (TrendForce)",
+   "url": "https://trendforce.com/news/2026/12/11/news-nvidia-eyes-shift-to-ai-hardware-rentals-for-regional-clouds-whats-at-stake-for-neoclouds-and-team-green"
   },
   {
-   "title": "Stock market today: Fed hikes interest rates (Yahoo Finance)",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-fed-hikes-interest-rates-210421172.html"
+   "title": "S&P 500 Edges Up 0.28% to 7,066.17 as Chip Stocks and Airlines Rebound",
+   "url": "https://www.bbntimes.com/financial/s-p-500-edges-up-0-28-to-7-066-17-as-chip-stocks-and-airlines-rebound"
+  },
+  {
+   "title": "개미들 속 타는 연말 증시…반등 신호 켜졌다 (한국경제TV)",
+   "url": "https://wowtv.co.kr/NewsCenter/News/Read?articleId=A202612130001"
+  },
+  {
+   "title": "코스피 5% 폭락에 속지 마세요, 야간선물 789가 가리키는 월요일 숏커버링 조건",
+   "url": "https://blog.ai-fortunate.com/2026/12/5-789.html"
+  },
+  {
+   "title": "Chip Security Act Advances: AI Chip Tracking Plan Puts NVDA in Focus (GuruFocus)",
+   "url": "https://www.gurufocus.com/news/9254243/chip-security-act-advances-ai-chip-tracking-plan-puts-nvda-in-focus"
+  },
+  {
+   "title": "13 December 2026: Daily AI News Updates",
+   "url": "https://aiuniversejournal.org/issues/2026-12-13/"
   }
  ],
- "news_up_pct": 17,
+ "news_up_pct": 47,
  "report": "kr_morning",
  "title": "AI·반도체 한국 아침 브리핑",
- "date": "2026-12-11",
- "generated_kst": "2026-12-11T06:46+09:00",
+ "date": "2026-12-14",
+ "generated_kst": "2026-12-14T06:46+09:00",
  "disclaimer": "확률은 뉴스 점수 기반의 단순 추정치이며 투자 자문이 아닙니다.",
- "final_up": 11,
- "market_up": 5
+ "final_up": 71,
+ "market_up": 95
 }
