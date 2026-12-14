@@ -1,11 +1,11 @@
 {
- "tone": "down",
- "headline": "📉 하락 우세 84% (상승 16%)",
- "summary": "어제 미국 장에서 SOX가 -4.69% 급락했고, 밤사이 아시아 반도체주가 그 충격을 이어받았습니다. 대만은 -5% 안팎, SK하이닉스는 -8.12%를 기록했습니다. 블루아울의 스택 아시아 데이터센터 매각 보류까지 겹치며 AI 인프라 자금 조달 우려가 더 커졌습니다. 시간외에서도 SOXX·NVDA·AVGO·AMD·TSM이 약세였고, MU만 소폭 상승했습니다. 나스닥100 선물 -1.04% (12/11 02:50 ET)",
+ "tone": "up",
+ "headline": "📈 상승 우세 64% (하락 36%)",
+ "summary": "금요일 반도체 반등에 이어 오늘 아시아 메모리·파운드리주도 올랐습니다. SK하이닉스 +2.23%, TSMC +1.99%입니다. 마이크론은 자사주 매입을 시작했고 2027년 물량을 선점했다는 소식이 받쳐 줍니다. 다만 러트닉 미 상무장관이 삼성·SK 중국 공장의 공정 고도화를 문제 삼은 점은 부담입니다. 오늘 장 마감 후 오라클 실적은 AI 부채 우려를 시험할 큰 변수입니다. 나스닥100 선물 +0.66% (12/14 02:50 ET).",
  "blocks": [
   {
    "type": "table",
-   "title": "📊 시장 가격 신호 (합성 -1.31% → 상승 17%)",
+   "title": "📊 시장 가격 신호 (합성 +0.81% → 상승 70%)",
    "columns": [
     "지표",
     "직전 종가 대비",
@@ -14,53 +14,53 @@
    "rows": [
     [
      "나스닥100 선물",
-     "-1.04%",
-     "12/11 02:50 EST"
+     "+0.66%",
+     "12/14 02:50 EST"
     ],
     [
      "SOXX",
-     "-0.52%",
-     "12/10 19:55 EST"
+     "+0.46%",
+     "12/11 19:55 EST"
     ],
     [
      "NVDA",
-     "-0.33%",
-     "12/10 19:55 EST"
+     "+0.59%",
+     "12/11 19:55 EST"
     ],
     [
      "AVGO",
-     "-0.98%",
-     "12/10 19:55 EST"
+     "+0.34%",
+     "12/11 19:55 EST"
     ],
     [
      "AMD",
-     "-0.45%",
-     "12/10 19:55 EST"
+     "+0.34%",
+     "12/11 19:55 EST"
     ],
     [
      "TSM",
-     "-0.62%",
-     "12/10 19:55 EST"
+     "+0.30%",
+     "12/11 19:55 EST"
     ],
     [
      "MU",
-     "+0.31%",
-     "12/10 19:55 EST"
+     "+1.10%",
+     "12/11 19:55 EST"
     ],
     [
      "TSMC(대만)",
-     "-4.74%",
-     "12/11 13:30 CST"
+     "+1.99%",
+     "12/14 13:30 CST"
     ],
     [
      "SK하이닉스",
-     "-8.12%",
-     "12/11 15:00 KST"
+     "+2.23%",
+     "12/14 15:00 KST"
     ],
     [
      "ASML(암스테르담)",
-     "-1.25%",
-     "12/10 17:30 CET"
+     "+2.51%",
+     "12/11 17:30 CET"
     ]
    ]
   },
@@ -76,18 +76,25 @@
    ],
    "rows": [
     [
-     "Nscale \"자금 조달 27년 1분기 마무리 예상\"·분석가 \"프로젝트 1건 중단이 칩 출하를 바꾸진 않아\"",
-     "NVDA, AMD, SOX",
-     "1",
-     "0.5",
-     "0.5"
+     "미국 반도체 강세가 이어져 아시아 반도체 동반 상승 (SK하이닉스 +2.23%, TSMC +1.99%, 삼성·하이닉스 프리마켓 3%대)",
+     "SOX, MU, TSM",
+     "2",
+     "0.8",
+     "1.6"
     ],
     [
-     "TSMC 11월 매출 전년 대비 +63.5% (펀더멘털 견조, 전월 대비 -4.3%)",
-     "TSM, ASML",
+     "마이크론 $351.6억 자사주 매입 시작, 2027년 물량 75% 이상 고객사 확정 (12/17 실적 앞둠)",
+     "MU, NVDA, AVGO",
+     "2",
+     "0.6",
+     "1.2"
+    ],
+    [
+     "삼성전자 HBM 점유율 35%로 하이닉스(44%)와 격차 9%p까지 좁힘 → HBM 공급 경쟁 부각",
+     "MU, NVDA",
      "1",
-     "0.5",
-     "0.5"
+     "0.7",
+     "0.7"
     ]
    ]
   },
@@ -103,115 +110,89 @@
    ],
    "rows": [
     [
-     "아시아 반도체 폭락: 코스피 -5.36%, SK하이닉스 -8.12%, 삼성전자 -5.89%, TSMC 약 -5%, 대만 지수 약 -5%",
-     "SOX, MU, TSM, NVDA",
+     "러트닉 상무장관, 삼성 시안·SK하이닉스 다롄 공장 낸드 공정 고도화를 문제 삼음. 내년 장비 반입 허가는 이달 말 결정 예정",
+     "MU, 반도체 장비(ASML 등)",
      "2",
-     "1.0",
-     "2.0"
-    ],
-    [
-     "블루아울, 스택 아시아·태평양 데이터센터 매각(200억~250억 달러) 보류 — 매수자들이 가격에 이견",
-     "MSFT, NVDA, AVGO, ORCL",
-     "2",
-     "0.9",
-     "1.8"
-    ],
-    [
-     "Nscale, 앤트로픽 450억 달러 WV 데이터센터 '관리된 축소' — AI 자금 조달 불안 확산 (일부 이미 반영)",
-     "NVDA, AMD, AVGO, MU",
-     "2",
-     "0.8",
-     "1.6"
-    ],
-    [
-     "연준 추가 금리 인상 전망이 성장주를 계속 압박",
-     "나스닥 기술주 전반",
-     "1",
      "0.7",
-     "0.7"
+     "1.4"
+    ],
+    [
+     "오라클 실적(오늘 장 마감 후)이 'AI 부채 투자' 시험대. 옵션 시장은 주가 13~17% 변동을 예상",
+     "ORCL, NVDA, AI 인프라주",
+     "2",
+     "0.5",
+     "1.0"
     ]
    ]
   },
   {
    "type": "text",
    "title": "🧮 뉴스 점수 계산",
-   "text": "U = 0.5 + 0.5 = 1.0, D = 2.0 + 1.8 + 1.6 + 0.7 = 6.1 → 뉴스 상승 14% / 하락 86%"
+   "text": "U = 1.6 + 1.2 + 0.7 = 3.5, D = 1.4 + 1.0 = 2.4 → 뉴스 상승 59% / 하락 41%"
   },
   {
    "type": "list",
    "title": "⏰ 오늘 장중 체크포인트",
    "items": [
-    "09:30 ET (23:30 KST) 정규장 개장 — 어제 SOX -4.69% 이후 반등할지, 추가로 밀릴지",
-    "오늘(금) 확인된 미국 주요 경제지표 발표 없음",
-    "Nscale·앤트로픽·엔비디아 자금 조달(대출 보증) 관련 추가 보도",
-    "유럽 장 ASML 등 반도체 장비주 흐름",
-    "다음 주 화 12/15 08:30 ET (22:30 KST) 11월 PPI",
-    "다음 주 목 12/17 마이크론 실적 (장 마감 후, 12/18 오전 KST)"
+    "12/14(월) 장 마감 후: 오라클 2분기 실적. 컨퍼런스콜 17:00 ET (12/15 07:00 KST). 예상치는 EPS 약 $1.89, 매출 약 $213억. 핵심은 클라우드 인프라(OCI) 성장률",
+    "오늘 장중: 지난주 연준 금리 인상 이후 연준 인사 발언, 엔비디아 10-Q '내부통제 중대 결함' 후속 소식",
+    "12/15(화): 미국 생산자물가(PPI) 발표, 연준 인사 발언 이어짐",
+    "12/16(수): 미국 소매판매·산업생산 발표",
+    "12/17(목) 장 마감 후: 마이크론 1분기 실적 (12/18 오전 KST)",
+    "12/18(금): 선물·옵션 동시 만기(트리플 위칭)"
    ]
   },
   {
    "type": "text",
    "title": "🧮 최종 확률",
-   "text": "뉴스 14% × 0.5 + 시장 신호 17% × 0.5 = 상승 16% / 하락 84%"
+   "text": "뉴스 59% × 0.5 + 시장 신호 70% × 0.5 = 상승 64% / 하락 36%"
   },
   {
    "type": "text",
    "title": "🎯 최근 적중률",
-   "text": "최근 19회 최종 확률 적중 79% (15/19) · 뉴스만 70% (14/20) · 시장 신호만 70% (14/20)"
+   "text": "최근 19회 최종 확률 적중 74% (14/19) · 뉴스만 70% (14/20) · 시장 신호만 65% (13/20)"
   }
  ],
  "sources": [
   {
-   "title": "[마감시황] 코스피, 외인 2.7조 매도에 5.36% 급락…삼전·SK하이닉스 동반 추락",
-   "url": "https://www.ajunews.com/view/20261211153840200"
+   "title": "Oracle Reports Tonight After Wall Street's AI Scare (Money Morning, 2026-12-14)",
+   "url": "https://moneymorning.com/2026/12/14/monday-market-pulse-december-14-2026"
   },
   {
-   "title": "[속보] SK하이닉스 -8% 털썩…코스피 5%대 급락 마감",
-   "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/11/20261211500184"
+   "title": "Micron to Report Earnings Dec. 17 as Buyback Program Activates",
+   "url": "https://tldrdailynews.com/news/business/business/micron-to-report-earnings-dec-17-as-buyback-program-activates-amid-memory-cycle-debate-acmrfxxaw"
   },
   {
-   "title": "Taiwan, Korea Stocks Lead Tech Rout in Asia as AI Jitters Deepen - Bloomberg",
-   "url": "https://bloomberg.com/news/articles/2026-12-11/taiwan-korea-stocks-lead-tech-rout-in-asia-as-ai-jitters-deepen"
+   "title": "美 통상수장들 잇단 中공장 때리기…삼성·SK 내년 장비 허가 촉각 (이데일리)",
+   "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03325926645678520"
   },
   {
-   "title": "Asian chip stocks tumble on renewed AI bubble fears (Reuters via MarketScreener)",
-   "url": "https://www.marketscreener.com/news/asian-chip-stocks-tumble-on-renewed-ai-bubble-fears-ce7d5eded18ef524"
+   "title": "삼성전자·SK하이닉스, 美 반도체주 강세에 프리마켓서 동반 상승",
+   "url": "https://www.ziksir.com/news/articleView.html?idxno=156792"
   },
   {
-   "title": "Asia stocks tumble as AI funding fears hammer chipmakers",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-tumble-ai-funding-034638381.html"
+   "title": "1년 만에 판이 달라졌다…삼성전자 무서운 추격에 술렁 (한국경제)",
+   "url": "https://hankyung.com/article/2026121368677"
   },
   {
-   "title": "Blue Owl Shelves $20 Billion to $25 Billion Sale of Stack's Asia Data Centers",
-   "url": "https://www.marketscreener.com/news/blue-owl-shelves-20-billion-to-25-billion-sale-of-stack-s-asia-data-centers-ce7850dbd188f32c"
+   "title": "Stock Futures Rise as Oracle Earnings Put AI Debt Fears to the Test",
+   "url": "https://beincrypto.com/stock-futures-rise-oracle-earnings/"
   },
   {
-   "title": "Nscale begins 'managed ramp-down' at data center Anthropic promised $45B toward",
-   "url": "https://finance.yahoo.com/technology/article/nscale-begins-managed-ramp-down-at-data-center-anthropic-promised-45b-toward-160310846.html"
+   "title": "The Week Ahead: Oracle, Micron Earnings and Retail Sales Test Stocks (FXEmpire)",
+   "url": "https://fxempire.com/forecasts/article/the-week-ahead-oracle-micron-earnings-and-retail-sales-test-stocks-1651899"
   },
   {
-   "title": "Caterpillar Shares Drop as Nscale Pause Raises AI Trade Fears - Bloomberg",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-10/caterpillar-shares-drop-as-nscale-pause-raises-ai-trade-fears"
-  },
-  {
-   "title": "S&P 500 sinks 2.91% as Dow slides 3.13% and Nasdaq falls 3.03%",
-   "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-10"
-  },
-  {
-   "title": "What's Going On With TSMC Stock Thursday? - Benzinga",
-   "url": "https://www.benzinga.com/markets/tech/26/12/64023860/tsmcs-november-sales-show-strong-annual-growth-sequential-weakness"
-  },
-  {
-   "title": "Economic Calendar: Fed, CPI, PPI and Key Dates December 2026",
-   "url": "https://journalarta.com/en/2026/12/10/economic-calendar-fed-cpi-ppi-key-dates-december-2026/"
+   "title": "Nvidia discloses material weaknesses, delays 10-Q (Yahoo Finance)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-discloses-material-weaknesses-delays-210642527.html"
   }
  ],
- "news_up_pct": 14,
+ "news_up_pct": 59,
  "report": "us_premarket",
  "title": "미국장 개장 전 AI·반도체 브리핑",
- "date": "2026-12-11",
- "generated_kst": "2026-12-11T17:00+09:00",
+ "date": "2026-12-14",
+ "generated_kst": "2026-12-14T17:00+09:00",
  "disclaimer": "확률은 뉴스 점수 기반의 단순 추정치이며 투자 자문이 아닙니다.",
- "final_up": 16,
- "market_up": 17
+ "final_up": 64,
+ "market_up": 70
 }
