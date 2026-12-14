@@ -1,11 +1,11 @@
 {
- "tone": "up",
- "headline": "📈 상승 우세 71% (하락 29%)",
- "summary": "금요일 SOX가 +4.24% 반등했습니다. 브로드컴·마이크론 급등과 유가 급락 덕분이고, 나스닥100 선물(+1.18%)과 코스피200 야간선물(+1.99%)도 올랐습니다. 다만 AI 데이터센터 자금조달 우려, 연준의 1월 인상 시사, 엔비디아 임대 전환·수출 규제 강화가 남아 있어 뉴스만 보면 하락 쪽이 조금 더 무겁습니다. 일요일 밤 선물 재개장 방향은 확인하지 못했습니다.",
+ "tone": "down",
+ "headline": "📉 하락 우세 72% (상승 28%)",
+ "summary": "간밤 SOX는 -3.07%로 주요 지수 중 낙폭이 가장 컸습니다. AI 투자·자금조달 우려와 엔비디아 수출통제 논란이 겹쳤고, 엔비디아는 19개월 만의 최저가로 마감했습니다. 장 마감 후 오라클이 실적을 웃돌며 시간외 3~4% 올랐고, 나스닥100 선물(+0.12%)과 반도체주 시간외 소폭 반등은 일부 완충 요인입니다. 한국 반도체주는 약세 출발 압력이 우세해 보입니다.",
  "blocks": [
   {
    "type": "table",
-   "title": "📊 시장 가격 신호 (합성 +2.22% → 상승 95%)",
+   "title": "📊 시장 가격 신호 (합성 -0.94% → 상승 27%)",
    "columns": [
     "지표",
     "직전 종가 대비",
@@ -14,50 +14,50 @@
    "rows": [
     [
      "SOX 지수",
-     "+4.24%",
-     "12/11 16:00 EST"
+     "-3.07%",
+     "12/14 16:00 EST"
     ],
     [
      "나스닥100 선물",
-     "+1.18%",
-     "12/11 16:55 EST"
+     "+0.12%",
+     "12/14 16:36 EST"
     ],
     [
      "NVDA",
-     "+0.59%",
-     "12/11 19:55 EST"
+     "+0.74%",
+     "12/14 16:46 EST"
     ],
     [
      "AVGO",
-     "+0.34%",
-     "12/11 19:55 EST"
+     "+0.77%",
+     "12/14 16:45 EST"
     ],
     [
      "AMD",
-     "+0.34%",
-     "12/11 19:55 EST"
+     "+0.63%",
+     "12/14 16:45 EST"
     ],
     [
      "TSM",
-     "+0.30%",
-     "12/11 19:55 EST"
+     "+0.80%",
+     "12/14 16:45 EST"
     ],
     [
      "MU",
-     "+1.10%",
-     "12/11 19:55 EST"
+     "+1.73%",
+     "12/14 16:45 EST"
     ],
     [
      "EWY",
-     "+0.63%",
-     "12/11 19:55 EST"
+     "+0.69%",
+     "12/14 16:34 EST"
     ]
    ]
   },
   {
    "type": "text",
    "title": "🌙 간밤 한국 야간선물",
-   "text": "코스피200 야간선물은 12일 오전 6시 789.00(+15.40p, +1.99%)으로 마감했습니다(블로그·뉴스 보도 기준). 다른 시세 사이트는 05:55 기준 789.50(+2.06%)으로 표시합니다. 직전 주 코스피는 3.38% 내린 5,064.32였습니다."
+   "text": "12/15 새벽 마감한 코스피200 야간선물 종가는 신뢰할 출처에서 확인하지 못했습니다. 미국 반도체 급락(SOX -3.07%)을 감안하면 약세 마감했을 가능성이 높습니다. 다만 EWY는 시간외 +0.69%입니다."
   },
   {
    "type": "table",
@@ -71,32 +71,18 @@
    ],
    "rows": [
     [
-     "금요일 반도체 반등: 브로드컴 +8.7%(AI 칩 가이던스 재평가), SOX +4.24%",
-     "AVGO, SOX 전반",
+     "오라클 FQ2 실적 상회: 매출 221억달러(+38%), OCI +146%, 시간외 +3~4%",
+     "ORCL·NVDA·AMD·클라우드 공급망",
      "2",
-     "1.0",
-     "2.0"
+     "0.8",
+     "1.6"
     ],
     [
-     "마이크론 +6.6%, SK하이닉스 ADR +3.39%. 17일 MU 실적 기대",
-     "MU, SK하이닉스, 삼성전자",
-     "2",
-     "0.9",
-     "1.8"
-    ],
-    [
-     "유가 약 6% 급락(4개월 저점), 장기금리 하락으로 기술주 부담 완화",
-     "나스닥, 반도체 전반",
+     "오라클 분기 capex 308억달러 — AI 인프라 투자 지속 확인",
+     "NVDA·AVGO·MU·SK하이닉스",
      "1",
      "0.8",
      "0.8"
-    ],
-    [
-     "SK 회장, AI 에이전트·휴머노이드발 메모리 수요 견조 전망(로이터, 다이제스트 인용)",
-     "SK하이닉스, 메모리",
-     "1",
-     "0.6",
-     "0.6"
     ]
    ]
   },
@@ -112,112 +98,100 @@
    ],
    "rows": [
     [
-     "AI 데이터센터 자금조달 우려 지속: Nscale 프로젝트 중단 여파로 네오클라우드 이틀째 약세",
-     "NVDA, AMD, CRWV, 반도체 전반",
+     "AI 투자·자금조달 우려로 SOX -3.07%, 엔비디아 19개월 최저(공시서 AI 자금조달 위험 첫 언급, 엔스케일 데이터센터 공사 중단)",
+     "SOX 전반·NVDA",
      "3",
      "0.8",
      "2.4"
     ],
     [
-     "연준 매파 기조, 1월 추가 인상 시사",
-     "기술주 전반",
+     "엔비디아 수출통제 관련 정치권 압박·의구심 지속",
+     "NVDA·AI칩",
      "2",
-     "0.8",
-     "1.6"
+     "0.6",
+     "1.2"
     ],
     [
-     "엔비디아, 베라 루빈부터 지역 클라우드에 판매 대신 임대 추진. BIS는 동남아·브라질 수출허가 강화",
-     "NVDA, 공급망",
+     "중국 희토류 수출통제, 블랙웰 생산 차질 우려 (15일 트럼프·시진핑 회동 주목)",
+     "NVDA·반도체 공급망",
      "2",
-     "0.7",
-     "1.4"
+     "0.6",
+     "1.2"
     ],
     [
-     "AI 칩 위치추적 의무화 법안(Chip Security Act) 진척 보도(미확인)",
-     "NVDA, AMD",
+     "오라클 RPO 6,380억달러로 기대치(6,890억달러) 하회, FCF -244억달러 — AI 부채 우려 자극",
+     "ORCL·AI 인프라주",
      "1",
-     "0.5",
-     "0.5"
+     "0.8",
+     "0.8"
     ]
    ]
   },
   {
    "type": "text",
    "title": "🧮 뉴스 점수 계산",
-   "text": "U = 2.0+1.8+0.8+0.6 = 5.2, D = 2.4+1.6+1.4+0.5 = 5.9 → 뉴스 상승 47% / 하락 53%"
+   "text": "U = 1.6 + 0.8 = 2.4, D = 2.4 + 1.2 + 1.2 + 0.8 = 5.6 → 뉴스 상승 30% / 하락 70%"
   },
   {
    "type": "list",
    "title": "🇰🇷 오늘 한국 AI·반도체주 시사점",
    "items": [
-    "야간선물 +1.99%, 하이닉스 ADR +3.39%라 삼성전자·SK하이닉스는 반등 출발 가능성이 있습니다. 다만 직전 외국인 대규모 순매도 흐름은 확인이 필요합니다.",
-    "오늘 밤 오라클(14일), 17일 마이크론 실적이 AI 자금조달 우려를 풀지가 핵심입니다. 메모리·HBM주 변동성이 커질 수 있습니다.",
-    "한미반도체 등 HBM 장비주는 엔비디아 공급 방식 변화와 연준 금리 경로에 민감합니다. 추격 매수보다 장중 확인이 유리합니다."
+    "SOX 3% 급락 여파로 삼성전자·SK하이닉스는 약세 출발 압력이 있습니다. 시간외 반도체주가 소폭 반등해 낙폭은 일부 줄어들 수 있습니다.",
+    "오라클의 AI capex 확대는 HBM 수요에 긍정적이지만, 자금조달 우려가 함께 부각돼 효과는 제한적입니다.",
+    "장중 변수는 트럼프·시진핑 회동의 희토류·수출통제 논의 결과입니다. 목요일 마이크론 실적을 앞두고 메모리주 변동성에 유의하세요."
    ]
   },
   {
    "type": "text",
    "title": "🧮 최종 확률",
-   "text": "뉴스 47% × 0.5 + 시장 신호 95% × 0.5 = 상승 71% / 하락 29%"
+   "text": "뉴스 30% × 0.5 + 시장 신호 27% × 0.5 = 상승 28% / 하락 72%"
   },
   {
    "type": "text",
    "title": "🎯 최근 적중률",
-   "text": "최근 20회 최종 확률 적중 70% (14/20) · 뉴스만 65% (13/20) · 시장 신호만 75% (15/20)"
+   "text": "최근 20회 최종 확률 적중 75% (15/20) · 뉴스만 65% (13/20) · 시장 신호만 80% (16/20)"
   }
  ],
  "sources": [
   {
-   "title": "너무 떨어졌나…반도체주 반등에 나스닥 1.09%↑[뉴욕마감] (MTN)",
-   "url": "https://news.mtn.co.kr/article/2026121206444323638"
+   "title": "Stock market today: Dow, S&P 500, Nasdaq retreat as tech slides, with Oracle earnings in focus",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
   },
   {
-   "title": "美 증시, 반도체주 반등에 나스닥 1.1%↑…엔비디아 'AI 반도체 임대' 전환 주목 (디지털데일리)",
-   "url": "https://www.ddaily.co.kr/page/view/2026121207174908017"
+   "title": "Oracle beats on earnings and revenue",
+   "url": "https://finance.yahoo.com/markets/stocks/article/oracle-beats-on-earnings-and-revenue-210729373.html"
   },
   {
-   "title": "[서울데이터랩] 나스닥 1%대 상승 마감…반도체 급등에 기술주 강세",
-   "url": "https://seoul.co.kr/news/economy/securities/2026/12/12/20261212500008"
+   "title": "Oracle Tops Q2 Estimates as Cloud Revenue Jumps 80% - Benzinga",
+   "url": "https://www.benzinga.com/markets/earnings/26/12/64145572/oracle-tops-q2-estimates-as-cloud-revenue-jumps-80"
   },
   {
-   "title": "Stocks slide on AI financing worries; bonds and dollar gain (Reuters via Investing.com)",
-   "url": "https://www.investing.com/news/economy-news/stocks-slide-on-ai-financing-worries-bonds-and-dollar-gain-5080850"
+   "title": "AI 투자 불안에 반도체·은행주 동반 약세…나스닥 1.18%↓[뉴욕마감]",
+   "url": "https://news.mtn.co.kr/article/2026121506321220780"
   },
   {
-   "title": "Chip stocks mixed as market digests AI financing concerns, hawkish Fed signals (Yahoo Finance)",
-   "url": "https://finance.yahoo.com/markets/article/chip-stock-declines-as-market-digests-hawkish-fed-133138667.html"
+   "title": "뉴욕증시, AI주 약세·오라클 실적 경계에 하락…나스닥 1.18%↓",
+   "url": "https://newspim.com/news/view/20261215000016"
   },
   {
-   "title": "Nvidia eyes shift to AI hardware rentals for regional clouds (TrendForce)",
-   "url": "https://trendforce.com/news/2026/12/11/news-nvidia-eyes-shift-to-ai-hardware-rentals-for-regional-clouds-whats-at-stake-for-neoclouds-and-team-green"
+   "title": "미 증시 일제히 하락 마감…반도체 급락에 나스닥 1%대 밀려",
+   "url": "https://www.seoul.co.kr/news/economy/2026/12/15/20261215500005"
   },
   {
-   "title": "S&P 500 Edges Up 0.28% to 7,066.17 as Chip Stocks and Airlines Rebound",
-   "url": "https://www.bbntimes.com/financial/s-p-500-edges-up-0-28-to-7-066-17-as-chip-stocks-and-airlines-rebound"
+   "title": "엔비디아 19개월 만에 최저가…시총 3조달러 밑으로",
+   "url": "https://supple.kr/news/cmxnsqdr336bvvrxhkl6e6c90"
   },
   {
-   "title": "개미들 속 타는 연말 증시…반등 신호 켜졌다 (한국경제TV)",
-   "url": "https://wowtv.co.kr/NewsCenter/News/Read?articleId=A202612130001"
-  },
-  {
-   "title": "코스피 5% 폭락에 속지 마세요, 야간선물 789가 가리키는 월요일 숏커버링 조건",
-   "url": "https://blog.ai-fortunate.com/2026/12/5-789.html"
-  },
-  {
-   "title": "Chip Security Act Advances: AI Chip Tracking Plan Puts NVDA in Focus (GuruFocus)",
-   "url": "https://www.gurufocus.com/news/9254243/chip-security-act-advances-ai-chip-tracking-plan-puts-nvda-in-focus"
-  },
-  {
-   "title": "13 December 2026: Daily AI News Updates",
-   "url": "https://aiuniversejournal.org/issues/2026-12-13/"
+   "title": "\"중국 희토류 수출통제, 엔비디아 AI칩 공급망도 위협\"",
+   "url": "https://m.news.nate.com/view/20261215n00853"
   }
  ],
- "news_up_pct": 47,
+ "news_up_pct": 30,
  "report": "kr_morning",
  "title": "AI·반도체 한국 아침 브리핑",
- "date": "2026-12-14",
- "generated_kst": "2026-12-14T06:46+09:00",
+ "date": "2026-12-15",
+ "generated_kst": "2026-12-15T06:46+09:00",
  "disclaimer": "확률은 뉴스 점수 기반의 단순 추정치이며 투자 자문이 아닙니다.",
- "final_up": 71,
- "market_up": 95
+ "final_up": 28,
+ "market_up": 27
 }
