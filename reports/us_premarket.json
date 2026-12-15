@@ -1,11 +1,11 @@
 {
  "tone": "up",
- "headline": "📈 상승 우세 64% (하락 36%)",
- "summary": "금요일 반도체 반등에 이어 오늘 아시아 메모리·파운드리주도 올랐습니다. SK하이닉스 +2.23%, TSMC +1.99%입니다. 마이크론은 자사주 매입을 시작했고 2027년 물량을 선점했다는 소식이 받쳐 줍니다. 다만 러트닉 미 상무장관이 삼성·SK 중국 공장의 공정 고도화를 문제 삼은 점은 부담입니다. 오늘 장 마감 후 오라클 실적은 AI 부채 우려를 시험할 큰 변수입니다. 나스닥100 선물 +0.66% (12/14 02:50 ET).",
+ "headline": "📈 상승 우세 52% (하락 48%)",
+ "summary": "오라클은 실적과 가이던스가 예상보다 좋아 시간외에서 1~1.5% 올랐습니다. 반면 엔비디아가 중국 수출이 허용된 AI칩까지 출하를 멈췄다는 로이터 보도가 나왔습니다. 아시아 반도체주도 급락했습니다(SK하이닉스 -5%, TSMC -2.4%). 뉴스만 보면 하락 쪽이 더 무겁지만 가격은 반등 중입니다. 시간외에서 SOXX +0.65%, MU +1.37%, AVGO +1.14%였습니다. 나스닥100 선물 +1.97% (02:50 ET 기준).",
  "blocks": [
   {
    "type": "table",
-   "title": "📊 시장 가격 신호 (합성 +0.81% → 상승 70%)",
+   "title": "📊 시장 가격 신호 (합성 +0.75% → 상승 69%)",
    "columns": [
     "지표",
     "직전 종가 대비",
@@ -14,53 +14,53 @@
    "rows": [
     [
      "나스닥100 선물",
-     "+0.66%",
-     "12/14 02:50 EST"
+     "+1.97%",
+     "12/15 02:50 EST"
     ],
     [
      "SOXX",
-     "+0.46%",
-     "12/11 19:55 EST"
+     "+0.65%",
+     "12/14 19:55 EST"
     ],
     [
      "NVDA",
-     "+0.59%",
-     "12/11 19:55 EST"
+     "+0.14%",
+     "12/14 19:55 EST"
     ],
     [
      "AVGO",
-     "+0.34%",
-     "12/11 19:55 EST"
+     "+1.14%",
+     "12/14 19:55 EST"
     ],
     [
      "AMD",
-     "+0.34%",
-     "12/11 19:55 EST"
+     "+0.65%",
+     "12/14 19:55 EST"
     ],
     [
      "TSM",
-     "+0.30%",
-     "12/11 19:55 EST"
+     "+0.29%",
+     "12/14 19:55 EST"
     ],
     [
      "MU",
-     "+1.10%",
-     "12/11 19:55 EST"
+     "+1.37%",
+     "12/14 19:55 EST"
     ],
     [
      "TSMC(대만)",
-     "+1.99%",
-     "12/14 13:30 CST"
+     "-2.44%",
+     "12/15 13:30 CST"
     ],
     [
      "SK하이닉스",
-     "+2.23%",
-     "12/14 15:00 KST"
+     "-3.02%",
+     "12/15 15:00 KST"
     ],
     [
      "ASML(암스테르담)",
-     "+2.51%",
-     "12/11 17:30 CET"
+     "-0.02%",
+     "12/14 17:30 CET"
     ]
    ]
   },
@@ -76,25 +76,18 @@
    ],
    "rows": [
     [
-     "미국 반도체 강세가 이어져 아시아 반도체 동반 상승 (SK하이닉스 +2.23%, TSMC +1.99%, 삼성·하이닉스 프리마켓 3%대)",
-     "SOX, MU, TSM",
+     "오라클 2분기 실적 예상 상회: 매출 221억달러(+38%), 조정 EPS 2.04달러(예상 1.89), 클라우드 인프라(OCI) +146%, 3분기 매출 성장률 가이던스 36~40%, 연간 EPS 가이던스 상향, 신규 계약 420억달러",
+     "ORCL, AI 인프라·반도체 전반",
      "2",
-     "0.8",
-     "1.6"
+     "1.0",
+     "2.0"
     ],
     [
-     "마이크론 $351.6억 자사주 매입 시작, 2027년 물량 75% 이상 고객사 확정 (12/17 실적 앞둠)",
-     "MU, NVDA, AVGO",
-     "2",
-     "0.6",
-     "1.2"
-    ],
-    [
-     "삼성전자 HBM 점유율 35%로 하이닉스(44%)와 격차 9%p까지 좁힘 → HBM 공급 경쟁 부각",
-     "MU, NVDA",
+     "클라우드플레어, AI 기업과 7년 86억달러+ AI 인프라 계약(주가 +4%)",
+     "NET, AI 인프라",
      "1",
-     "0.7",
-     "0.7"
+     "0.8",
+     "0.8"
     ]
    ]
   },
@@ -110,89 +103,106 @@
    ],
    "rows": [
     [
-     "러트닉 상무장관, 삼성 시안·SK하이닉스 다롄 공장 낸드 공정 고도화를 문제 삼음. 내년 장비 반입 허가는 이달 말 결정 예정",
-     "MU, 반도체 장비(ASML 등)",
+     "엔비디아, 미국 수출규정을 지킨 중국용 AI칩(L20·RTX Pro 계열)도 출하 중단(로이터 단독, 소식통 인용)",
+     "NVDA",
      "2",
-     "0.7",
-     "1.4"
+     "0.8",
+     "1.6"
     ],
     [
-     "오라클 실적(오늘 장 마감 후)이 'AI 부채 투자' 시험대. 옵션 시장은 주가 13~17% 변동을 예상",
-     "ORCL, NVDA, AI 인프라주",
+     "아시아 반도체주 급락(AI 자금조달 우려): SK하이닉스 -5.04%, 삼성전자 -2.56%, TSMC -2.44%, 코스피 -3.32%",
+     "MU, TSM, 메모리·HBM",
      "2",
-     "0.5",
+     "0.75",
+     "1.5"
+    ],
+    [
+     "오라클 수주잔고(RPO) 6,380억달러로 전분기보다 260억달러 감소(원격접속 수출규제로 계약 제외), 부채 약 1,350억달러",
+     "ORCL, AI capex 우려",
+     "1",
+     "1.0",
      "1.0"
+    ],
+    [
+     "앤트로픽 보호예수 오늘 해제(3억주 이상) → AI주 수급 부담",
+     "AI 섹터 심리",
+     "1",
+     "0.8",
+     "0.8"
     ]
    ]
   },
   {
    "type": "text",
    "title": "🧮 뉴스 점수 계산",
-   "text": "U = 1.6 + 1.2 + 0.7 = 3.5, D = 1.4 + 1.0 = 2.4 → 뉴스 상승 59% / 하락 41%"
+   "text": "U = 2.0 + 0.8 = 2.8, D = 1.6 + 1.5 + 1.0 + 0.8 = 4.9 → 뉴스 상승 36% / 하락 64%"
   },
   {
    "type": "list",
    "title": "⏰ 오늘 장중 체크포인트",
    "items": [
-    "12/14(월) 장 마감 후: 오라클 2분기 실적. 컨퍼런스콜 17:00 ET (12/15 07:00 KST). 예상치는 EPS 약 $1.89, 매출 약 $213억. 핵심은 클라우드 인프라(OCI) 성장률",
-    "오늘 장중: 지난주 연준 금리 인상 이후 연준 인사 발언, 엔비디아 10-Q '내부통제 중대 결함' 후속 소식",
-    "12/15(화): 미국 생산자물가(PPI) 발표, 연준 인사 발언 이어짐",
-    "12/16(수): 미국 소매판매·산업생산 발표",
-    "12/17(목) 장 마감 후: 마이크론 1분기 실적 (12/18 오전 KST)",
-    "12/18(금): 선물·옵션 동시 만기(트리플 위칭)"
+    "08:30 ET (22:30 KST) 11월 PPI: 컨센서스 전월비 -0.1%, 전년비 +6%(10월 +6.5%)",
+    "연준 윌리엄스·보우먼 연설 (시간 미확인): 추가 금리 인상 신호에 주목",
+    "앤트로픽 보호예수 해제: 3억주 이상 매도 물량",
+    "화요일 저녁(ET) 트럼프-시진핑 만찬, G20 마이애미 (KST 16일 오전)",
+    "주중: 소매판매 16일(수), 러트닉 상무장관 엔비디아·수출통제 청문회 17일(목), 마이크론 실적 17일(목) 장 마감 후(KST 18일 06:30)"
    ]
   },
   {
    "type": "text",
    "title": "🧮 최종 확률",
-   "text": "뉴스 59% × 0.5 + 시장 신호 70% × 0.5 = 상승 64% / 하락 36%"
+   "text": "뉴스 36% × 0.5 + 시장 신호 69% × 0.5 = 상승 52% / 하락 48%"
   },
   {
    "type": "text",
    "title": "🎯 최근 적중률",
-   "text": "최근 19회 최종 확률 적중 74% (14/19) · 뉴스만 70% (14/20) · 시장 신호만 65% (13/20)"
+   "text": "최근 19회 최종 확률 적중 68% (13/19) · 뉴스만 65% (13/20) · 시장 신호만 60% (12/20)"
   }
  ],
  "sources": [
   {
-   "title": "Oracle Reports Tonight After Wall Street's AI Scare (Money Morning, 2026-12-14)",
-   "url": "https://moneymorning.com/2026/12/14/monday-market-pulse-december-14-2026"
+   "title": "Nvidia halts China shipments of AI chips that comply with U.S. export rules, sources say (CNBC)",
+   "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html"
   },
   {
-   "title": "Micron to Report Earnings Dec. 17 as Buyback Program Activates",
-   "url": "https://tldrdailynews.com/news/business/business/micron-to-report-earnings-dec-17-as-buyback-program-activates-amid-memory-cycle-debate-acmrfxxaw"
+   "title": "Exclusive-Nvidia halts China shipments of AI chips that comply with US export rules (Reuters via Yahoo)",
+   "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html"
   },
   {
-   "title": "美 통상수장들 잇단 中공장 때리기…삼성·SK 내년 장비 허가 촉각 (이데일리)",
-   "url": "https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=03325926645678520"
+   "title": "Stock market today: Live updates (CNBC)",
+   "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
   },
   {
-   "title": "삼성전자·SK하이닉스, 美 반도체주 강세에 프리마켓서 동반 상승",
-   "url": "https://www.ziksir.com/news/articleView.html?idxno=156792"
+   "title": "U.S. stock futures advance after tech losses dent Wall St; Oracle rises (Investing.com via Yahoo)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-advance-tech-005018842.html"
   },
   {
-   "title": "1년 만에 판이 달라졌다…삼성전자 무서운 추격에 술렁 (한국경제)",
-   "url": "https://hankyung.com/article/2026121368677"
+   "title": "Earnings call transcript: Oracle tops Q2 2027 estimates as cloud growth accelerates (Investing.com)",
+   "url": "https://uk.investing.com/news/stock-market-news/earnings-call-transcript-oracle-tops-q2-2027-estimates-as-cloud-growth-accelerates-93CH-5036031"
   },
   {
-   "title": "Stock Futures Rise as Oracle Earnings Put AI Debt Fears to the Test",
-   "url": "https://beincrypto.com/stock-futures-rise-oracle-earnings/"
+   "title": "Oracle Q2 FY27 Earnings Slides (Oracle IR)",
+   "url": "https://s23.q4cdn.com/440135859/files/content_files/Q2-FY27-Oracle-Earnings-Slides.pdf"
   },
   {
-   "title": "The Week Ahead: Oracle, Micron Earnings and Retail Sales Test Stocks (FXEmpire)",
-   "url": "https://fxempire.com/forecasts/article/the-week-ahead-oracle-micron-earnings-and-retail-sales-test-stocks-1651899"
+   "title": "Equities: AI slowdown fears fuel broad selloff - Deutsche Bank (FXStreet)",
+   "url": "https://www.fxstreet.com/news/equities-ai-slowdown-fears-fuel-broad-selloff-deutsche-bank-202612150734"
   },
   {
-   "title": "Nvidia discloses material weaknesses, delays 10-Q (Yahoo Finance)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-discloses-material-weaknesses-delays-210642527.html"
+   "title": "Nasdaq Futures Flip Red As Washington Comes For Nvidia's China Licenses (ZeroHedge)",
+   "url": "https://www.zerohedge.com/markets/nasdaq-futures-flip-red-washington-comes-nvidias-china-licenses-dollar-hits-2026-high-ahead"
+  },
+  {
+   "title": "Micron earnings preview December 2026",
+   "url": "https://news.ifyouspent.com/en/news/micron-earnings-what-to-watch-december-2026"
   }
  ],
- "news_up_pct": 59,
+ "news_up_pct": 36,
  "report": "us_premarket",
  "title": "미국장 개장 전 AI·반도체 브리핑",
- "date": "2026-12-14",
- "generated_kst": "2026-12-14T17:00+09:00",
+ "date": "2026-12-15",
+ "generated_kst": "2026-12-15T17:00+09:00",
  "disclaimer": "확률은 뉴스 점수 기반의 단순 추정치이며 투자 자문이 아닙니다.",
- "final_up": 64,
- "market_up": 70
+ "final_up": 52,
+ "market_up": 69
 }
