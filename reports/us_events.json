@@ -1,7 +1,7 @@
 {
  "tone": "info",
- "headline": "📅 12/15(화) 실적·지표 — 오늘 밤 핵심은 내일 06시(KST) 오라클(ORCL) 실적",
- "summary": "오늘 밤 미국 장(12/14 월)에는 확인된 주요 경제지표가 없습니다. 장 마감 뒤 오라클의 FY27 2분기 실적이 가장 큰 이벤트입니다(컨센서스 EPS $1.89, 매출 $213.0억).",
+ "headline": "📅 12/15(화) 실적·지표 — 오늘 밤 핵심은 22:30 11월 PPI, AI주 실적 발표는 없음",
+ "summary": "오늘 밤 22:30(KST)에 11월 PPI가 나옵니다. 예상은 전월비 -0.2%, 근원 +0.2%입니다. 지난주 연준이 금리를 올렸고 1월 추가 인상 확률이 77%여서 PPI 결과가 금리 경로를 크게 흔들 수 있습니다. 시간창 안에 AI주 실적은 없습니다. 어제 장 마감 후 발표한 오라클 실적과 목요일 마이크론 실적이 AI 투자심리의 핵심입니다.",
  "blocks": [
   {
    "type": "table",
@@ -15,17 +15,52 @@
    ],
    "rows": [
     [
-     "12/14(월) 시각 미정 / 12/14(월) 시각 미정",
-     "백악관 조사위원회의 리사 쿡 연준 이사 관련 회의 (지표 아님, 이벤트)",
+     "22:15 / 08:15",
+     "ADP 고용 변화(4주 평균)",
      "-",
-     "-",
+     "9K",
      "중"
     ],
     [
-     "-",
-     "오늘 밤 예정된 주요 미국 지표 없음 (일정 확인 기준)",
-     "-",
-     "-",
+     "22:30 / 08:30",
+     "11월 PPI 전월비",
+     "-0.2%",
+     "+0.3%",
+     "상"
+    ],
+    [
+     "22:30 / 08:30",
+     "11월 근원 PPI 전월비",
+     "+0.2%",
+     "+0.3%",
+     "상"
+    ],
+    [
+     "22:30 / 08:30",
+     "11월 PPI 전년비 / 근원 전년비",
+     "5.9% / 5.1%",
+     "6.5% / 5.0%",
+     "상"
+    ],
+    [
+     "22:30 / 08:30",
+     "뉴욕 엠파이어스테이트 제조업지수",
+     "9.5",
+     "7.8",
+     "중"
+    ],
+    [
+     "(수)06:00 / 16:00",
+     "TIC 장기 증권 매입",
+     "164.2B",
+     "155.3B",
+     "하"
+    ],
+    [
+     "(수)06:30 / 16:30",
+     "API 주간 원유재고",
+     "-0.70M",
+     "+2.23M",
      "하"
     ]
    ]
@@ -42,11 +77,25 @@
    ],
    "rows": [
     [
-     "12/15(화) 06:00 이후, 콜 07:00 / 12/14(월) 장 마감 후, 콜 17:00 (오라클 공지는 중부시간 16:00)",
-     "오라클 (ORCL)",
-     "$1.89",
-     "$213.0억",
-     "회사 가이던스는 총매출 +30~34%. OCI 성장률과 RPO(수주잔고, 직전 분기 $6,380억 보도)를 보세요. 설비투자·부채 부담과 OpenAI 관련 수요도 주목."
+     "해당 없음",
+     "시간창 안 AI주 실적 없음",
+     "-",
+     "-",
+     "화요일 장 마감 후에는 노드슨(NDSN, 산업재)만 발표"
+    ],
+    [
+     "(참고) 12/16(수) 장전, 시간창 밖",
+     "JBL 자빌",
+     "$4.05",
+     "$10.89B",
+     "데이터센터 하드웨어 수요"
+    ],
+    [
+     "(참고) 12/18(금) 06:00경 / 12/17(목) 장 마감 후",
+     "MU 마이크론",
+     "$38.28",
+     "$61.83B",
+     "HBM 수요, 매출총이익률, 다음 분기 가이던스"
     ]
    ]
   },
@@ -54,38 +103,46 @@
    "type": "list",
    "title": "⚠️ 체크포인트",
    "items": [
-    "오라클 실적(KST 06시~): AI 인프라 수주잔고와 설비투자 부담을 보여 줄 대표 지표입니다. 결과에 따라 AI 데이터센터주(NVDA·AMD·AVGO 등)의 시간외 흐름이 흔들릴 수 있습니다.",
-    "리사 쿡 이사 관련 백악관 회의: 연준 독립성 논란이 다시 커지면 금리·달러가 출렁일 수 있습니다.",
-    "이번 주 후반 일정: 16일(수) 소매판매·산업생산·S&P 플래시 PMI, 18일(금) 미시간대 확정치와 트리플 위칭이 예정돼 있습니다. 일정은 잠정입니다."
+    "22:30 PPI: 지난주 연준이 0.25%p 올려 금리는 4.00~4.25%입니다. 폴리마켓의 1월 추가 인상 확률은 77%입니다. 근원 PPI가 예상보다 높으면 금리가 오르고 기술주가 압박받을 수 있습니다.",
+    "오라클 실적 소화: 어제 장 마감 후 EPS $2.04로 예상($1.89)을 웃돌았습니다. 시간외 주가도 올랐습니다. 오늘 정규장에서 이 흐름이 이어지는지가 AI 인프라 투자심리의 첫 시험대입니다.",
+    "지수 흐름: 월요일 S&P500이 약 1% 내렸고, 지난주 SPY는 3.1% 내렸습니다. 수요일 22:30 소매판매(예상 0.0%)와 목요일 마이크론 실적 전까지 변동성이 클 수 있습니다."
    ]
   }
  ],
  "sources": [
   {
-   "title": "Oracle Sets the Date for its Second Quarter Fiscal Year 2027 Earnings Announcement",
-   "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
+   "title": "US Economic Calendar: Week of Dec 14, 2026 (Helious)",
+   "url": "https://helious.io/calendar/2026-w51"
   },
   {
-   "title": "Oracle (NYSE: ORCL) Prepares for Q2 2027 Earnings Report Amidst Analyst Estimates",
-   "url": "https://site.financialmodelingprep.com/market-news/oracle-q2-2027-earnings-report-analyst-estimates-stock-decline"
+   "title": "November PPI lands Tuesday as Polymarket prices a January Fed hike at 77% (Unusual Whales)",
+   "url": "https://unusualwhales.com/news/week-ahead-november-ppi-retail-sales-fed-hike-odds-oracle-micron-2026-12-13"
   },
   {
-   "title": "Dear Oracle Stock Fans, Mark Your Calendars for December 14",
-   "url": "https://www.webull.com/news/16036114162803712"
+   "title": "Key earnings reports for the week of Dec 14–18, 2026 (Investing.com)",
+   "url": "https://uk.investing.com/news/stock-market-news/key-earnings-reports-for-the-week-of-dec-1418-2026-93CH-5035810"
   },
   {
-   "title": "Oracle's $638 Billion Backlog Meets Its Balance Sheet",
-   "url": "https://www.nasdaq.com/articles/oracles-638-billion-backlog-meets-its-balance-sheet-thursday"
+   "title": "U.S. November PPI Forecast at 5.9%, Core Rate Seen at 5.1% (EconoTimes)",
+   "url": "https://econotimes.com/U-S-November-Producer-Inflation-Forecast-to-Ease-to-5-9-Core-Rate-Seen-at-5-1-1786559"
   },
   {
-   "title": "The Week Ahead: Inflation Data, Final Triple Witching of 2026",
-   "url": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
+   "title": "Stock market today Dec 14: Dow, S&P 500, Nasdaq retreat, Oracle earnings in focus (Yahoo Finance)",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+  },
+  {
+   "title": "Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes (Motley Fool)",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade/"
+  },
+  {
+   "title": "Micron Earnings Dec 17 and Oracle, US Stocks This Week (Gotrade)",
+   "url": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-14/"
   }
  ],
  "news_up_pct": null,
  "report": "us_events",
  "title": "AI 미국주식 실적·경제지표 일정",
- "date": "2026-12-14",
- "generated_kst": "2026-12-14T19:40+09:00",
+ "date": "2026-12-15",
+ "generated_kst": "2026-12-15T19:40+09:00",
  "disclaimer": "일정은 변경될 수 있으며 투자 자문이 아닙니다."
 }
