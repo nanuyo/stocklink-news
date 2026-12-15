@@ -1,11 +1,11 @@
 {
  "tone": "down",
- "headline": "📉 하락 우세 72% (상승 28%)",
- "summary": "간밤 SOX는 -3.07%로 주요 지수 중 낙폭이 가장 컸습니다. AI 투자·자금조달 우려와 엔비디아 수출통제 논란이 겹쳤고, 엔비디아는 19개월 만의 최저가로 마감했습니다. 장 마감 후 오라클이 실적을 웃돌며 시간외 3~4% 올랐고, 나스닥100 선물(+0.12%)과 반도체주 시간외 소폭 반등은 일부 완충 요인입니다. 한국 반도체주는 약세 출발 압력이 우세해 보입니다.",
+ "headline": "📉 하락 우세 56% (상승 44%)",
+ "summary": "간밤 미국 반도체주 흐름은 엇갈렸습니다. 엔비디아는 중국 출하 중단 보도에 3.6% 내린 119.22달러로 마감했고(디지털데일리), 오라클 호실적 덕에 AMD·마이크론·브로드컴은 장중 2~3% 올랐습니다(초이스경제). 보조 지표로 보면 직전 미국장 SOX는 -0.52%, 장 마감 후 나스닥100 선물은 +0.28%입니다. 17일 러트닉 상원 증언과 마이크론 실적이 다음 변수입니다.",
  "blocks": [
   {
    "type": "table",
-   "title": "📊 시장 가격 신호 (합성 -0.94% → 상승 27%)",
+   "title": "📊 시장 가격 신호 (합성 -0.08% → 상승 48%)",
    "columns": [
     "지표",
     "직전 종가 대비",
@@ -14,50 +14,50 @@
    "rows": [
     [
      "SOX 지수",
-     "-3.07%",
-     "12/14 16:00 EST"
+     "-0.52%",
+     "12/15 16:00 EST"
     ],
     [
      "나스닥100 선물",
-     "+0.12%",
-     "12/14 16:36 EST"
+     "+0.28%",
+     "12/15 16:35 EST"
     ],
     [
      "NVDA",
-     "+0.74%",
-     "12/14 16:46 EST"
+     "-0.04%",
+     "12/15 16:45 EST"
     ],
     [
      "AVGO",
-     "+0.77%",
-     "12/14 16:45 EST"
+     "+0.38%",
+     "12/15 16:45 EST"
     ],
     [
      "AMD",
-     "+0.63%",
-     "12/14 16:45 EST"
+     "+0.30%",
+     "12/15 16:45 EST"
     ],
     [
      "TSM",
-     "+0.80%",
-     "12/14 16:45 EST"
+     "+0.19%",
+     "12/15 16:45 EST"
     ],
     [
      "MU",
-     "+1.73%",
-     "12/14 16:45 EST"
+     "+0.79%",
+     "12/15 16:45 EST"
     ],
     [
      "EWY",
-     "+0.69%",
-     "12/14 16:34 EST"
+     "-0.17%",
+     "12/15 16:45 EST"
     ]
    ]
   },
   {
    "type": "text",
    "title": "🌙 간밤 한국 야간선물",
-   "text": "12/15 새벽 마감한 코스피200 야간선물 종가는 신뢰할 출처에서 확인하지 못했습니다. 미국 반도체 급락(SOX -3.07%)을 감안하면 약세 마감했을 가능성이 높습니다. 다만 EWY는 시간외 +0.69%입니다."
+   "text": "코스피200 야간선물 종가와 등락률은 검색으로 확인하지 못했습니다. 신뢰할 만한 출처의 12/16 새벽 마감 기사가 없었습니다. EWY는 -0.17%로 소폭 약세입니다."
   },
   {
    "type": "table",
@@ -71,18 +71,18 @@
    ],
    "rows": [
     [
-     "오라클 FQ2 실적 상회: 매출 221억달러(+38%), OCI +146%, 시간외 +3~4%",
-     "ORCL·NVDA·AMD·클라우드 공급망",
+     "오라클 호실적(매출 +38%, OCI +146%)에 주가 약 +10%. AI 인프라 수요 재확인",
+     "ORCL·AVGO·AMD·AI 인프라",
      "2",
      "0.8",
      "1.6"
     ],
     [
-     "오라클 분기 capex 308억달러 — AI 인프라 투자 지속 확인",
-     "NVDA·AVGO·MU·SK하이닉스",
-     "1",
+     "17일 마이크론 실적 앞두고 메모리주 반등(장중 MU +2.8%, AMD +3.5%). 사상 최대 실적 기대",
+     "MU·삼성전자·SK하이닉스",
+     "2",
      "0.8",
-     "0.8"
+     "1.6"
     ]
    ]
   },
@@ -98,53 +98,46 @@
    ],
    "rows": [
     [
-     "AI 투자·자금조달 우려로 SOX -3.07%, 엔비디아 19개월 최저(공시서 AI 자금조달 위험 첫 언급, 엔스케일 데이터센터 공사 중단)",
-     "SOX 전반·NVDA",
+     "로이터 보도: 엔비디아, 규정에 맞는 중국용 AI칩 4종 출하 중단. RTX Pro 5500 출하도 취소. NVDA -3.6%",
+     "NVDA·SOX 전반",
      "3",
+     "0.9",
+     "2.7"
+    ],
+    [
+     "미 상원의원들이 중국·중개업체용 수출 허가 취소를 요구. 17일 러트닉 상원 증언으로 수출통제 불확실성 확대",
+     "NVDA·AMD·반도체 장비",
+     "2",
      "0.8",
-     "2.4"
+     "1.6"
     ],
     [
-     "엔비디아 수출통제 관련 정치권 압박·의구심 지속",
-     "NVDA·AI칩",
-     "2",
-     "0.6",
-     "1.2"
-    ],
-    [
-     "중국 희토류 수출통제, 블랙웰 생산 차질 우려 (15일 트럼프·시진핑 회동 주목)",
-     "NVDA·반도체 공급망",
-     "2",
-     "0.6",
-     "1.2"
-    ],
-    [
-     "오라클 RPO 6,380억달러로 기대치(6,890억달러) 하회, FCF -244억달러 — AI 부채 우려 자극",
-     "ORCL·AI 인프라주",
+     "메모리 가격 고점론과 중국 CXMT 추격(3분기 D램 점유율 9%) 우려",
+     "MU·SK하이닉스·삼성전자",
      "1",
-     "0.8",
-     "0.8"
+     "0.7",
+     "0.7"
     ]
    ]
   },
   {
    "type": "text",
    "title": "🧮 뉴스 점수 계산",
-   "text": "U = 1.6 + 0.8 = 2.4, D = 2.4 + 1.2 + 1.2 + 0.8 = 5.6 → 뉴스 상승 30% / 하락 70%"
+   "text": "U = 1.6 + 1.6 = 3.2, D = 2.7 + 1.6 + 0.7 = 5.0 → 뉴스 상승 39% / 하락 61%"
   },
   {
    "type": "list",
    "title": "🇰🇷 오늘 한국 AI·반도체주 시사점",
    "items": [
-    "SOX 3% 급락 여파로 삼성전자·SK하이닉스는 약세 출발 압력이 있습니다. 시간외 반도체주가 소폭 반등해 낙폭은 일부 줄어들 수 있습니다.",
-    "오라클의 AI capex 확대는 HBM 수요에 긍정적이지만, 자금조달 우려가 함께 부각돼 효과는 제한적입니다.",
-    "장중 변수는 트럼프·시진핑 회동의 희토류·수출통제 논의 결과입니다. 목요일 마이크론 실적을 앞두고 메모리주 변동성에 유의하세요."
+    "엔비디아 중국 출하 중단과 수출통제 논란으로 엔비디아 공급망 관련주(SK하이닉스·한미반도체)는 심리 부담이 있습니다.",
+    "오라클 호실적과 마이크론 반등은 메모리·HBM 수요 기대를 받쳐줍니다. 삼성전자·SK하이닉스의 하방을 일부 막을 수 있습니다.",
+    "17일 러트닉 상원 증언과 마이크론 실적 전까지는 관망 속 종목별 차별화가 예상됩니다."
    ]
   },
   {
    "type": "text",
    "title": "🧮 최종 확률",
-   "text": "뉴스 30% × 0.5 + 시장 신호 27% × 0.5 = 상승 28% / 하락 72%"
+   "text": "뉴스 39% × 0.5 + 시장 신호 48% × 0.5 = 상승 44% / 하락 56%"
   },
   {
    "type": "text",
@@ -154,44 +147,36 @@
  ],
  "sources": [
   {
-   "title": "Stock market today: Dow, S&P 500, Nasdaq retreat as tech slides, with Oracle earnings in focus",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+   "title": "뉴욕증시 일제히 하락…엔비디아 중국 공급 중단, 오라클은 10%↑ - 디지털데일리",
+   "url": "https://www.ddaily.co.kr/page/view/2026121606343610474"
   },
   {
-   "title": "Oracle beats on earnings and revenue",
-   "url": "https://finance.yahoo.com/markets/stocks/article/oracle-beats-on-earnings-and-revenue-210729373.html"
+   "title": "Nvidia halts China shipments of AI chips that comply with U.S. export rules, sources say - CNBC",
+   "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html"
   },
   {
-   "title": "Oracle Tops Q2 Estimates as Cloud Revenue Jumps 80% - Benzinga",
-   "url": "https://www.benzinga.com/markets/earnings/26/12/64145572/oracle-tops-q2-estimates-as-cloud-revenue-jumps-80"
+   "title": "미국증시 마감 67분 前..오라클 '껑충', 엔비디아 '뚝', 반도체주 '혼조' - 초이스경제",
+   "url": "http://www.choicenews.co.kr/news/articleView.html?idxno=174055"
   },
   {
-   "title": "AI 투자 불안에 반도체·은행주 동반 약세…나스닥 1.18%↓[뉴욕마감]",
-   "url": "https://news.mtn.co.kr/article/2026121506321220780"
+   "title": "기술·금융株 부진에 주요지수↓…오라클, 장 마감 후 실적 '상회' - 한국경제",
+   "url": "https://www.hankyung.com/article/2026121597406"
   },
   {
-   "title": "뉴욕증시, AI주 약세·오라클 실적 경계에 하락…나스닥 1.18%↓",
-   "url": "https://newspim.com/news/view/20261215000016"
+   "title": "Chip stocks attempt comeback as Oracle earnings beat lifts AI trade - Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/article/nvidia-edges-higher-as-chip-stocks-attempt-comeback-141649141.html"
   },
   {
-   "title": "미 증시 일제히 하락 마감…반도체 급락에 나스닥 1%대 밀려",
-   "url": "https://www.seoul.co.kr/news/economy/2026/12/15/20261215500005"
-  },
-  {
-   "title": "엔비디아 19개월 만에 최저가…시총 3조달러 밑으로",
-   "url": "https://supple.kr/news/cmxnsqdr336bvvrxhkl6e6c90"
-  },
-  {
-   "title": "\"중국 희토류 수출통제, 엔비디아 AI칩 공급망도 위협\"",
-   "url": "https://m.news.nate.com/view/20261215n00853"
+   "title": "역대급 실적 앞둔 美 마이크론, '메모리 가격 고점론'·'中 CXMT 거센 추격' 이중고 직면 - 글로벌이코노믹",
+   "url": "https://www.g-enews.com/article/World/2026/12/2026121508060344280c8c1c064d_1"
   }
  ],
- "news_up_pct": 30,
+ "news_up_pct": 39,
  "report": "kr_morning",
  "title": "AI·반도체 한국 아침 브리핑",
- "date": "2026-12-15",
- "generated_kst": "2026-12-15T06:46+09:00",
+ "date": "2026-12-16",
+ "generated_kst": "2026-12-16T06:46+09:00",
  "disclaimer": "확률은 뉴스 점수 기반의 단순 추정치이며 투자 자문이 아닙니다.",
- "final_up": 28,
- "market_up": 27
+ "final_up": 44,
+ "market_up": 48
 }
