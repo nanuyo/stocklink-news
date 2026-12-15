@@ -1,7 +1,7 @@
 {
  "tone": "down",
- "headline": "🌅 12/14(월) 간밤 미국증시 — AI 자금조달 우려에 장 초반 반등이 꺾이며 3대 지수 1%대 하락, SOX -3%",
- "summary": "나스닥은 장 초반 최대 1.4% 올랐지만 결국 1.18% 내렸습니다. Nscale이 앤트로픽 관련 데이터센터 건설을 멈춘 뒤 AI 투자 자금조달 우려가 커졌고, 은행주도 함께 약했습니다. S&P 500은 7,000선을 내줬고 고점 대비 10.7% 아래로 내려가 다시 조정 구간에 들어갔습니다. 장 마감 후 실적을 낸 오라클은 예상을 웃돌아 시간외에서 약 3% 올랐습니다.",
+ "headline": "🌅 [12/15(화)] 간밤 미국증시 — 근원 PPI 예상 상회에 금리 인상 우려, 다우 786p 급락",
+ "summary": "11월 근원 PPI가 +0.4%로 예상치(+0.2%)의 두 배였습니다. 1월 금리 인상 우려가 커지면서 다우는 -1.6%, S&P 500은 -1.3%, 나스닥은 -0.9% 하락했습니다. 오라클은 실적 호조로 약 10% 급등했지만, 엔비디아는 -3.6% 떨어져 연중 최저 종가를 기록했습니다.",
  "blocks": [
   {
    "type": "table",
@@ -14,33 +14,33 @@
    "rows": [
     [
      "다우",
-     "48,499.55",
-     "-1.01%"
+     "47,713.51",
+     "-1.6%"
     ],
     [
      "S&P 500",
-     "6,984.58",
-     "-1.15%"
+     "6,893.46",
+     "-1.3%"
     ],
     [
      "나스닥 종합",
-     "23,308.75",
-     "-1.18%"
+     "23,106.43",
+     "-0.9%"
     ],
     [
      "러셀 2000",
-     "2,620.58",
-     "-0.97%"
+     "2,585.55",
+     "-1.3%"
     ],
     [
      "필라델피아 반도체(SOX)",
-     "8,886.08",
-     "-3.07%"
+     "8,840.19",
+     "-0.52% (출처 1곳만 확인)"
     ],
     [
      "VIX",
-     "24.61",
-     "+5.85% (일부 보도 24.23, +4.22%)"
+     "25.40",
+     "+3.21% (출처 1곳만 확인)"
     ]
    ]
   },
@@ -55,38 +55,38 @@
    "rows": [
     [
      "미 국채 10년물",
-     "4.86%",
-     "-2bp"
+     "약 4.84%",
+     "보합권 (출처마다 상승·하락 엇갈림)"
     ],
     [
      "미 국채 2년물",
-     "4.72%",
-     "-2bp"
+     "약 4.68%",
+     "장중 5bp 넘게 하락 (장 후반 기준)"
     ],
     [
      "달러인덱스",
-     "106 근접 (장중)",
-     "장중 +0.3% 이상, 종가 미확인"
+     "약 106",
+     "혼조 (전날은 2025년 3월 이후 최고치)"
     ],
     [
      "원/달러(야간)",
      "확인 불가",
-     "야간 종가 보도 미확인"
+     "-"
     ],
     [
-     "WTI(1월물)",
-     "$77.52",
-     "+0.41%"
+     "WTI",
+     "$76 아래",
+     "약세"
     ],
     [
-     "금(2월물)",
-     "약 $3,683",
-     "약 -1.6%"
+     "금",
+     "약 $3,706",
+     "약 +1.1%"
     ],
     [
      "비트코인",
-     "약 $46,300",
-     "24시간 약 -4%"
+     "약 $45,271",
+     "약 -0.9% (장중 $45,000 하회)"
     ]
    ]
   },
@@ -100,94 +100,74 @@
    ],
    "rows": [
     [
-     "엔비디아",
-     "-3.07%",
-     "19개월 만의 최저($123.6), 시총 3조달러 아래로. BofA 목표가 인하, 상원의원들이 중국 수출 허가 취소 요구"
+     "엔비디아(NVDA)",
+     "-3.59% ($119.18)",
+     "중국 수출 규제 불확실성. 2025년 5월 이후 최저 종가"
     ],
     [
-     "애플",
-     "-1.77%",
-     "기술주 전반 약세"
+     "애플(AAPL)",
+     "약 -0.8%",
+     "기술주 약세 (장 마감 전 시세)"
     ],
     [
-     "마이크로소프트",
-     "-2.66%",
-     "기술주 약세에 애저 글로벌 장애까지 겹침"
+     "마이크로소프트(MSFT)",
+     "약 -0.7%",
+     "기술주 약세 (장 마감 전 시세)"
     ],
     [
-     "알파벳(A)",
-     "-0.84%",
-     "기술주 약세"
+     "아마존(AMZN)",
+     "약 +0.4%",
+     "선방 (장 마감 전 시세)"
     ],
     [
-     "아마존",
-     "+0.35%",
-     "강보합"
+     "테슬라(TSLA)",
+     "약 +1.3%",
+     "2거래일 연속 상승 (장 마감 전 시세)"
     ],
     [
-     "메타",
-     "-4.03%",
-     "AI 투자 부담 우려"
-    ],
-    [
-     "테슬라",
-     "+3.84%",
-     "약세장 속 상승"
-    ],
-    [
-     "브로드컴",
-     "-0.76%",
-     "장중 +4.4%에서 하락 전환"
+     "메타·알파벳",
+     "확인 불가",
+     "마감 데이터 엇갈림"
     ],
     [
      "AMD",
-     "-2.80%",
-     "반도체 동반 약세"
+     "+1.78%",
+     "반도체 약세 속에서도 상승"
     ],
     [
-     "TSMC ADR",
-     "-2.35%",
-     "반도체 동반 약세"
+     "브로드컴(AVGO)",
+     "+0.53%",
+     "반도체 약세 속에서도 상승"
     ],
     [
-     "마이크론",
-     "-2.26%",
-     "장중 +6%대에서 하락 전환, 17일(목) 실적 발표"
+     "마이크론(MU)",
+     "약 +0.5% (미확정)",
+     "목요일(17일) 장 마감 후 실적 발표 앞둠"
     ],
     [
-     "오라클",
-     "+1.51%",
-     "장 마감 후 실적 예상 상회, 시간외 +3%대"
+     "오라클(ORCL)",
+     "약 +10%",
+     "2분기 매출 $221억으로 예상 상회, 클라우드 매출 +80%, 가이던스 상향"
     ],
     [
-     "인텔",
-     "-5.11%",
-     "반도체 약세"
+     "클라우드플레어(NET)",
+     "약 +10.8%",
+     "7년짜리 AI 계약 체결"
     ],
     [
-     "브리스톨마이어스",
-     "-8.4%",
-     "밀벡시안 뇌졸중 임상 결과 실망"
+     "데이브앤버스터스(PLAY)",
+     "약 +13% (장전 기준)",
+     "급등"
     ],
     [
-     "RH",
-     "약 -9%",
-     "구겐하임 '중립' 하향, 52주 최저"
+     "아메리칸익스프레스(AXP)",
+     "-3.0%",
+     "금리 인상 우려로 금융주 약세"
     ],
     [
-     "치폴레",
-     "약 -8%",
-     "급락, 사유는 보도되지 않음"
-    ],
-    [
-     "스텔란티스",
-     "-7%",
-     "북미 공장 9곳 가동 중단"
-    ],
-    [
-     "JP모건",
-     "-2.91%",
-     "금융 시스템 사이버 공격 우려와 고금리 장기화 우려"
+     "비자(V)",
+     "-2.4%",
+     "금융주 약세"
     ]
    ]
   },
@@ -195,76 +175,86 @@
    "type": "list",
    "title": "🏭 섹터 동향",
    "items": [
-    "약세: 커뮤니케이션 약 -1.9%, 기술 약 -1.9%로 가장 부진",
-    "약세: 반도체(SOX -3.07%)와 은행주(BofA -2.36%, 웰스파고 약 -2%)",
-    "강세: 유틸리티 +0.8%, 경기소비재 +0.1%",
-    "11개 섹터 ETF 가운데 9개 하락, 스토리지주는 강세(WDC +3.8%)"
+    "전 섹터가 하락했습니다.",
+    "약세: 에너지 -2.4%, 금융 -1.6%, 소재·산업재도 부진했습니다.",
+    "상대적 강세: 부동산, 기술(-1.0%), 유틸리티는 낙폭이 작았습니다."
    ]
   },
   {
    "type": "list",
    "title": "🌙 장 마감 후 실적·시간외",
    "items": [
-    "오라클: EPS $2.04(예상 $1.89), 매출 $22.09B(+38%, 예상 $21.31B)로 모두 예상 상회",
-    "오라클 클라우드 인프라 매출 $10.04B(+146%)도 예상 상회, 시간외 약 +3.2~3.3%",
-    "오라클 부담 요인: 잉여현금흐름 -$244억, 설비투자 가이던스 $90~95B 유지"
+    "15일 장 마감 후 주요 실적 발표는 확인되지 않았습니다.",
+    "마이크론 실적은 목요일(17일) 장 마감 후 발표됩니다. 이번 주 반도체 최대 이벤트입니다."
    ]
   },
   {
    "type": "list",
    "title": "📰 시장을 움직인 이유",
    "items": [
-    "AI 자금조달 우려: Nscale이 앤트로픽 관련 데이터센터 건설을 중단하면서 AI 인프라 투자 부담이 다시 부각",
-    "연준 매파 기조: 지난주 0.25%p 인상(4.25%)에 이어 무살렘 총재가 추가 인상을 시사, 1월 인상 확률 약 85%",
-    "엔비디아 악재: 10-Q 제출 지연 여파로 목표가 하향, 중국 수출 허가 취소 압박",
-    "은행주 약세: 사이버 공격 우려에 JP모건 약 -3%",
-    "월요일 발표된 주요 미국 지표는 없음. 이번 주 일정: 15일 PPI·앤트로픽 보호예수 해제·트럼프-시진핑 만찬, 16일 소매판매, 17일 마이크론 실적"
+    "11월 근원 PPI가 전월 대비 +0.4%로 예상(+0.2%)의 두 배였습니다. 헤드라인 PPI는 -0.1%로, 휘발유 가격 하락 영향이 컸습니다.",
+    "CME FedWatch 기준 1월 금리 인상 확률은 약 83%입니다. 일주일 전에는 약 67%였습니다.",
+    "AI 수익성 우려가 이어지며 엔비디아 등 대형 기술주가 지수를 끌어내렸습니다.",
+    "오라클의 호실적이 나스닥 낙폭을 줄였지만 지수를 반등시키지는 못했습니다.",
+    "다우와 나스닥은 2026년 연간 상승분을 모두 반납했습니다. S&P 500의 12월 하락률은 4%를 넘었습니다."
    ]
   },
   {
    "type": "list",
    "title": "🇰🇷 오늘 한국 증시 시사점",
    "items": [
-    "반도체: SOX -3.07%, SK하이닉스 ADR -3.66%, 엔비디아 19개월 최저. 삼성전자·SK하이닉스 약세 출발 우려",
-    "마이크론 실적(17일)과 러트닉 상무장관의 수출통제 청문회 전까지 반도체 변동성이 커질 수 있음",
-    "2차전지: 테슬라 +3.84%가 일부 지지 요인이지만, 위험회피 심리와 강달러는 부담"
+    "반도체: 엔비디아 급락과 SOX 하락으로 SK하이닉스·삼성전자 등 HBM 관련주에 부담이 예상됩니다. 17일 마이크론 실적을 앞두고 관망세가 나올 수 있습니다.",
+    "2차전지·성장주: 금리 인상 우려는 고밸류 업종에 불리합니다. 다만 테슬라가 소폭 상승해 충격은 제한적일 수 있습니다.",
+    "금융·외국인 수급: 달러 강세와 위험회피 심리가 겹쳐 원화 약세와 외국인 순매도에 유의해야 합니다."
    ]
   }
  ],
  "sources": [
   {
-   "title": "Dow drops nearly 500 points as tech and bank stocks flounder (CNBC)",
-   "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
+   "title": "How major US stock indexes fared Tuesday 12/15/2026 (AP/Yahoo Finance)",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"
   },
   {
-   "title": "Stock market today: Dow, S&P 500, Nasdaq retreat as tech slides, with Oracle earnings in focus (Yahoo Finance)",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+   "title": "Dow tumbles nearly 800 points and wipes out 2026 gains as Nvidia shares drop: Live updates (CNBC)",
+   "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
   },
   {
-   "title": "Stocks close lower, S&P 500 back in a correction, 10.7% off its high, as early rally dies",
-   "url": "https://thecompanychronicle.com/story/stocks-close-sp500-back-in-correction-banks-slide-oracle-december-14-2026"
+   "title": "Stock Market Today, Dec. 15: Oracle's Gains Aren't Enough to Overcome Sticky Inflation Data (Motley Fool)",
+   "url": "https://fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-oracle-s-surge-isn-t-enough-to-overcome-sticky-inflation-data"
   },
   {
-   "title": "Live updates: Bitcoin slips to $46,000 as promising session for stocks turns ugly (CoinDesk)",
-   "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak"
+   "title": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off (Motley Fool)",
+   "url": "https://fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-why-nvidia-stock-plunged-today-as-amd-and-broadcom-bucked-the-semiconductor-sell-off"
   },
   {
-   "title": "AI 투자 불안에 반도체·은행주 동반 약세…나스닥 1.18%↓[뉴욕마감] (MTN)",
-   "url": "https://news.mtn.co.kr/article/2026121506321220780"
+   "title": "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 1.62% (Investing.com)",
+   "url": "https://investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-162-5088342"
   },
   {
-   "title": "[서울데이터랩] 미 증시 일제히 하락 마감…반도체 급락에 나스닥 1%대 밀려",
-   "url": "https://www.seoul.co.kr/news/economy/2026/12/15/20261215500005"
+   "title": "Micron Tech, Cloudflare among market cap stock movers on Tuesday (Investing.com)",
+   "url": "https://investing.com/news/stock-market-news/micron-tech-cloudflare-among-market-cap-stock-movers-on-tuesday-93CH-5088086"
   },
   {
-   "title": "AI 투자·고금리 우려에 뉴욕증시 일제히 하락...엔비디아 시총 3조달러 붕괴 (M이코노미뉴스)",
-   "url": "https://www.m-economynews.com/news/article.html?no=74404"
+   "title": "investingLive Americas FX news wrap 15 Dec: Dow and Nasdaq erase their 2026 gains",
+   "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/"
+  },
+  {
+   "title": "US PPI surprise fuels 80% Fed rate hike odds: Gold reclaims $3,700 as Bitcoin slides below $45,000 (FXStreet)",
+   "url": "https://www.fxstreet.com/analysis/us-ppi-surprise-fuels-80-fed-rate-hike-odds-gold-reclaims-3-700-as-bitcoin-slides-below-45-000-202612151735"
+  },
+  {
+   "title": "US Stocks Fall Again; Oracle Surges but AI Concerns Linger (BigGo Finance)",
+   "url": "https://finance.biggo.com/news/3024c441-aa54-4b64-b38c-3dac2bdb58f0"
+  },
+  {
+   "title": "Earnings Calendar and Analysis for This Week (December 14-18) (Kiplinger)",
+   "url": "https://www.kiplinger.com/investing/stocks/17494/next-week-earnings-calendar-stocks"
   }
  ],
  "news_up_pct": null,
  "report": "us_close",
  "title": "간밤 미국증시 브리핑",
- "date": "2026-12-15",
- "generated_kst": "2026-12-15T07:48+09:00",
+ "date": "2026-12-16",
+ "generated_kst": "2026-12-16T07:48+09:00",
  "disclaimer": "투자 자문이 아닌 정보 요약입니다."
 }
