@@ -1,11 +1,11 @@
 {
- "tone": "up",
- "headline": "📈 상승 우세 52% (하락 48%)",
- "summary": "오라클은 실적과 가이던스가 예상보다 좋아 시간외에서 1~1.5% 올랐습니다. 반면 엔비디아가 중국 수출이 허용된 AI칩까지 출하를 멈췄다는 로이터 보도가 나왔습니다. 아시아 반도체주도 급락했습니다(SK하이닉스 -5%, TSMC -2.4%). 뉴스만 보면 하락 쪽이 더 무겁지만 가격은 반등 중입니다. 시간외에서 SOXX +0.65%, MU +1.37%, AVGO +1.14%였습니다. 나스닥100 선물 +1.97% (02:50 ET 기준).",
+ "tone": "down",
+ "headline": "📉 하락 우세 54% (상승 46%)",
+ "summary": "엔비디아 악재가 겹쳤습니다. 로이터는 엔비디아가 수출 규정을 지키는 중국용 AI칩 4종의 출하를 멈췄다고 보도했고, NYT는 젠슨 황 CEO의 의회 증언 내용을 보도했습니다. 다만 밤사이 저가 매수와 숏커버링으로 기술주 선물이 반등했고, TSMC(+1.00%)와 SK하이닉스(+1.82%)도 올라 마감했습니다. 반면 SOXX(-1.21%), NVDA(-4.78%), TSM(-2.13%)은 어제 마감 이후 기준 약세여서 신호가 엇갈립니다. 나스닥100 선물 +1.97% (02:50 ET 기준).",
  "blocks": [
   {
    "type": "table",
-   "title": "📊 시장 가격 신호 (합성 +0.75% → 상승 69%)",
+   "title": "📊 시장 가격 신호 (합성 +0.17% → 상승 54%)",
    "columns": [
     "지표",
     "직전 종가 대비",
@@ -15,52 +15,52 @@
     [
      "나스닥100 선물",
      "+1.97%",
-     "12/15 02:50 EST"
+     "12/16 02:50 EST"
     ],
     [
      "SOXX",
-     "+0.65%",
-     "12/14 19:55 EST"
+     "-1.21%",
+     "12/15 19:55 EST"
     ],
     [
      "NVDA",
-     "+0.14%",
-     "12/14 19:55 EST"
+     "-4.78%",
+     "12/15 19:55 EST"
     ],
     [
      "AVGO",
-     "+1.14%",
-     "12/14 19:55 EST"
+     "-0.13%",
+     "12/15 19:55 EST"
     ],
     [
      "AMD",
-     "+0.65%",
-     "12/14 19:55 EST"
+     "+0.94%",
+     "12/15 19:55 EST"
     ],
     [
      "TSM",
-     "+0.29%",
-     "12/14 19:55 EST"
+     "-2.13%",
+     "12/15 19:55 EST"
     ],
     [
      "MU",
-     "+1.37%",
-     "12/14 19:55 EST"
+     "+0.32%",
+     "12/15 19:55 EST"
     ],
     [
      "TSMC(대만)",
-     "-2.44%",
-     "12/15 13:30 CST"
+     "+1.00%",
+     "12/16 13:30 CST"
     ],
     [
      "SK하이닉스",
-     "-3.02%",
-     "12/15 15:00 KST"
+     "+1.82%",
+     "12/16 15:00 KST"
     ],
     [
      "ASML(암스테르담)",
-     "-0.02%",
-     "12/14 17:30 CET"
+     "-1.42%",
+     "12/15 17:30 CET"
     ]
    ]
   },
@@ -76,18 +76,25 @@
    ],
    "rows": [
     [
-     "오라클 2분기 실적 예상 상회: 매출 221억달러(+38%), 조정 EPS 2.04달러(예상 1.89), 클라우드 인프라(OCI) +146%, 3분기 매출 성장률 가이던스 36~40%, 연간 EPS 가이던스 상향, 신규 계약 420억달러",
-     "ORCL, AI 인프라·반도체 전반",
+     "아시아 반도체 반등: TSMC +1.00%, SK하이닉스 +1.82%. 블룸버그는 한국·일본의 저가 매수와 숏커버링을 이유로 봄",
+     "TSM, MU, SOX",
      "2",
-     "1.0",
-     "2.0"
+     "0.8",
+     "1.6"
     ],
     [
-     "클라우드플레어, AI 기업과 7년 86억달러+ AI 인프라 계약(주가 +4%)",
-     "NET, AI 인프라",
+     "시간외 AI주 반등: NVDA +1.5%(인베스팅닷컴 수정 기사, 다른 기사는 -1.5%로 엇갈림), 앤트로픽 +3.5%",
+     "NVDA, AI 전반",
+     "2",
+     "0.7",
+     "1.4"
+    ],
+    [
+     "번스타인, 브로드컴을 반도체 최선호주로 꼽음. 맞춤형 AI칩(XPU) 점유율 확대 언급",
+     "AVGO",
      "1",
-     "0.8",
-     "0.8"
+     "0.6",
+     "0.6"
     ]
    ]
   },
@@ -103,106 +110,110 @@
    ],
    "rows": [
     [
-     "엔비디아, 미국 수출규정을 지킨 중국용 AI칩(L20·RTX Pro 계열)도 출하 중단(로이터 단독, 소식통 인용)",
+     "엔비디아, 중국용 AI칩 4종(L20·RTX Pro 5000·6000D·5500) 출하 중단 (로이터, 정규장 중 보도로 일부 반영)",
+     "NVDA, SOX",
+     "3",
+     "0.6",
+     "1.8"
+    ],
+    [
+     "NYT: 젠슨 황이 의회 증언에서 외국인 여성과의 추가 불륜을 인정. 협박·정보 유출 우려 제기",
      "NVDA",
      "2",
      "0.8",
      "1.6"
     ],
     [
-     "아시아 반도체주 급락(AI 자금조달 우려): SK하이닉스 -5.04%, 삼성전자 -2.56%, TSMC -2.44%, 코스피 -3.32%",
-     "MU, TSM, 메모리·HBM",
+     "의회 초당파 서한이 엔비디아 중국 수출 허가 중단을 촉구. 러트닉 상무장관은 목요일 증언 예정",
+     "NVDA, AMD",
      "2",
-     "0.75",
-     "1.5"
+     "0.6",
+     "1.2"
     ],
     [
-     "오라클 수주잔고(RPO) 6,380억달러로 전분기보다 260억달러 감소(원격접속 수출규제로 계약 제외), 부채 약 1,350억달러",
-     "ORCL, AI capex 우려",
+     "금리 부담: 연준이 올해 두 번째로 인상했고, 근원 PPI가 예상보다 높음. 1·3월 추가 인상 베팅",
+     "AI 고밸류주 전반",
      "1",
-     "1.0",
-     "1.0"
+     "0.7",
+     "0.7"
     ],
     [
-     "앤트로픽 보호예수 오늘 해제(3억주 이상) → AI주 수급 부담",
-     "AI 섹터 심리",
+     "BofA, 목표가 하향: NVDA 280→180달러, AMD 700→550달러 (대부분 전 거래일 이전 발표)",
+     "NVDA, AMD",
      "1",
-     "0.8",
-     "0.8"
+     "0.5",
+     "0.5"
     ]
    ]
   },
   {
    "type": "text",
    "title": "🧮 뉴스 점수 계산",
-   "text": "U = 2.0 + 0.8 = 2.8, D = 1.6 + 1.5 + 1.0 + 0.8 = 4.9 → 뉴스 상승 36% / 하락 64%"
+   "text": "U = 1.6 + 1.4 + 0.6 = 3.6, D = 1.8 + 1.6 + 1.2 + 0.7 + 0.5 = 5.8 → 뉴스 상승 38% / 하락 62%"
   },
   {
    "type": "list",
    "title": "⏰ 오늘 장중 체크포인트",
    "items": [
-    "08:30 ET (22:30 KST) 11월 PPI: 컨센서스 전월비 -0.1%, 전년비 +6%(10월 +6.5%)",
-    "연준 윌리엄스·보우먼 연설 (시간 미확인): 추가 금리 인상 신호에 주목",
-    "앤트로픽 보호예수 해제: 3억주 이상 매도 물량",
-    "화요일 저녁(ET) 트럼프-시진핑 만찬, G20 마이애미 (KST 16일 오전)",
-    "주중: 소매판매 16일(수), 러트닉 상무장관 엔비디아·수출통제 청문회 17일(목), 마이크론 실적 17일(목) 장 마감 후(KST 18일 06:30)"
+    "12/16 08:30 ET (22:30 KST) 미국 11월 소매판매",
+    "12/16 09:15 ET (23:15 KST) 미국 산업생산",
+    "12/16 09:45 ET (23:45 KST) S&P 글로벌 PMI 속보치",
+    "NVDA 장중 흐름: 종가 119.22달러로 52주 최저, 120달러 회복 여부",
+    "12/17(목) 러트닉 상무장관 상원 은행위 증언(대중 칩 수출통제)",
+    "12/17(목) 장 마감 후 마이크론 실적 (12/18 06:30 KST 컨퍼런스콜)"
    ]
   },
   {
    "type": "text",
    "title": "🧮 최종 확률",
-   "text": "뉴스 36% × 0.5 + 시장 신호 69% × 0.5 = 상승 52% / 하락 48%"
+   "text": "뉴스 38% × 0.5 + 시장 신호 54% × 0.5 = 상승 46% / 하락 54%"
   },
   {
    "type": "text",
    "title": "🎯 최근 적중률",
-   "text": "최근 19회 최종 확률 적중 68% (13/19) · 뉴스만 65% (13/20) · 시장 신호만 60% (12/20)"
+   "text": "최근 19회 최종 확률 적중 63% (12/19) · 뉴스만 65% (13/20) · 시장 신호만 55% (11/20)"
   }
  ],
  "sources": [
   {
-   "title": "Nvidia halts China shipments of AI chips that comply with U.S. export rules, sources say (CNBC)",
+   "title": "Nvidia halts China shipments of several AI chips that meet U.S. export rules: Reuters",
    "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html"
   },
   {
-   "title": "Exclusive-Nvidia halts China shipments of AI chips that comply with US export rules (Reuters via Yahoo)",
-   "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html"
+   "title": "Nvidia shares fall below $120 mark to lowest close since May 2025",
+   "url": "https://cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html"
   },
   {
-   "title": "Stock market today: Live updates (CNBC)",
-   "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+   "title": "U.S. stock futures rebound as tech finds footing after bruising losses (Investing.com)",
+   "url": "https://uk.investing.com/news/stock-market-news/us-stock-futures-fall-as-rate-hike-fears-tech-losses-batter-wall-st-5038452"
   },
   {
-   "title": "U.S. stock futures advance after tech losses dent Wall St; Oracle rises (Investing.com via Yahoo)",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-advance-tech-005018842.html"
+   "title": "Why is NVIDIA stock falling after-hours today? (Investing.com)",
+   "url": "https://uk.investing.com/news/stock-market-news/why-is-nvidia-stock-falling-afterhours-today-93CH-5038477"
   },
   {
-   "title": "Earnings call transcript: Oracle tops Q2 2027 estimates as cloud growth accelerates (Investing.com)",
-   "url": "https://uk.investing.com/news/stock-market-news/earnings-call-transcript-oracle-tops-q2-2027-estimates-as-cloud-growth-accelerates-93CH-5036031"
+   "title": "Samsung, SK hynix Slide Over 2% in Premarket as KOSPI Tests 5,000 - Seoul Economic Daily",
+   "url": "https://en.sedaily.com/market/2026/12/16/samsung-sk-hynix-slide-over-2-percent-in-premarket-as-kospi"
   },
   {
-   "title": "Oracle Q2 FY27 Earnings Slides (Oracle IR)",
-   "url": "https://s23.q4cdn.com/440135859/files/content_files/Q2-FY27-Oracle-Earnings-Slides.pdf"
+   "title": "Nvidia Stock Erases Its Comeback Rally and Hits a New Low For the Year (IBTimes)",
+   "url": "https://www.ibtimes.com/nvidia-shares-fall-analysts-cut-price-targets-3810916"
   },
   {
-   "title": "Equities: AI slowdown fears fuel broad selloff - Deutsche Bank (FXStreet)",
-   "url": "https://www.fxstreet.com/news/equities-ai-slowdown-fears-fuel-broad-selloff-deutsche-bank-202612150734"
+   "title": "BofA Names 5 Chip Picks for 2027; AMD Target Cut 21% to $550",
+   "url": "https://fourweekmba.com/ai-bofa-names-5-chip-picks-for-2027-amd-target-cut-21-to-550/"
   },
   {
-   "title": "Nasdaq Futures Flip Red As Washington Comes For Nvidia's China Licenses (ZeroHedge)",
-   "url": "https://www.zerohedge.com/markets/nasdaq-futures-flip-red-washington-comes-nvidias-china-licenses-dollar-hits-2026-high-ahead"
-  },
-  {
-   "title": "Micron earnings preview December 2026",
-   "url": "https://news.ifyouspent.com/en/news/micron-earnings-what-to-watch-december-2026"
+   "title": "Micron Technology to Report Fiscal First Quarter Results on December 17, 2026",
+   "url": "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026"
   }
  ],
- "news_up_pct": 36,
+ "news_up_pct": 38,
  "report": "us_premarket",
  "title": "미국장 개장 전 AI·반도체 브리핑",
- "date": "2026-12-15",
- "generated_kst": "2026-12-15T17:00+09:00",
+ "date": "2026-12-16",
+ "generated_kst": "2026-12-16T17:00+09:00",
  "disclaimer": "확률은 뉴스 점수 기반의 단순 추정치이며 투자 자문이 아닙니다.",
- "final_up": 52,
- "market_up": 69
+ "final_up": 46,
+ "market_up": 54
 }
