@@ -1,11 +1,11 @@
 {
- "tone": "down",
- "headline": "📉 하락 우세 56% (상승 44%)",
- "summary": "간밤 미국 반도체주 흐름은 엇갈렸습니다. 엔비디아는 중국 출하 중단 보도에 3.6% 내린 119.22달러로 마감했고(디지털데일리), 오라클 호실적 덕에 AMD·마이크론·브로드컴은 장중 2~3% 올랐습니다(초이스경제). 보조 지표로 보면 직전 미국장 SOX는 -0.52%, 장 마감 후 나스닥100 선물은 +0.28%입니다. 17일 러트닉 상원 증언과 마이크론 실적이 다음 변수입니다.",
+ "tone": "up",
+ "headline": "📈 상승 우세 82% (하락 18%)",
+ "summary": "중국 관영매체가 트럼프·시진핑 반도체 협력 합의를 보도했고, 마이크론이 애플과 85억달러 메모리 계약을 맺어 SOX가 +5.99% 급등했습니다. 나스닥100 선물도 강세입니다. 다만 오늘 밤 러트닉 상원 청문회와 의회의 수출통제 강화 움직임, 마이크론 실적 발표가 남아 있습니다.",
  "blocks": [
   {
    "type": "table",
-   "title": "📊 시장 가격 신호 (합성 -0.08% → 상승 48%)",
+   "title": "📊 시장 가격 신호 (합성 +3.52% → 상승 95%)",
    "columns": [
     "지표",
     "직전 종가 대비",
@@ -14,50 +14,50 @@
    "rows": [
     [
      "SOX 지수",
-     "-0.52%",
-     "12/15 16:00 EST"
+     "+5.99%",
+     "12/16 16:00 EST"
     ],
     [
      "나스닥100 선물",
-     "+0.28%",
-     "12/15 16:35 EST"
+     "+3.13%",
+     "12/16 16:35 EST"
     ],
     [
      "NVDA",
-     "-0.04%",
-     "12/15 16:45 EST"
+     "+0.24%",
+     "12/16 16:45 EST"
     ],
     [
      "AVGO",
-     "+0.38%",
-     "12/15 16:45 EST"
+     "+0.84%",
+     "12/16 16:45 EST"
     ],
     [
      "AMD",
-     "+0.30%",
-     "12/15 16:45 EST"
+     "+0.56%",
+     "12/16 16:45 EST"
     ],
     [
      "TSM",
-     "+0.19%",
-     "12/15 16:45 EST"
+     "+0.49%",
+     "12/16 16:45 EST"
     ],
     [
      "MU",
-     "+0.79%",
-     "12/15 16:45 EST"
+     "+1.15%",
+     "12/16 16:45 EST"
     ],
     [
      "EWY",
-     "-0.17%",
-     "12/15 16:45 EST"
+     "+0.50%",
+     "12/16 16:44 EST"
     ]
    ]
   },
   {
    "type": "text",
    "title": "🌙 간밤 한국 야간선물",
-   "text": "코스피200 야간선물 종가와 등락률은 검색으로 확인하지 못했습니다. 신뢰할 만한 출처의 12/16 새벽 마감 기사가 없었습니다. EWY는 -0.17%로 소폭 약세입니다."
+   "text": "종가는 확인하지 못했습니다. 증권플러스 속보에 따르면 코스피200 야간선물은 장중 3%대 상승했습니다(788.40 거래 보도). 전일 주간 현물 종가는 771.85입니다. 미국 반도체 급등에 연동돼 강세를 보였습니다."
   },
   {
    "type": "table",
@@ -71,18 +71,25 @@
    ],
    "rows": [
     [
-     "오라클 호실적(매출 +38%, OCI +146%)에 주가 약 +10%. AI 인프라 수요 재확인",
-     "ORCL·AVGO·AMD·AI 인프라",
-     "2",
-     "0.8",
-     "1.6"
+     "트럼프·시진핑 만찬에서 '반도체 협력' 합의, 칩 수출 확대 의향(중국 관영매체·로이터 보도, 세부 내용 없음)",
+     "NVDA·AMD·TSM·SOX 전반",
+     "3",
+     "0.6",
+     "1.8"
     ],
     [
-     "17일 마이크론 실적 앞두고 메모리주 반등(장중 MU +2.8%, AMD +3.5%). 사상 최대 실적 기대",
-     "MU·삼성전자·SK하이닉스",
+     "애플, 마이크론과 85억달러 미국산 메모리 계약(2028년 생산 시작) — MU 약 8% 상승",
+     "MU·메모리 업종",
      "2",
-     "0.8",
-     "1.6"
+     "1.0",
+     "2.0"
+    ],
+    [
+     "앤트로픽 신모델 기대감에 AI주 반등, 칩 수요 우려 완화(블룸버그)",
+     "NVDA·AI 인프라주",
+     "1",
+     "0.7",
+     "0.7"
     ]
    ]
   },
@@ -98,85 +105,82 @@
    ],
    "rows": [
     [
-     "로이터 보도: 엔비디아, 규정에 맞는 중국용 AI칩 4종 출하 중단. RTX Pro 5500 출하도 취소. NVDA -3.6%",
-     "NVDA·SOX 전반",
-     "3",
-     "0.9",
-     "2.7"
-    ],
-    [
-     "미 상원의원들이 중국·중개업체용 수출 허가 취소를 요구. 17일 러트닉 상원 증언으로 수출통제 불확실성 확대",
-     "NVDA·AMD·반도체 장비",
+     "하원 외교위가 첨단 칩 수출통제 법안 처리, 러트닉 장관 17일 상원 청문회 예정 — 협력 기대와 충돌",
+     "NVDA·AMD·장비주",
      "2",
      "0.8",
      "1.6"
     ],
     [
-     "메모리 가격 고점론과 중국 CXMT 추격(3분기 D램 점유율 9%) 우려",
-     "MU·SK하이닉스·삼성전자",
+     "마이크론 실적 발표(17일 장 마감 후)를 앞둔 경계와 급등 후 차익실현 부담",
+     "MU·메모리 업종",
      "1",
-     "0.7",
-     "0.7"
+     "0.5",
+     "0.5"
     ]
    ]
   },
   {
    "type": "text",
    "title": "🧮 뉴스 점수 계산",
-   "text": "U = 1.6 + 1.6 = 3.2, D = 2.7 + 1.6 + 0.7 = 5.0 → 뉴스 상승 39% / 하락 61%"
+   "text": "U = 1.8 + 2.0 + 0.7 = 4.5, D = 1.6 + 0.5 = 2.1 → 뉴스 상승 68% / 하락 32%"
   },
   {
    "type": "list",
    "title": "🇰🇷 오늘 한국 AI·반도체주 시사점",
    "items": [
-    "엔비디아 중국 출하 중단과 수출통제 논란으로 엔비디아 공급망 관련주(SK하이닉스·한미반도체)는 심리 부담이 있습니다.",
-    "오라클 호실적과 마이크론 반등은 메모리·HBM 수요 기대를 받쳐줍니다. 삼성전자·SK하이닉스의 하방을 일부 막을 수 있습니다.",
-    "17일 러트닉 상원 증언과 마이크론 실적 전까지는 관망 속 종목별 차별화가 예상됩니다."
+    "SOX +5.99%, 마이크론 +7.9% 영향으로 SK하이닉스·삼성전자는 갭 상승 출발 가능성이 높습니다.",
+    "미·중 협력은 중국 매체 보도일 뿐 미국 측 확인이 없습니다. 오늘 밤 러트닉 청문회에서 수출통제 강경 발언이 나오면 상승분이 되돌려질 수 있습니다.",
+    "최근 코스피가 단기간에 급반등해 차익실현 매물이 나올 수 있습니다. 마이크론 실적(한국 시간 18일 새벽)이 메모리주 다음 방향을 정할 변수입니다."
    ]
   },
   {
    "type": "text",
    "title": "🧮 최종 확률",
-   "text": "뉴스 39% × 0.5 + 시장 신호 48% × 0.5 = 상승 44% / 하락 56%"
+   "text": "뉴스 68% × 0.5 + 시장 신호 95% × 0.5 = 상승 82% / 하락 18%"
   },
   {
    "type": "text",
    "title": "🎯 최근 적중률",
-   "text": "최근 20회 최종 확률 적중 75% (15/20) · 뉴스만 65% (13/20) · 시장 신호만 80% (16/20)"
+   "text": "최근 20회 최종 확률 적중 70% (14/20) · 뉴스만 60% (12/20) · 시장 신호만 75% (15/20)"
   }
  ],
  "sources": [
   {
-   "title": "뉴욕증시 일제히 하락…엔비디아 중국 공급 중단, 오라클은 10%↑ - 디지털데일리",
-   "url": "https://www.ddaily.co.kr/page/view/2026121606343610474"
+   "title": "Apple announces $8.5 billion deal with Micron for memory (CNBC)",
+   "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html"
   },
   {
-   "title": "Nvidia halts China shipments of AI chips that comply with U.S. export rules, sources say - CNBC",
-   "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html"
+   "title": "Nvidia and AMD Stocks Rise as Trump-Xi Talks Raise China Chip Hopes (Yahoo Finance)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-amd-stocks-rise-trump-180131234.html"
   },
   {
-   "title": "미국증시 마감 67분 前..오라클 '껑충', 엔비디아 '뚝', 반도체주 '혼조' - 초이스경제",
-   "url": "http://www.choicenews.co.kr/news/articleView.html?idxno=174055"
+   "title": "[뉴욕마감]반도체 랠리에 일제히 반등…나스닥 1.48%↑ (뉴스1)",
+   "url": "https://www.news1.kr/world/usa-canada/6389522"
   },
   {
-   "title": "기술·금융株 부진에 주요지수↓…오라클, 장 마감 후 실적 '상회' - 한국경제",
-   "url": "https://www.hankyung.com/article/2026121597406"
+   "title": "[서울데이터랩] 미국 증시, 기술주·반도체 강세에 일제히 상승 마감 (서울신문)",
+   "url": "https://seoul.co.kr/news/economy/2026/12/17/20261217500004"
   },
   {
-   "title": "Chip stocks attempt comeback as Oracle earnings beat lifts AI trade - Yahoo Finance",
-   "url": "https://finance.yahoo.com/markets/article/nvidia-edges-higher-as-chip-stocks-attempt-comeback-141649141.html"
+   "title": "Anthropic Leads AI Stock Rebound on New Model Buzz, Chip Relief (Bloomberg)",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-leads-ai-stock-rebound-as-chip-demand-fears-ease"
   },
   {
-   "title": "역대급 실적 앞둔 美 마이크론, '메모리 가격 고점론'·'中 CXMT 거센 추격' 이중고 직면 - 글로벌이코노믹",
-   "url": "https://www.g-enews.com/article/World/2026/12/2026121508060344280c8c1c064d_1"
+   "title": "Ahead of Senate testimony, Lutnick blames Biden-era loopholes (Business Today)",
+   "url": "https://businesstoday.in/world/story/ahead-of-senate-testimony-us-commerce-chief-howard-lutnick-blames-biden-era-memory-loopholes-for-chinese-ai-chip-gains-572257-2026-12-10"
+  },
+  {
+   "title": "코스피200 야간 선물 3%대 상승 (증권플러스)",
+   "url": "https://newsroom.stockplus.com/breaking-news/48153"
   }
  ],
- "news_up_pct": 39,
+ "news_up_pct": 68,
  "report": "kr_morning",
  "title": "AI·반도체 한국 아침 브리핑",
- "date": "2026-12-16",
- "generated_kst": "2026-12-16T06:46+09:00",
+ "date": "2026-12-17",
+ "generated_kst": "2026-12-17T06:46+09:00",
  "disclaimer": "확률은 뉴스 점수 기반의 단순 추정치이며 투자 자문이 아닙니다.",
- "final_up": 44,
- "market_up": 48
+ "final_up": 82,
+ "market_up": 95
 }
