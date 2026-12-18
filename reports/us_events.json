@@ -1,7 +1,7 @@
 {
  "tone": "info",
- "headline": "📅 12/17(목) 실적·지표 — 마이크론 장후 실적, 장전 실업수당·필리 연은 지수",
- "summary": "오늘 밤 22:30(KST)에 신규 실업수당청구와 필라델피아 연은 제조업지수가 나옵니다. 내일 새벽 6시 이후(KST)에는 AI 메모리 대표주 마이크론(MU)이 회계 1분기 실적을 발표합니다. 장전에는 액센츄어(ACN)가 AI 서비스 수요를 보여 줄 실적을 냅니다.",
+ "headline": "📅 12/18(금) 실적·지표 — 굵직한 지표 없이 미시간대 확정치와 쿼드러플 위칭만 남음",
+ "summary": "오늘 밤(KST) 미국 지표는 01:00이 아닌 00:00(KST)에 나오는 미시간대 12월 확정치와 경기선행지수(LEI)가 전부입니다. 금요일 AI주 실적 발표는 없고, 선물·옵션 동시만기(쿼드러플 위칭)와 지수 리밸런싱으로 거래량·변동성이 커질 수 있습니다.",
  "blocks": [
   {
    "type": "table",
@@ -15,36 +15,22 @@
    ],
    "rows": [
     [
-     "12/17 22:30 / 08:30",
-     "신규 실업수당청구(주간)",
-     "19.4만~19.5만",
-     "19.3만",
+     "12/19(토) 00:00 / 12/18(금) 10:00",
+     "미시간대 소비자심리 12월 확정치",
+     "컨센서스 확인 불가 (예비치 55.7)",
+     "51.5 (11월 확정치)",
      "중"
     ],
     [
-     "12/17 22:30 / 08:30",
-     "필라델피아 연은 제조업지수(12월)",
-     "11.8~12.0",
-     "6.3",
+     "12/19(토) 00:00 / 12/18(금) 10:00",
+     "미시간대 1년 기대인플레이션 12월 확정치",
+     "확인 불가 (예비치 3.5%)",
+     "3.7% (11월)",
      "중"
     ],
     [
-     "12/17 22:30 / 08:30",
-     "주택착공·허가(신축 주택)",
-     "확인 불가",
-     "확인 불가",
-     "하"
-    ],
-    [
-     "12/17 22:30 / 08:30",
-     "수입물가",
-     "확인 불가",
-     "확인 불가",
-     "하"
-    ],
-    [
-     "12/18 01:00 / 11:00",
-     "캔자스시티 연은 제조업지수",
+     "12/19(토) 00:00 / 12/18(금) 10:00",
+     "콘퍼런스보드 경기선행지수(LEI) 11월",
      "확인 불가",
      "확인 불가",
      "하"
@@ -63,18 +49,11 @@
    ],
    "rows": [
     [
-     "12/17 밤 장전(BMO)",
-     "액센츄어(ACN)",
-     "약 $3.94~3.95",
-     "약 193.5억 달러",
-     "생성형 AI 수주, IT 서비스 수요 가이던스"
-    ],
-    [
-     "12/18 06:00 이후 / 12/17 장후(AMC)",
-     "마이크론(MU)",
-     "약 $38.28~38.50 (회사 가이던스 $38.15±1.00)",
-     "약 619억~623억 달러 (가이던스 615억±15억)",
-     "HBM 수요·가격, 조정 총마진 약 86.25% 달성 여부, 2분기 가이던스, 설비투자(Capex) 확대 폭"
+     "-",
+     "해당 없음",
+     "-",
+     "-",
+     "금요일 AI주 실적 없음. 이번 주 AI 실적은 ORCL(12/14 장후), MU(12/17 장후)로 이미 끝남. 장전 실적은 DRI·CCL뿐이고 AI 종목은 아님"
     ]
    ]
   },
@@ -82,54 +61,47 @@
    "type": "list",
    "title": "⚠️ 체크포인트",
    "items": [
-    "마이크론(MU) 장후 실적: 메모리 슈퍼사이클의 지속 여부를 가늠할 핵심 이벤트입니다. 9월 실적 때는 '깜짝' 가이던스에도 Capex 확대 우려로 주가가 시간외에서 하락했습니다. 이번에도 Capex·마진 코멘트가 NVDA·AVGO 등 AI 반도체 전반의 심리를 좌우할 수 있습니다.",
-    "22:30 실업수당청구·필리 연은 지수: 실업수당청구는 20만 건 아래의 낮은 수준입니다. 필리 연은 지수는 6.3에서 반등이 예상됩니다. 예상보다 강하면 금리 상승 압력이 커질 수 있습니다.",
-    "글로벌 중앙은행: 오늘 ECB 기자회견과 일본은행(BoJ) 금리결정이 이어집니다. 금리·엔화 변동이 기술주 밸류에이션에 영향을 줄 수 있습니다. 내일(12/18 금)은 분기 선물·옵션 동시 만기라 변동성 확대에 유의하세요."
+    "쿼드러플 위칭(12/18): 분기 선물·옵션이 동시에 만기됩니다. S&P500·나스닥100 리밸런싱도 겹쳐 장 막판 거래량과 변동성이 커질 수 있습니다.",
+    "미시간대 확정치(KST 00:00): 예비치 55.7로 2개월 연속 상승했습니다. 확정치에서 기대인플레이션이 다시 오르면 금리 부담이 커질 수 있습니다.",
+    "마이크론 실적 반응: 12/17 장후 발표 수치는 검색으로 확인하지 못했습니다. 회사 가이던스는 매출 615억±15억 달러, 컨센서스는 EPS 약 38.3달러·매출 약 618억 달러였습니다. 금요일 반도체주 흐름에 영향을 줄 수 있습니다.",
+    "다음 거래일 미리보기: 12/21(월) 주요 미국 지표는 확인하지 못했습니다. StockHub에 따르면 Anthropic의 나스닥100 편입이 12/21부터 적용됩니다."
    ]
   }
  ],
  "sources": [
   {
-   "title": "U.S. economic data and Fed speakers to watch this week (Yahoo Finance)",
-   "url": "https://finance.yahoo.com/economy/policy/articles/u-economic-data-fed-speakers-211136902.html"
+   "title": "December 14–18 Economic Calendar | US Producer Prices, Oracle and Micron Earnings (StockHub)",
+   "url": "https://stockhub.kr/en/insights/macro-weekly-20261214"
   },
   {
-   "title": "Key Events This Busy Week: PPI, Retail Sales, PMIs, Oracle And Central Banks Galore",
-   "url": "https://ifttt.itbehere.com/2026/12/14/key-events-this-busy-week-ppi-retail-sales-pmis-oracle-and-central-banks-galore/"
+   "title": "Newsquawk Weekly Economic Release 13 - 18th December 2026",
+   "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-13---18th-december-2026"
   },
   {
-   "title": "U.S. Economic Data Calendar for the Week of December 14, 2026",
-   "url": "https://wisevoter.com/world/us/2026/12/10/us-economic-data-calendar-week-december-14"
+   "title": "US December UMich prelim consumer sentiment 55.7 vs 53.0 expected",
+   "url": "https://investinglive.com/news/us-december-umich-prelim-consumer-sentiment-vs-53-0-expected/"
   },
   {
-   "title": "ECB Press Conference & BoJ Rate Decision: December 17, 2026",
-   "url": "https://finobird.com/calendar/economic/analysis/ecb-press-conference-and-boj-rate-decision-headline-a-dense-december-17-calendar-2026-12-17"
+   "title": "U.S. consumer sentiment rises for second straight month in December",
+   "url": "https://www.thestar.com.my/news/world/2026/12/05/us-consumer-sentiment-rises-for-second-straight-month-in-december"
   },
   {
-   "title": "Micron, Accenture, Nike, and more set to report earnings Thursday (Investing.com)",
-   "url": "https://www.investing.com/news/stock-market-news/micron-accenture-nike-and-more-set-to-report-earnings-thursday-93CH-5090741"
+   "title": "US Michigan Consumer Sentiment Final (Nov) 51.5 vs. Exp. 51.5 (Prev. 48.0)",
+   "url": "https://www.newsquawk.com/headlines/us-michigan-consumer-sentiment-final-nov-515-vs-exp-515-prev-480"
   },
   {
-   "title": "Daily US Earnings Estimates - 17th December 2026: ACN, MU, NKE (Newsquawk)",
-   "url": "https://www.newsquawk.com/headlines/daily-us-earnings-estimates---17th-december-2026-acn-mu-nke"
+   "title": "What To Expect In Markets This Week: ORCL, MU, NKE, BB, ACN Earnings",
+   "url": "https://stocktwits.com/news-articles/markets/equity/what-to-expect-markets-this-week-dec-13-2026/cN5tjQcR9zw"
   },
   {
-   "title": "Earnings Today, 12/17/26 (TipRanks)",
-   "url": "https://www.tipranks.com/news/earnings-today-12-17-26-micron-nike-general-mills-and-more-report-earnings"
-  },
-  {
-   "title": "Micron guides $61.5 billion Q1 revenue",
-   "url": "https://cryptobriefing.com/micron-guides-61-5-billion-q1-revenue/"
-  },
-  {
-   "title": "MU Stock Drops After Hours: Micron's Heightened Capex Forecast Overpowers Q4 Beat (Stocktwits)",
-   "url": "https://stocktwits.com/news-articles/markets/equity/mu-stock-drops-after-hours-micron-s-heightened-capex-forecast-overpowers-q4-beat-expectation-beating-q1-guidance/cZMFVZfRBLS"
+   "title": "Micron forecasts first quarter revenue above expectations on AI demand",
+   "url": "https://finviz.com/news/397483/micron-forecasts-first-quarter-revenue-above-expectations-on-ai-demand"
   }
  ],
  "news_up_pct": null,
  "report": "us_events",
  "title": "AI 미국주식 실적·경제지표 일정",
- "date": "2026-12-17",
- "generated_kst": "2026-12-17T19:40+09:00",
+ "date": "2026-12-18",
+ "generated_kst": "2026-12-18T19:40+09:00",
  "disclaimer": "일정은 변경될 수 있으며 투자 자문이 아닙니다."
 }
