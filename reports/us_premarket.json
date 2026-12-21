@@ -1,11 +1,11 @@
 {
- "tone": "down",
- "headline": "📉 하락 우세 63% (상승 37%)",
- "summary": "마이크론(MU)이 예상보다 좋은 실적과 가이던스를 냈습니다. 그런데도 상반기 capex 240억달러와 마진 우려로 시간외에서 6~8% 빠졌고, SOXX·NVDA·AMD도 같이 1~2% 내렸습니다. 아시아에서는 TSMC가 올랐지만 SK하이닉스는 보합에 그쳤습니다. 밤사이 -0.8~-0.9%까지 밀렸던 나스닥100 선물은 회복했습니다. 나스닥100 선물 +0.25% (12/18 02:50 ET).",
+ "tone": "up",
+ "headline": "📈 상승 우세 91% (하락 9%)",
+ "summary": "금요일 장 마감 이후 미국 AI·반도체주를 크게 움직일 새 뉴스(실적, 수출통제, capex)는 확인되지 않았습니다. 오늘 장 전 Anthropic이 나스닥100에 편입됩니다. 한국 메모리 업체가 미국 반도체 수출통제 논쟁에 끌려든다는 보도가 있습니다. 월요일 아시아 반도체주는 강했습니다. TSMC(대만) +3.29%, SK하이닉스 +1.80%입니다. 금요일 ADR은 TSM +0.55%, NVDA +0.39%로 소폭 올랐습니다. 나스닥100 선물: 스크립트 수치는 +3.37%(12/21 02:45 ET)입니다. 일요일 19:00 ET 기사 수치는 +0.23%로 차이가 큽니다. 12월물 만기 후 3월물로 바뀌면서 생긴 왜곡일 수 있으니 실제 시세로 다시 확인하세요.",
  "blocks": [
   {
    "type": "table",
-   "title": "📊 시장 가격 신호 (합성 -0.72% → 상승 32%)",
+   "title": "📊 시장 가격 신호 (합성 +1.65% → 상승 91%)",
    "columns": [
     "지표",
     "직전 종가 대비",
@@ -14,53 +14,53 @@
    "rows": [
     [
      "나스닥100 선물",
-     "+0.25%",
-     "12/18 02:50 EST"
+     "+3.37%",
+     "12/21 02:45 EST"
     ],
     [
      "SOXX",
-     "-2.21%",
-     "12/17 19:55 EST"
+     "+0.26%",
+     "12/18 19:55 EST"
     ],
     [
      "NVDA",
-     "-1.98%",
-     "12/17 19:55 EST"
+     "+0.39%",
+     "12/18 19:55 EST"
     ],
     [
      "AVGO",
-     "-1.30%",
-     "12/17 19:55 EST"
+     "+0.17%",
+     "12/18 19:55 EST"
     ],
     [
      "AMD",
-     "-1.84%",
-     "12/17 19:55 EST"
+     "+0.33%",
+     "12/18 19:55 EST"
     ],
     [
      "TSM",
-     "-1.42%",
-     "12/17 19:55 EST"
+     "+0.55%",
+     "12/18 19:55 EST"
     ],
     [
      "MU",
-     "-6.61%",
-     "12/17 19:55 EST"
+     "-0.26%",
+     "12/18 20:00 EST"
     ],
     [
      "TSMC(대만)",
-     "+1.67%",
-     "12/18 13:30 CST"
+     "+3.29%",
+     "12/21 13:30 CST"
     ],
     [
      "SK하이닉스",
-     "+0.08%",
-     "12/18 15:00 KST"
+     "+1.80%",
+     "12/21 15:00 KST"
     ],
     [
      "ASML(암스테르담)",
-     "+5.95%",
-     "12/17 17:30 CET"
+     "+1.82%",
+     "12/18 17:30 CET"
     ]
    ]
   },
@@ -76,25 +76,11 @@
    ],
    "rows": [
     [
-     "MU FQ2 가이던스 매출 680억달러로 예상(674억) 상회 — AI 메모리 수요는 그대로",
-     "MU, SK하이닉스, 삼성, SOX",
-     "2",
-     "0.8",
-     "1.6"
-    ],
-    [
-     "일본은행, 1.5%로 '비둘기파적' 금리 인상 — 엔화 반응 제한적",
-     "빅테크, SOX 전반",
+     "Anthropic, 오늘 장 전 나스닥100 편입. 지수 추종 매수 약 127억 달러 추정(JP모건). AI 투자심리에 긍정적",
+     "나스닥100, AI 관련주 전반",
      "1",
      "0.8",
      "0.8"
-    ],
-    [
-     "TSMC(대만) +1.67% — 아시아 반도체주가 전날 미국 랠리를 따라 상승",
-     "TSM, ASML",
-     "1",
-     "0.7",
-     "0.7"
     ]
    ]
   },
@@ -110,22 +96,8 @@
    ],
    "rows": [
     [
-     "MU 실적은 예상 상회했지만 상반기 capex 240억달러·마진 우려로 시간외 6~8% 급락",
-     "MU, SOX, 메모리·장비주",
-     "3",
-     "1.0",
-     "3.0"
-    ],
-    [
-     "SK하이닉스·삼성전자 보합권 — MU 실적에 대한 아시아 반응 미지근",
-     "MU, 메모리주",
-     "1",
-     "0.7",
-     "0.7"
-    ],
-    [
-     "연준 추가 긴축 우려 — 기술주 밸류에이션 부담",
-     "NVDA, AVGO, 빅테크",
+     "한국 메모리 업체가 미국 반도체 수출통제 논쟁에 휘말림(아주경제, 12/21). 확정된 조치는 아님",
+     "MU, 메모리·HBM 관련주",
      "1",
      "0.6",
      "0.6"
@@ -135,70 +107,70 @@
   {
    "type": "text",
    "title": "🧮 뉴스 점수 계산",
-   "text": "U = 1.6 + 0.8 + 0.7 = 3.1, D = 3.0 + 0.7 + 0.6 = 4.3 → 뉴스 상승 42% / 하락 58%"
+   "text": "U = 0.8, D = 0.6 → 뉴스 상승 57% / 하락 43%. 시간창 안에서 확인된 뉴스가 2건뿐이라 신뢰도가 낮습니다."
   },
   {
    "type": "list",
    "title": "⏰ 오늘 장중 체크포인트",
    "items": [
-    "09:30 ET (23:30 KST) 개장 — 정규장에서 MU 낙폭이 줄어드는지, 반도체 전반으로 번지는지",
-    "10:00 ET (12/19 00:00 KST) 미시간대 소비심리(확정치)·기대인플레이션, 11월 경기선행지수",
-    "트리플(쿼드러플) 위칭 만기일 — 장 막판 변동성 확대 주의 (16:00 ET = 12/19 06:00 KST 마감)",
-    "전날 지수 급등(나스닥 +4.1%) 뒤 차익실현이 나오는지, Anthropic-NVDA 170억달러 칩 거래 후속 보도",
-    "엔비디아 대중 수출 통제 관련 상원 후속 조치·DOJ 기소 소식"
+    "12/21(월) 09:30 ET (23:30 KST): Anthropic 나스닥100 편입 첫 거래일. CoreWeave·Microchip 등은 지수에서 빠짐",
+    "12/21(월) 08:30 ET (22:30 KST): 시카고 연은 전미활동지수(일정 미확인)",
+    "12/22(화) 10:00 ET (12/23 00:00 KST): 소비자신뢰지수",
+    "12/23(수) 08:30 ET (22:30 KST): 11월 PCE 물가, 3분기 GDP 확정치",
+    "12/24(목) 13:00 ET (12/25 03:00 KST): 미국 증시 조기 폐장. 12/25(금)은 성탄절 휴장"
    ]
   },
   {
    "type": "text",
    "title": "🧮 최종 확률",
-   "text": "뉴스 42% × 0.5 + 시장 신호 32% × 0.5 = 상승 37% / 하락 63%"
+   "text": "뉴스 확률 없음(근거 부족) → 시장 신호만 사용: 상승 91%"
   },
   {
    "type": "text",
    "title": "🎯 최근 적중률",
-   "text": "최근 19회 최종 확률 적중 58% (11/19) · 뉴스만 55% (11/20) · 시장 신호만 60% (12/20)"
+   "text": "최근 19회 최종 확률 적중 58% (11/19) · 뉴스만 50% (10/20) · 시장 신호만 60% (12/20)"
   }
  ],
  "sources": [
   {
-   "title": "Earnings call transcript: Micron tops Q1 2027 estimates, shares swing lower (Investing.com)",
-   "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-micron-tops-q1-2027-estimates-shares-swing-lower-93CH-5093921"
+   "title": "Anthropic to join Nasdaq 100, paving way for passive fund buying",
+   "url": "https://news.bgov.com/artificial-intelligence/anthropic-to-join-nasdaq-100-at-annual-index-review"
   },
   {
-   "title": "Micron retreats 6% after hours following earnings (Seeking Alpha)",
-   "url": "https://seekingalpha.com/news/4684155-micron-retreats-6-after-hours-following-earnings-giving-back-some-recent-gains"
+   "title": "Anthropic set to join the Nasdaq-100 on December 21, spurring index fund buying",
+   "url": "https://cryptobriefing.com/anthropic-joins-nasdaq-100-december-21/"
   },
   {
-   "title": "Nasdaq-100 futures slide, dragged lower by Micron's post-earnings slump (CNBC)",
-   "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
+   "title": "Nasdaq Leads Sunday Advance as Anthropic Joins Index and Dow Holds 50,000",
+   "url": "https://api.finexus.net/api/news/earnings/139960/html"
   },
   {
-   "title": "U.S. stock futures fall; Micron slides past upbeat earnings (Investing.com)",
-   "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-micron-slides-past-upbeat-earnings-5093970"
+   "title": "Korean memory giants drawn into U.S. chip curbs debate",
+   "url": "https://www.ajupress.com/view/20261221160600806"
   },
   {
-   "title": "Asia stocks rise tracking Wall St rally; BOJ hikes rates to 31-yr high (Investing.com)",
-   "url": "https://ca.investing.com/news/stock-market-news/asia-stocks-rise-tracking-wall-st-rallyboj-raises-rates-to-31yr-high-5020317"
+   "title": "Close Recap (Fri Dec 18): Stock Market Rally Hits Day Three as Micron Slides",
+   "url": "https://www.metatradingclub.com/close-recap-dec-18-2026-stock-market-rally-micron-carnival/"
   },
   {
-   "title": "BoJ delivered dovish rate hike and affirmed forward guidance (FXStreet)",
-   "url": "https://www.fxstreet.com/analysis/boj-delivered-dovish-rate-hike-and-affirmed-forward-guidance-202612180657"
+   "title": "AI Week Ahead: Anthropic's Nasdaq-100 Debut, GDP and PCE",
+   "url": "https://fourweekmba.com/ai-week-ahead-anthropics-nasdaq-100-debut-gdp-and-pce/"
   },
   {
-   "title": "Howard Lutnick testimony live updates: Nvidia chip exports (CNBC)",
-   "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html"
+   "title": "Weekly Event Calendar 12/21/2026–12/25/2026",
+   "url": "https://investrade.com/weekly-event-calendar-12-21-2026-12-25-2026/"
   },
   {
-   "title": "The week ahead: inflation data, final triple witching of 2026 (Finviz)",
-   "url": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026"
+   "title": "Week Ahead - Dec 21st",
+   "url": "https://tradingeconomics.com/articles/12182026183700.htm"
   }
  ],
- "news_up_pct": 42,
+ "news_up_pct": 57,
  "report": "us_premarket",
  "title": "미국장 개장 전 AI·반도체 브리핑",
- "date": "2026-12-18",
- "generated_kst": "2026-12-18T17:00+09:00",
+ "date": "2026-12-21",
+ "generated_kst": "2026-12-21T17:00+09:00",
  "disclaimer": "확률은 뉴스 점수 기반의 단순 추정치이며 투자 자문이 아닙니다.",
- "final_up": 37,
- "market_up": 32
+ "final_up": 91,
+ "market_up": 91
 }
