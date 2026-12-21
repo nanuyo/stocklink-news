@@ -1,7 +1,7 @@
 {
  "tone": "up",
- "headline": "🌅 12/18(금) 간밤 미국증시 — 나스닥 1.9%↑ 사흘째 반등, 마이크론은 호실적에도 6%↓",
- "summary": "쿼드러플 위칭일에 3대 지수가 사흘 연속 올랐습니다. 화요일 종가 대비 S&P 500은 5.9%, 나스닥은 7.7% 올라 2025년 4월 이후 최고의 3일입니다. 기술·사이버보안·에너지·경기소비재가 끌어올렸고, 메모리주는 마이크론 급락에 약했습니다.",
+ "headline": "🌅 12/21(월) 간밤 미국증시 — 알파벳·메타가 이끌며 4일 연속 상승, 반도체는 약세",
+ "summary": "S&P 500(+0.66%)과 나스닥(+0.52%)이 4거래일 연속 올랐습니다. 반면 상원의 AI 칩 수출통제 법안 통과로 반도체지수(SOX)는 0.67% 내렸고, 10년물 금리는 다시 5%를 넘었습니다.",
  "blocks": [
   {
    "type": "table",
@@ -14,33 +14,33 @@
    "rows": [
     [
      "다우",
-     "49,574.63",
-     "+1.23%"
+     "49,799.83",
+     "+0.45%"
     ],
     [
      "S&P 500",
-     "7,301.33",
-     "+1.46%"
+     "7,349.16",
+     "+0.66%"
     ],
     [
      "나스닥 종합",
-     "24,888.18",
-     "+1.92%"
+     "25,017.28",
+     "+0.52%"
     ],
     [
      "러셀 2000",
-     "2,687.17",
-     "+0.72%"
+     "2,695.66",
+     "+0.32%"
     ],
     [
      "필라델피아 반도체(SOX)",
-     "종가 미확인",
-     "+0.14%(뉴스1)"
+     "10,125.62",
+     "-0.67%"
     ],
     [
      "VIX",
-     "17.39",
-     "-14.67%"
+     "17.00",
+     "-2.2%"
     ]
    ]
   },
@@ -55,38 +55,38 @@
    "rows": [
     [
      "미 국채 10년물",
-     "약 4.98%",
-     "+0.8bp (야후 시세)"
+     "약 5.00~5.02%",
+     "상승 (전 거래일 4.98%)"
     ],
     [
      "미 국채 2년물",
-     "18일 미확인 (17일 4.81%)",
-     "17일 +10bp"
+     "약 4.82~4.86%",
+     "상승세"
     ],
     [
      "달러인덱스",
-     "수치 미확인",
-     "약 21개월 최고 부근"
+     "약 106.2",
+     "-0.24%"
     ],
     [
      "원/달러(야간)",
-     "야간 미확인 (18일 고시 1,349.9원)",
-     "고시 -0.9원"
+     "확인 불가",
+     "-"
     ],
     [
      "WTI",
-     "약 81달러",
-     "보합권 (출처별 -0.32%~+0.17%)"
+     "약 81.9~82.0달러",
+     "강세"
     ],
     [
      "금",
-     "3,675.1달러",
-     "-1.59%"
+     "약 3,620달러/oz",
+     "약 -1% (3주 저점 근처)"
     ],
     [
      "비트코인",
-     "약 45,870달러",
-     "+0.44% (장중 4.5만 달러 아래)"
+     "약 4만4,700달러",
+     "약세 (몇 % 하락)"
     ]
    ]
   },
@@ -100,69 +100,34 @@
    ],
    "rows": [
     [
-     "엔비디아",
-     "+2%대 (야후 시세 +2.45%)",
-     "전날 +11.75% 급등 뒤 상승 유지"
+     "알파벳(GOOGL)",
+     "+2.7% (장중 +3~4%)",
+     "새 AI 'Gemini Helium' 호평"
     ],
     [
-     "테슬라",
-     "+4.53%",
-     "대형주 강세 주도 (야후 시세)"
+     "메타(META)",
+     "+1.4% (장중 +2.5%)",
+     "빅테크 매수세, 커뮤니케이션 섹터 강세"
     ],
     [
-     "MS·아마존",
-     "상승 (수치 미확인)",
-     "대형주 강세 (뉴스1)"
+     "엔비디아(NVDA)",
+     "약 +1% (장중 기준)",
+     "수출통제 법안 부담에 장중 +3.3%~하락 사이를 오감"
     ],
     [
-     "알파벳",
-     "약 +1%",
-     "신형 AI 모델 'Gemini Helium' 공개"
+     "브로드컴(AVGO)",
+     "+2.4%",
+     "반도체 약세 속에서 홀로 강세"
     ],
     [
-     "마이크론",
-     "-6.22%",
-     "사상 최대 실적, 가이던스 680억 달러가 기대(700억+)에 못 미침. 웰스파고 투자의견 하향"
+     "마이크론(MU)",
+     "-1.4% (장중 기준)",
+     "Argus가 목표가를 1,500→1,200달러로 낮춤"
     ],
     [
      "AMD",
-     "+1.2% (장중)",
-     "AI 반도체 비교적 강세"
-    ],
-    [
-     "브로드컴·TSMC",
-     "강보합·보합 (장중)",
-     "마이크론 쇼크 속 혼조"
-    ],
-    [
-     "SK하이닉스 美상장(SKHY)",
-     "-4.1% (장중)",
-     "마이크론발 메모리 약세"
-    ],
-    [
-     "크라우드스트라이크·지스케일러",
-     "약 +6%",
-     "AI 기반 사이버공격 확산으로 보안주 급등"
-    ],
-    [
-     "팔로알토",
-     "+4~5%",
-     "사이버보안 수요 기대"
-    ],
-    [
-     "앤트로픽(ANT)",
-     "+12.78%",
-     "시총 2조 달러 첫 돌파, 나스닥100 조기 편입"
-    ],
-    [
-     "다든",
-     "약 +6%",
-     "올리브가든 동일매장 매출 호조, 우버이츠 독점 배달 계약"
-    ],
-    [
-     "아이온큐",
-     "+7.6%",
-     "양자·포스트퀀텀 보안 테마"
+     "-1.5%",
+     "반도체 동반 약세 (확인한 출처 1곳)"
     ]
    ]
   },
@@ -170,78 +135,79 @@
    "type": "list",
    "title": "🏭 섹터 동향",
    "items": [
-    "뉴스1 보도로는 S&P 500 11개 업종이 모두 올랐습니다.",
-    "강세: 기술(사이버보안 중심), 에너지·경기소비재(각각 2% 이상)",
-    "약세: 메모리·스토리지 (마이크론, 샌디스크, 메모리 ETF DRAM -5%대)",
-    "암호화폐 관련주(MSTR 등)도 약세"
-   ]
-  },
-  {
-   "type": "list",
-   "title": "🌙 장 마감 후 실적·시간외",
-   "items": [
-    "금요일 장 마감 후 눈에 띄는 실적 발표는 확인되지 않았습니다.",
-    "장 마감 후 앤트로픽의 나스닥100 조기 편입이 발표될 예정이었습니다."
+    "강세: 커뮤니케이션서비스 +1.95% (알파벳·메타 주도)",
+    "강세: 석유·가스, 기술, 소재",
+    "약세: 반도체 (SOX -0.67%)",
+    "약세: 필수소비재 (하락 폭이 가장 큰 축)"
    ]
   },
   {
    "type": "list",
    "title": "📰 시장을 움직인 이유",
    "items": [
-    "미시간대 12월 소비자심리 확정치 56.4로 예상 55.7을 웃돌았습니다(10개월 최고). 1년 기대인플레는 3.5%로 2월 이후 최저입니다.",
-    "AI 반도체 랠리가 이어지며 FOMO 매수세가 붙었습니다. 전날에는 러트닉 상무장관이 엔비디아를 옹호했습니다.",
-    "주가지수·개별주식 선물옵션이 동시 만기되는 쿼드러플 위칭일이자 S&P 지수 정기변경일이라 거래량이 컸습니다.",
-    "연준 추가 긴축 경계는 남아 있습니다. 10년물은 5%에 육박하고, 일본은행은 금리를 1.5%로 올렸습니다(31년 만의 최고)."
+    "상원이 주말에 첨단 AI 칩의 적대국 유입을 막는 법안을 만장일치로 통과시켜 반도체주가 약했습니다. 법안은 하원 표결이 남았습니다.",
+    "10년물 금리가 다시 5%를 넘었습니다. 시장은 1월 연준 금리 인상(0.25%p) 확률을 약 83~85%로 반영하고 있습니다.",
+    "24일(수) 11월 PCE가 나옵니다. 예상은 헤드라인 전년비 3.7%, 근원 3.3%입니다.",
+    "연휴 주간입니다. 목요일은 조기 폐장, 금요일(크리스마스)은 휴장입니다. 연말 랠리 기대 속에 거래가 적습니다.",
+    "유가가 강세를 보였고, 연준 긴축 전망으로 금은 약세였습니다."
    ]
   },
   {
    "type": "list",
    "title": "🇰🇷 오늘 한국 증시 시사점",
    "items": [
-    "메모리: 마이크론 -6%, SKHY -4%로 삼성전자·SK하이닉스에 부담이 예상됩니다. 다만 AI 메모리는 2027년분까지 완판이라 낙폭은 제한될 수 있습니다.",
-    "AI 반도체·장비: 엔비디아·ASML이 강세라 HBM·장비주는 상대적으로 버틸 수 있습니다.",
-    "2차전지: 테슬라 +4.5%로 셀·소재주 투자심리에 긍정적입니다. 다만 강달러와 미국 고금리는 외국인 수급에 변수입니다."
+    "반도체: SOX가 내렸고 미국 칩 수출통제 법안 리스크가 있습니다. 마이크론 목표가 하향도 겹쳐 삼성전자·SK하이닉스는 신중하게 출발할 수 있습니다. 다만 브로드컴 강세로 AI 맞춤형 칩 밸류체인은 일부 지지받을 수 있습니다.",
+    "인터넷·AI 플랫폼: 알파벳·메타 강세로 네이버·카카오 등 AI 서비스주의 투자심리가 나아질 수 있습니다.",
+    "금리·환율: 미 10년물 5%대, 1월 인상 가능성이 높아 성장주와 2차전지에 부담입니다. 수요일 PCE 전까지는 관망세가 이어질 수 있습니다."
    ]
   }
  ],
  "sources": [
   {
-   "title": "Stock market news for Dec. 18, 2026 (CNBC)",
-   "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
+   "title": "Wall St closes higher for fourth straight day as Alphabet, Meta climb",
+   "url": "https://www.marketscreener.com/news/wall-st-closes-higher-for-fourth-straight-day-as-alphabet-meta-climb-ce7850d3dd88f223"
   },
   {
-   "title": "Stock market today: Dow, S&P 500, Nasdaq extend gains for third day (Yahoo Finance)",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+   "title": "Wall Street rises for 4th day, offsetting chip weakness",
+   "url": "https://www.staradvertiser.com/2026/12/21/breaking-news/wall-street-rises-for-4th-day-offsetting-chip-weakness/"
   },
   {
-   "title": "How major US stock indexes fared Friday 12/18/2026 (AP/Yahoo)",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212032624.html"
+   "title": "S&P 500 rises for fourth session as tech stocks lead holiday week rally",
+   "url": "https://invezz.com/news/2026/12/21/sp-500-rises-for-fourth-session-as-tech-stocks-lead-holiday-week-rally/"
   },
   {
-   "title": "[뉴욕마감] 테슬라·MS 등 대형주 강세에 사흘째 상승…나스닥 1.92%↑ (뉴스1)",
-   "url": "https://www.news1.kr/world/usa-canada/6392226"
+   "title": "U.S. stocks higher at close of trade; Dow Jones Industrial Average up 0.45%",
+   "url": "https://investing.com/news/stock-market-news/us-stocks-higher-at-close-of-trade-dow-jones-industrial-average-up-045-5098961"
   },
   {
-   "title": "미국증시 3일 연속 상승…나스닥 1.92%↑에도 마이크론 급락 (톱스타뉴스)",
-   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16304565"
+   "title": "S&P 500 climbs 0.66% to 7,349.16, extends four-session winning streak",
+   "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-21"
   },
   {
-   "title": "[美증시 특징주] 반도체, 마이크론 쇼크에 혼조 (미디어펜)",
-   "url": "https://www.mediapen.com/news/view/1145905"
+   "title": "Market Digest — Monday, December 21, 2026",
+   "url": "https://stockmarketwatch.com/digest/2026-12-21"
   },
   {
-   "title": "Two-Year Treasury Yields Jumped 10 Basis Points (FinancialMarkets)",
-   "url": "https://www.financialmarkets.com/article/two-year-treasury-yields-jumped-10-basis-points-on-a-day-stocks-rallied-3-bill-r"
+   "title": "10-year Treasury yield retakes 5%. Why it's rising before the holidays",
+   "url": "https://cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html"
   },
   {
-   "title": "[오늘의 환율] 12월 19일 달러 1,349.9원 (코리안투데이)",
-   "url": "https://www.thekorean.today/63588"
+   "title": "Gold and silver prices ease as Treasury yields breach 5%, investors await PCE data",
+   "url": "https://www.kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce"
+  },
+  {
+   "title": "Wall Street's Santa Claus Rally Faces Inflation Test, Bitcoin Trails Stocks",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-santa-claus-rally-120107822.html"
+  },
+  {
+   "title": "NY為替：原油高や米長期金利が上昇",
+   "url": "https://www.zaikei.co.jp/article/20261222/883551.html"
   }
  ],
  "news_up_pct": null,
  "report": "us_close",
  "title": "간밤 미국증시 브리핑",
- "date": "2026-12-19",
- "generated_kst": "2026-12-19T07:48+09:00",
+ "date": "2026-12-22",
+ "generated_kst": "2026-12-22T07:48+09:00",
  "disclaimer": "투자 자문이 아닌 정보 요약입니다."
 }
