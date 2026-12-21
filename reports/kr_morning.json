@@ -1,11 +1,11 @@
 {
- "tone": "up",
- "headline": "📈 상승 우세 54% (하락 46%)",
- "summary": "뉴스로는 하락 쪽이 우세합니다. 오늘 밤 미 하원이 수출통제 법안 5건을 표결하는 것이 가장 큰 부담입니다. 마이크론의 2027년 HBM 완판은 국내 메모리주를 받쳐줄 재료입니다. 가격 신호는 상승 쪽입니다. 금요일 SOX는 +0.14%로 마감했고, 나스닥100 선물은 플러스, EWY는 +0.52%였습니다. 다만 주말 동안 확인된 새 호재는 거의 없었습니다.",
+ "tone": "down",
+ "headline": "📉 하락 우세 62% (상승 38%)",
+ "summary": "미 상원이 대중 AI칩·장비 수출통제 패키지를 통과시켰고, 하원 표결을 앞두고 KLA·AMAT·LRCX가 약 5% 하락했습니다. 장비·메모리 쪽이 부담입니다. 직전 미국장 SOX는 -0.67%로 약세였고, 엔비디아는 보합이었습니다. 반면 나스닥100 선물은 크게 오른 상태라 장 초반에는 낙폭이 줄어들 수 있습니다.",
  "blocks": [
   {
    "type": "table",
-   "title": "📊 시장 가격 신호 (합성 +0.96% → 상승 74%)",
+   "title": "📊 시장 가격 신호 (합성 +0.54% → 상승 64%)",
    "columns": [
     "지표",
     "직전 종가 대비",
@@ -14,50 +14,50 @@
    "rows": [
     [
      "SOX 지수",
-     "+0.14%",
-     "12/18 16:00 EST"
+     "-0.67%",
+     "12/21 16:00 EST"
     ],
     [
      "나스닥100 선물",
-     "+2.67%",
-     "12/18 16:55 EST"
+     "+2.94%",
+     "12/21 16:35 EST"
     ],
     [
      "NVDA",
-     "+0.39%",
-     "12/18 19:55 EST"
+     "-0.02%",
+     "12/21 16:45 EST"
     ],
     [
      "AVGO",
-     "+0.17%",
-     "12/18 19:55 EST"
+     "-0.54%",
+     "12/21 16:46 EST"
     ],
     [
      "AMD",
-     "+0.33%",
-     "12/18 19:55 EST"
+     "-0.32%",
+     "12/21 16:45 EST"
     ],
     [
      "TSM",
-     "+0.55%",
-     "12/18 19:55 EST"
+     "-0.10%",
+     "12/21 16:43 EST"
     ],
     [
      "MU",
-     "-0.26%",
-     "12/18 20:00 EST"
+     "-0.10%",
+     "12/21 16:45 EST"
     ],
     [
      "EWY",
-     "+0.52%",
-     "12/18 19:55 EST"
+     "-0.28%",
+     "12/21 16:29 EST"
     ]
    ]
   },
   {
    "type": "text",
    "title": "🌙 간밤 한국 야간선물",
-   "text": "코스피200 야간선물 종가와 등락률은 신뢰할 만한 출처에서 확인하지 못했습니다. 같은 시간대 해외 지표로는 EWY(한국 ETF) +0.52%가 있습니다. 실제 수치는 HTS나 KRX에서 확인하세요."
+   "text": "코스피200 야간선물 종가와 등락률은 신뢰할 만한 출처에서 확인하지 못했습니다. 참고로 EWY(한국 ETF)는 -0.28%로 마감했습니다."
   },
   {
    "type": "table",
@@ -71,11 +71,11 @@
    ],
    "rows": [
     [
-     "마이크론, 2027년 HBM 완판·가격 확정. 내년 HBM 시장 3배(약 2천억달러) 전망. 다음 분기 가이던스도 컨센서스 상회",
-     "MU, SK하이닉스, 삼성전자, 한미반도체",
-     "2",
-     "0.8",
-     "1.6"
+     "AI 낙관론으로 미 증시 4거래일 연속 상승(크리스마스 주간 시작)",
+     "NVDA·빅테크 전반",
+     "1",
+     "0.6",
+     "0.6"
     ]
    ]
   },
@@ -91,78 +91,85 @@
    ],
    "rows": [
     [
-     "미 하원, 21일(현지) 칩 수출통제 법안 5건 신속 표결. 상원도 20일 패키지를 통과시켰다는 보도가 있으나 미확인",
-     "NVDA, AMD, AVGO, SOX 전반",
+     "미 상원, 대중 AI칩·장비 수출통제 패키지 통과(Chip Security·MATCH 등). 하원 표결 대기",
+     "SOX 전반·NVDA·AMD·장비주",
      "3",
-     "0.7",
-     "2.1"
+     "0.8",
+     "2.4"
     ],
     [
-     "마이크론 실적 뒤 '마진 정점' 우려로 주가 하락. 하락폭은 보도마다 다름",
-     "MU, 메모리주",
+     "하원 표결 앞두고 장비주 급락(KLA·AMAT·LRCX 약 -5%)",
+     "장비주·한미반도체",
      "2",
+     "0.8",
+     "1.6"
+    ],
+    [
+     "엔비디아 고객사 Megaspeed, 중국 우회 의혹으로 상무부 블랙리스트 등재",
+     "NVDA",
+     "1",
      "0.6",
-     "1.2"
+     "0.6"
     ]
    ]
   },
   {
    "type": "text",
    "title": "🧮 뉴스 점수 계산",
-   "text": "U = 1.6, D = 3.3 → 뉴스 상승 33% / 하락 67%"
+   "text": "U = 0.6, D = 4.6 → 뉴스 상승 12% / 하락 88%"
   },
   {
    "type": "list",
    "title": "🇰🇷 오늘 한국 AI·반도체주 시사점",
    "items": [
-    "HBM 수요는 2027년까지 확정된 상태입니다. SK하이닉스와 한미반도체의 하단을 받쳐줄 수 있습니다.",
-    "수출통제 표결은 한국 시간으로 오늘 밤~내일 새벽입니다. 그 전에는 경계심리로 오름폭이 제한될 수 있습니다.",
-    "메모리 '마진 정점' 논란은 삼성전자와 SK하이닉스의 차익실현 빌미가 될 수 있습니다."
+    "장비주 급락이 한미반도체 등 국내 장비·소부장주에 부담이 될 수 있습니다.",
+    "법안이 중국 공장 장비 반입을 막을 수 있어 삼성전자·SK하이닉스의 불확실성이 커졌습니다. 다만 기존 시설 예외 조항이 적용될 수 있다는 관측도 있습니다.",
+    "나스닥100 선물이 강세여서 장 초반에는 낙폭이 줄어들 수 있습니다. 하원 표결 일정을 주시해야 합니다."
    ]
   },
   {
    "type": "text",
    "title": "🧮 최종 확률",
-   "text": "뉴스 33% × 0.5 + 시장 신호 74% × 0.5 = 상승 54% / 하락 46%"
+   "text": "뉴스 12% × 0.5 + 시장 신호 64% × 0.5 = 상승 38% / 하락 62%"
   },
   {
    "type": "text",
    "title": "🎯 최근 적중률",
-   "text": "최근 20회 최종 확률 적중 65% (13/20) · 뉴스만 55% (11/20) · 시장 신호만 70% (14/20)"
+   "text": "최근 20회 최종 확률 적중 65% (13/20) · 뉴스만 50% (10/20) · 시장 신호만 70% (14/20)"
   }
  ],
  "sources": [
   {
-   "title": "House lines up fast-track votes on five chip export control bills after Nvidia scandal",
-   "url": "https://stockanalysis.com/news/house-votes-five-chip-export-bills/"
+   "title": "Chip-equipment stocks slide as House readies vote on Senate's China chip bill",
+   "url": "https://finance.yahoo.com/technology/articles/chip-equipment-stocks-slide-house-153554075.html"
   },
   {
-   "title": "Senate Unanimously Passes Chip Export Control Package Amid Nvidia Scandal",
-   "url": "https://political.org/2026/12/20/senate-unanimously-passes-chip-export-control-package-amid-nvidia-scandal-sending-it-to-the-house/"
+   "title": "Stock market today: Dow, S&P 500, Nasdaq rise for 4th straight day to kick off shortened Christmas week",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html"
   },
   {
-   "title": "Micron shares slip 5% despite record quarter, strong outlook",
-   "url": "https://www.investing.com/news/stock-market-news/micron-shares-slip-5-despite-record-quarter-strong-outlook-5093542"
+   "title": "Chip-Equipment Makers Led the S&P 500's Decliners Before the House Export-Control Vote",
+   "url": "https://www.financialmarkets.com/article/chip-equipment-makers-led-the-sp-500s-decliners-before-the-house-export-control"
   },
   {
-   "title": "Micron beat forecasts, so why did its shares fall 8%? Five clues from the call",
-   "url": "https://investinglive.com/stocks/micron-beat-forecasts-so-why-did-its-shares-fall-8-five-clues-from-the-call/"
+   "title": "Asian stocks rise as AI optimism offsets fresh U.S. chip-export curbs",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/asian-stocks-rise-ai-optimism-034204998.html"
   },
   {
-   "title": "S&P 500, Nasdaq futures muted after chip-led rally; Micron, Nike slide",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-dip-chip-105339330.html"
+   "title": "AI Stocks: Nvidia, AMD and Broadcom in Focus After US Senate Backs Stricter China Chip Export Controls",
+   "url": "https://www.kotakneo.com/news/global-markets/ai-stocks-nvidia-amd-and-broadcom-in-focus-after-us-senate-backs-stricter-china-chip-export-controls/"
   },
   {
-   "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
-   "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-halts-shipments-china-ai-202628616.html"
+   "title": "미 의회 '칩 규제 3법' 탄력… 삼성·SK 중국 공장 불똥 우려",
+   "url": "https://www.seoul.co.kr/news/newsView.php?id=20261112500341"
   }
  ],
- "news_up_pct": 33,
+ "news_up_pct": 12,
  "report": "kr_morning",
  "title": "AI·반도체 한국 아침 브리핑",
- "date": "2026-12-21",
- "generated_kst": "2026-12-21T06:46+09:00",
+ "date": "2026-12-22",
+ "generated_kst": "2026-12-22T06:46+09:00",
  "disclaimer": "확률은 뉴스 점수 기반의 단순 추정치이며 투자 자문이 아닙니다.",
- "final_up": 54,
- "market_up": 74
+ "final_up": 38,
+ "market_up": 64
 }
