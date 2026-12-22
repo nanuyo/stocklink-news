@@ -1,7 +1,7 @@
 {
  "tone": "info",
- "headline": "📅 12/21(월) 실적·지표 — 시카고 연은 지수 외 주요 이벤트 없음, AI주 실적 없음",
- "summary": "오늘 밤에는 22:30 KST에 시카고 연은 국가활동지수(11월분) 하나만 나옵니다. 시장 영향은 작습니다. AI주 실적 발표는 없고, 큰 지표는 화·수요일에 몰려 있습니다.",
+ "headline": "📅 12/22(화) 실적·지표 — 오늘 밤엔 소비자신뢰지수 하나뿐, AI주 실적은 없음",
+ "summary": "오늘 밤 주요 지표는 자정(KST)에 나오는 12월 컨퍼런스보드 소비자신뢰지수 하나입니다. AI 관련 종목 실적은 없습니다. 3분기 GDP 확정치와 PCE는 내일(12/23) 밤 22:30 KST 발표라 이번 조회 범위 밖입니다.",
  "blocks": [
   {
    "type": "table",
@@ -15,11 +15,11 @@
    ],
    "rows": [
     [
-     "12/21 22:30 / 08:30",
-     "시카고 연은 국가활동지수(CFNAI, 11월)",
-     "확인 불가",
-     "확인 불가(9월 0.07)",
-     "하"
+     "12/23 00:00 / 12/22 10:00",
+     "12월 컨퍼런스보드 소비자신뢰지수",
+     "101.6~102.0 (골드만삭스 105.0)",
+     "103.3",
+     "중"
     ]
    ]
   },
@@ -39,7 +39,7 @@
      "해당 없음",
      "-",
      "-",
-     "이번 주 AI 대형주 실적 일정 없음(ORCL·MU는 지난주 발표)"
+     "크리스마스 주간이라 실적 발표가 적음. 대형 발표는 AI와 무관한 페이첵스(장전, EPS 예상 $1.29)와 KB홈(장후)뿐"
     ]
    ]
   },
@@ -47,46 +47,50 @@
    "type": "list",
    "title": "⚠️ 체크포인트",
    "items": [
-    "CFNAI(22:30 KST): 시장 영향은 작습니다. 4분기 경기 흐름을 가늠하는 참고용입니다.",
-    "크리스마스 주간이라 거래가 적습니다. 대형 이벤트가 없어도 변동성이 갑자기 커질 수 있습니다.",
-    "다음 일정: 12/23(화) 00:00 KST에 콘퍼런스보드 소비자신뢰지수(12월)가 나옵니다. 12/23(수) ET 08:30에는 3분기 GDP 확정치(예상 4.3%), 11월 PCE, 내구재 주문이 발표됩니다. 미 증시는 24일 조기 폐장, 25일 휴장입니다."
+    "소비자신뢰지수(자정 KST): 예상치가 이전치보다 낮음. 다만 '개선 지속'을 예상하는 기관도 있어 전망이 갈림. 결과에 따라 연말 소비심리 해석이 달라질 수 있음.",
+    "금리: 미 국채 10년물 금리가 5%를 웃도는 중. 지표 결과에 따른 금리 움직임이 기술주·AI주 흐름의 변수.",
+    "다음 일정 미리보기(범위 밖): 12/23(수) 22:30 KST에 3분기 GDP 확정치(예상 4.3%, 이전 2.2%), 근원 PCE·개인소득·지출, 11월 내구재주문 발표. 12/24는 13:00 ET 조기 폐장, 12/25는 휴장."
    ]
   }
  ],
  "sources": [
   {
-   "title": "Chicago Fed Data Releases",
-   "url": "https://chicagofed.org/research/data/data-release-calendar"
+   "title": "Economic Calendar: UK GDP Revised Down, US Consumer Confidence Data (22.12.2026) - XTB",
+   "url": "https://xtb.com/int/market-analysis/news-and-research/economic-calendar-uk-gdp-revised-down-us-consumer-confidence-data-22-12-2026"
   },
   {
-   "title": "FRED - Chicago Fed National Activity Index (CFNAI)",
-   "url": "https://fred.stlouisfed.org/series/CFNAI"
+   "title": "Forex Market Today: US Consumer Confidence and UK GDP in Focus Before Christmas",
+   "url": "https://traderfactor.com/us-consumer-confidence-uk-gdp-before-christmas"
   },
   {
-   "title": "Investrade Weekly Event Calendar 12/21/2026-12/25/2026",
-   "url": "https://investrade.com/weekly-event-calendar-12-21-2026-12-25-2026/"
+   "title": "Key Events This Holiday-Shortened Week: Core PCE, GDP And Durable Goods - ZeroHedge",
+   "url": "https://www.zerohedge.com/markets/key-events-holiday-shortened-week-core-pce-gdp-and-durable-goods"
   },
   {
-   "title": "Trading Economics - Week Ahead Dec 21st",
-   "url": "https://tradingeconomics.com/articles/12182026183700.htm"
+   "title": "3 big things we're watching in the holiday-shortened trading week ahead - CNBC",
+   "url": "https://cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html"
   },
   {
-   "title": "Newsquawk Weekly Economic Release 21st - 25th December 2026",
-   "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-21st---25th-december-2026"
+   "title": "Earnings Calendar for the Week of December 21, 2026 - StockTitan",
+   "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-21-2026"
   },
   {
-   "title": "Newsquawk Weekly US Earnings Estimates: 14-18th December 2026 (ORCL, MU, NKE)",
-   "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-us-earnings-estimates-14-18th-december-2026-earnings-highlights-for-the-week-include-orcl-mu-nke"
+   "title": "The Week Ahead Starting On December 21, 2026 - Seeking Alpha",
+   "url": "https://seekingalpha.com/mp/136-diy-value-investing/articles/6374273-the-week-ahead-starting-on-december-21-2026"
   },
   {
-   "title": "Earnings Whispers - Most Anticipated Earnings Releases",
-   "url": "https://earningswhispers.com/calweek/20261005"
+   "title": "Inflation, economy focus this week - Boston Globe",
+   "url": "https://www.bostonglobe.com/2026/12/19/business/inflation-economy-focus-this-week/"
+  },
+  {
+   "title": "US Borrowing Costs Top 5% as Wall Street Rises - Rio Times",
+   "url": "https://riotimesonline.com/global-economy-briefing-december-22-2026"
   }
  ],
  "news_up_pct": null,
  "report": "us_events",
  "title": "AI 미국주식 실적·경제지표 일정",
- "date": "2026-12-21",
- "generated_kst": "2026-12-21T19:40+09:00",
+ "date": "2026-12-22",
+ "generated_kst": "2026-12-22T19:40+09:00",
  "disclaimer": "일정은 변경될 수 있으며 투자 자문이 아닙니다."
 }
