@@ -1,7 +1,7 @@
 {
  "tone": "info",
- "headline": "📅 12/22(화) 실적·지표 — 오늘 밤엔 소비자신뢰지수 하나뿐, AI주 실적은 없음",
- "summary": "오늘 밤 주요 지표는 자정(KST)에 나오는 12월 컨퍼런스보드 소비자신뢰지수 하나입니다. AI 관련 종목 실적은 없습니다. 3분기 GDP 확정치와 PCE는 내일(12/23) 밤 22:30 KST 발표라 이번 조회 범위 밖입니다.",
+ "headline": "📅 12/23(수) 실적·지표 — 밤 10시 30분 PCE·GDP·실업수당 동시 발표, AI주 실적 없음",
+ "summary": "오늘 밤 22:30(KST)에 11월 PCE, 3분기 GDP 확정치, 내구재 주문, 실업수당청구가 한꺼번에 나옵니다. 근원 PCE 예상치는 전월비 0.2%, 전년비 3.3%입니다. 1월 금리인상 확률이 약 80%로 반영된 상태라 PCE가 가장 큰 변수입니다. AI 관련 종목 실적 발표는 없습니다.",
  "blocks": [
   {
    "type": "table",
@@ -15,11 +15,60 @@
    ],
    "rows": [
     [
-     "12/23 00:00 / 12/22 10:00",
-     "12월 컨퍼런스보드 소비자신뢰지수",
-     "101.6~102.0 (골드만삭스 105.0)",
-     "103.3",
+     "12/23 22:30 / 08:30",
+     "11월 근원 PCE (전월비 / 전년비)",
+     "+0.2% / 3.3%",
+     "+0.3% / 3.3%",
+     "상"
+    ],
+    [
+     "12/23 22:30 / 08:30",
+     "11월 PCE (전월비 / 전년비)",
+     "0.0% / 3.7%",
+     "+0.3% / 3.8%",
+     "상"
+    ],
+    [
+     "12/23 22:30 / 08:30",
+     "11월 개인소득 / 개인소비",
+     "+0.3% / +0.3%",
+     "+0.7% / +0.3%",
      "중"
+    ],
+    [
+     "12/23 22:30 / 08:30",
+     "3분기 GDP 확정치 (연율)",
+     "+4.3%",
+     "+4.3%",
+     "중"
+    ],
+    [
+     "12/23 22:30 / 08:30",
+     "11월 내구재 주문 (예비)",
+     "-0.7% (일부 -0.3%)",
+     "+0.2%",
+     "중"
+    ],
+    [
+     "12/23 22:30 / 08:30",
+     "11월 핵심 자본재 주문",
+     "+0.8%",
+     "+1.2%",
+     "중"
+    ],
+    [
+     "12/23 22:30 / 08:30",
+     "신규 실업수당청구 (12/19 주)",
+     "18.8만",
+     "18.1만",
+     "중"
+    ],
+    [
+     "12/24 00:00 / 12/23 10:00",
+     "11월 신규주택판매 (전월비)",
+     "-5.9%",
+     "+14.2%",
+     "하"
     ]
    ]
   },
@@ -39,7 +88,7 @@
      "해당 없음",
      "-",
      "-",
-     "크리스마스 주간이라 실적 발표가 적음. 대형 발표는 AI와 무관한 페이첵스(장전, EPS 예상 $1.29)와 KB홈(장후)뿐"
+     "크리스마스 주간이라 AI 종목 실적 발표가 없습니다. MU는 12/17에 이미 발표했습니다."
     ]
    ]
   },
@@ -47,50 +96,46 @@
    "type": "list",
    "title": "⚠️ 체크포인트",
    "items": [
-    "소비자신뢰지수(자정 KST): 예상치가 이전치보다 낮음. 다만 '개선 지속'을 예상하는 기관도 있어 전망이 갈림. 결과에 따라 연말 소비심리 해석이 달라질 수 있음.",
-    "금리: 미 국채 10년물 금리가 5%를 웃도는 중. 지표 결과에 따른 금리 움직임이 기술주·AI주 흐름의 변수.",
-    "다음 일정 미리보기(범위 밖): 12/23(수) 22:30 KST에 3분기 GDP 확정치(예상 4.3%, 이전 2.2%), 근원 PCE·개인소득·지출, 11월 내구재주문 발표. 12/24는 13:00 ET 조기 폐장, 12/25는 휴장."
+    "근원 PCE: 은행별 예상치가 0.21~0.26%로 갈립니다. 0.3%로 반올림되거나 전년비 3.4%가 나오면 1월 금리인상 베팅(약 80%)이 더 커지고, 금리에 민감한 AI·기술주에 부담이 됩니다.",
+    "실업수당청구: 12/24 연방기관 휴무로 하루 앞당겨 오늘 밤 발표됩니다(일부 캘린더는 목요일로 표기). 직전치 18.1만 건은 1969년 이후 최저였습니다. 노동시장이 탄탄하게 나오면 긴축 우려를 키웁니다.",
+    "유동성: 12/24(목)는 미국 증시가 ET 13시(KST 25일 03시)에 조기 마감하고, 12/25는 휴장입니다. 거래가 얇아 지표 결과에 변동성이 커질 수 있습니다."
    ]
   }
  ],
  "sources": [
   {
-   "title": "Economic Calendar: UK GDP Revised Down, US Consumer Confidence Data (22.12.2026) - XTB",
-   "url": "https://xtb.com/int/market-analysis/news-and-research/economic-calendar-uk-gdp-revised-down-us-consumer-confidence-data-22-12-2026"
-  },
-  {
-   "title": "Forex Market Today: US Consumer Confidence and UK GDP in Focus Before Christmas",
-   "url": "https://traderfactor.com/us-consumer-confidence-uk-gdp-before-christmas"
-  },
-  {
-   "title": "Key Events This Holiday-Shortened Week: Core PCE, GDP And Durable Goods - ZeroHedge",
+   "title": "Key Events This Holiday-Shortened Week: Core PCE, GDP And Durable Goods",
    "url": "https://www.zerohedge.com/markets/key-events-holiday-shortened-week-core-pce-gdp-and-durable-goods"
   },
   {
-   "title": "3 big things we're watching in the holiday-shortened trading week ahead - CNBC",
-   "url": "https://cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html"
+   "title": "United States: Core PCE inflation seen near peak - Wells Fargo",
+   "url": "https://www.fxstreet.com/news/united-states-core-pce-inflation-seen-near-peak-wells-fargo-202612210950"
   },
   {
-   "title": "Earnings Calendar for the Week of December 21, 2026 - StockTitan",
-   "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-21-2026"
+   "title": "PCE and GDP Face Same-Day Test Wednesday — BigGo Finance",
+   "url": "https://finance.biggo.com/news/0f494b17-ed61-462a-af50-3e7763d18c39"
   },
   {
-   "title": "The Week Ahead Starting On December 21, 2026 - Seeking Alpha",
-   "url": "https://seekingalpha.com/mp/136-diy-value-investing/articles/6374273-the-week-ahead-starting-on-december-21-2026"
+   "title": "Financial Frontier Week Ahead: PCE, Paychex & Christmas Close",
+   "url": "https://kellyabbott1.substack.com/p/financial-frontier-daily-2026-12-20"
   },
   {
-   "title": "Inflation, economy focus this week - Boston Globe",
-   "url": "https://www.bostonglobe.com/2026/12/19/business/inflation-economy-focus-this-week/"
+   "title": "US Initial Jobless Claims: Next Release Wednesday, 23 December 2026",
+   "url": "https://www.financecalendar.com/weekly-jobless-claims/"
   },
   {
-   "title": "US Borrowing Costs Top 5% as Wall Street Rises - Rio Times",
-   "url": "https://riotimesonline.com/global-economy-briefing-december-22-2026"
+   "title": "The Week Ahead: Inflation, GDP Data Close Out Christmas Week - Schaeffer's",
+   "url": "https://www.schaeffersresearch.com/content/news/2026/12/17/the-week-ahead-inflation-gdp-data-close-out-christmas-week"
+  },
+  {
+   "title": "US PCE preview: 0.2% or 0.3%? Banks' core inflation forecasts sit on a knife edge",
+   "url": "https://investinglive.com/stocks/us-pce-preview-0-2-or-0-3-banks-core-inflation-forecasts-sit-on-a-knife-edge/"
   }
  ],
  "news_up_pct": null,
  "report": "us_events",
  "title": "AI 미국주식 실적·경제지표 일정",
- "date": "2026-12-22",
- "generated_kst": "2026-12-22T19:40+09:00",
+ "date": "2026-12-23",
+ "generated_kst": "2026-12-23T19:40+09:00",
  "disclaimer": "일정은 변경될 수 있으며 투자 자문이 아닙니다."
 }
