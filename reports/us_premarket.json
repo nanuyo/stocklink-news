@@ -1,11 +1,11 @@
 {
  "tone": "down",
- "headline": "📉 하락 우세 81% (상승 19%)",
- "summary": "미 하원이 AI 칩 수출통제 법안을 331-0으로 통과시켰고, 법안은 트럼프 대통령 서명만 남았습니다. 아시아 반도체주는 일제히 약세였습니다(SK하이닉스 -5.21%, TSMC -2.28%). 밤사이 시간외 거래에서도 SOXX -0.99%, AMD -1.10%, NVDA -0.29%로 약세가 이어졌습니다. 국채금리 5% 돌파도 기술주에 부담입니다. 나스닥100 선물은 -0.82%입니다(12/22 02:50 ET).",
+ "headline": "📉 하락 우세 82% (상승 18%)",
+ "summary": "밤사이 핵심 재료는 대중 AI칩 수출통제 법안(331-0 통과)입니다. 트럼프가 WSJ 인터뷰에서 회의적 입장을 보여 거부권 기대가 일부 생겼습니다. 다만 의회가 거부권을 뒤집을 수 있는 표결 규모이고, 중국이 보복을 시사하며 대만·일본 반도체주 매도가 이어져 부담이 더 큽니다. 전일 SOXX -4.15%, NVDA -3.93%, AMD -4.98%, TSMC(대만) -3.73%, ASML -3.20%(합성 -2.23%)인 반면 SK하이닉스는 -0.42%로 버텼습니다. 나스닥100 선물 +0.14% (12/23 02:50 ET 확인).",
  "blocks": [
   {
    "type": "table",
-   "title": "📊 시장 가격 신호 (합성 -1.21% → 상승 20%)",
+   "title": "📊 시장 가격 신호 (합성 -2.23% → 상승 5%)",
    "columns": [
     "지표",
     "직전 종가 대비",
@@ -14,53 +14,53 @@
    "rows": [
     [
      "나스닥100 선물",
-     "-0.82%",
-     "12/22 02:50 EST"
+     "+0.14%",
+     "12/23 02:50 EST"
     ],
     [
      "SOXX",
-     "-0.99%",
-     "12/21 19:55 EST"
+     "-4.15%",
+     "12/22 19:55 EST"
     ],
     [
      "NVDA",
-     "-0.29%",
-     "12/21 19:55 EST"
+     "-3.93%",
+     "12/22 19:55 EST"
     ],
     [
      "AVGO",
-     "-0.95%",
-     "12/21 19:55 EST"
+     "-2.44%",
+     "12/22 19:55 EST"
     ],
     [
      "AMD",
-     "-1.10%",
-     "12/21 19:55 EST"
+     "-4.98%",
+     "12/22 19:55 EST"
     ],
     [
      "TSM",
-     "-0.85%",
-     "12/21 19:55 EST"
+     "-3.01%",
+     "12/22 19:55 EST"
     ],
     [
      "MU",
-     "-0.63%",
-     "12/21 19:55 EST"
+     "-2.33%",
+     "12/22 19:55 EST"
     ],
     [
      "TSMC(대만)",
-     "-2.28%",
-     "12/22 13:30 CST"
+     "-3.73%",
+     "12/23 13:30 CST"
     ],
     [
      "SK하이닉스",
-     "-5.21%",
-     "12/22 15:00 KST"
+     "-0.42%",
+     "12/23 15:00 KST"
     ],
     [
      "ASML(암스테르담)",
-     "-2.06%",
-     "12/21 17:30 CET"
+     "-3.20%",
+     "12/22 17:30 CET"
     ]
    ]
   },
@@ -76,25 +76,18 @@
    ],
    "rows": [
     [
-     "법안이 중국 내 기존 외국 공장 중 요건을 갖춘 곳에는 신규 장비 통제를 면제(부분 완화)",
-     "MU, 메모리, 장비주",
+     "트럼프, WSJ 인터뷰서 칩 수출통제 법안에 회의적 — '주가 크게 떨어질 수 있다'. 의회 휴회로 서명 없이 법안을 폐기하는 '포켓 거부권' 가능성 거론",
+     "SOX, NVDA, AMD, AVGO, TSM, ASML",
+     "3",
+     "0.6",
+     "1.8"
+    ],
+    [
+     "시간외 NVDA +0.7% 반등, 한국 반도체주 장 초반 반등(코스피 +0.9~1.8%)",
+     "NVDA, MU",
      "1",
      "0.6",
      "0.6"
-    ],
-    [
-     "H200은 더 엄격한 등급이 아닌 '덜 엄격한 등급'으로 분류(Blackwell은 엄격 등급)",
-     "NVDA",
-     "1",
-     "0.6",
-     "0.6"
-    ],
-    [
-     "백악관이 서명 여부를 밝히지 않아 거부권 가능성 남음(낮음)",
-     "NVDA, AMD",
-     "1",
-     "0.5",
-     "0.5"
     ]
    ]
   },
@@ -110,55 +103,48 @@
    ],
    "rows": [
     [
-     "AI 칩 수출통제 패키지 하원 통과(331-0) 후 대통령 서명 대기. 중국 대상 Blackwell급 판매 최소 18개월 차단",
-     "NVDA, AMD, SOX 전반",
+     "수출통제 법안(블랙웰급 대중 수출 거부) 대통령 서명 대기 — 만장일치 통과라 거부해도 1월 재의결 가능성",
+     "SOX, NVDA, AMD, AVGO, TSM, ASML",
      "3",
-     "1.0",
-     "3.0"
-    ],
-    [
-     "삼성전자·SK하이닉스 급락, 코스피 약 -2%(중국 공장이 면제 대상인지 불확실)",
-     "MU, 메모리, TSM",
-     "2",
      "0.8",
-     "1.6"
+     "2.4"
     ],
     [
-     "중국, 법안 발효 시 '단호한 조치' 예고(보복 우려)",
-     "NVDA, AMD, AVGO, 장비주",
+     "아시아 반도체 매도 지속 — 대만 가권지수 약 -3%, TSMC -3.5%, 어드반테스트 -3%, 도쿄일렉트론 -1.9%(AP 보도)",
+     "TSM, ASML, AMAT, LRCX",
      "2",
-     "0.8",
-     "1.6"
+     "0.9",
+     "1.8"
     ],
     [
-     "미 국채금리 5% 돌파, 수요일 PCE 앞두고 긴축 우려",
-     "기술주 전반",
+     "중국 보복 시사, EU·ASML은 공급 부족 경고",
+     "ASML, NVDA, AMD, MU",
      "2",
-     "0.7",
-     "1.4"
+     "0.6",
+     "1.2"
     ]
    ]
   },
   {
    "type": "text",
    "title": "🧮 뉴스 점수 계산",
-   "text": "U = 0.6+0.6+0.5 = 1.7, D = 3.0+1.6+1.6+1.4 = 7.6 → 뉴스 상승 18% / 하락 82%"
+   "text": "U = 1.8 + 0.6 = 2.4, D = 2.4 + 1.8 + 1.2 = 5.4 → 뉴스 상승 31% / 하락 69%"
   },
   {
    "type": "list",
    "title": "⏰ 오늘 장중 체크포인트",
    "items": [
-    "트럼프 대통령의 수출통제 법안 서명 여부와 백악관 입장",
-    "중국 상무부의 보복 조치 발표 여부",
-    "09:30 ET(23:30 KST) 개장 시 장비주·메모리주 낙폭 확인",
-    "12/23(수) 08:30 ET(22:30 KST) 11월 PCE, 3분기 GDP 확정치, 내구재 주문 발표",
-    "12/24(목) 13:00 ET(12/25 03:00 KST) 조기 폐장, 12/25(금) 성탄절 휴장"
+    "08:30 ET (22:30 KST) 3분기 GDP 확정치·11월 PCE 물가·내구재 주문",
+    "10:00 ET (24:00 KST) 11월 신규주택판매",
+    "장중 수시: 트럼프의 수출통제 법안 서명·거부 여부, 중국 대응 발표",
+    "엔비디아 신용등급 강등 여파와 회사 측 대응 여부",
+    "12/24(목) 조기폐장 13:00 ET (12/25 03:00 KST), 12/25 크리스마스 휴장"
    ]
   },
   {
    "type": "text",
    "title": "🧮 최종 확률",
-   "text": "뉴스 18% × 0.5 + 시장 신호 20% × 0.5 = 상승 19% / 하락 81%"
+   "text": "뉴스 31% × 0.5 + 시장 신호 5% × 0.5 = 상승 18% / 하락 82%"
   },
   {
    "type": "text",
@@ -168,44 +154,48 @@
  ],
  "sources": [
   {
-   "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout (CNBC)",
-   "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+   "title": "Trump signals skepticism on chip export bill in WSJ interview",
+   "url": "https://finance.yahoo.com/technology/ai/articles/trump-signals-skepticism-chip-export-233142309.html"
   },
   {
-   "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings (Reuters via Yahoo)",
-   "url": "https://www.yahoo.com/news/politics/articles/house-passes-bill-tighten-ai-213504001.html"
+   "title": "Trump leaves open whether he'll sign AI chip export control bill",
+   "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
   },
   {
-   "title": "House unanimously passes chip export control package (ABC News)",
-   "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+   "title": "Trump leaves world guessing on chip crackdown spurred by Nvidia",
+   "url": "https://www.yahoo.com/news/politics/articles/trump-leaves-world-guessing-chip-220710205.html"
   },
   {
-   "title": "House unanimously passes export control legislation, bill heads to Trump's desk (Yahoo Finance)",
-   "url": "https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html"
+   "title": "Asian Shares Are Mixed After Chip Stocks Sank on Wall Street (AP)",
+   "url": "https://www.usnews.com/news/business/articles/2026-12-23/asian-shares-are-mixed-after-chip-stocks-sank-on-wall-street"
   },
   {
-   "title": "South Korean shares edge down after US approves chip control bill (Business Recorder)",
-   "url": "https://brecorder.com/news/40454779/south-korean-shares-edge-down-after-us-approves-chip-control-bill"
+   "title": "Asia stocks mixed as traders weigh U.S. chip curbs, await PCE inflation",
+   "url": "https://investing.com/news/stock-market-news/asia-stocks-mixed-as-traders-weigh-us-chip-curbs-await-pce-inflation-5101930"
   },
   {
-   "title": "Stock futures mixed as investors assess the tech rally's staying power (CNBC)",
-   "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+   "title": "Stock Market Today, December 22, 2026: Congress Passes a Bill to Restrict AI Chip Sales to China",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
   },
   {
-   "title": "Gold and silver prices ease as Treasury yields breach 5% (Kitco)",
-   "url": "https://kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce"
+   "title": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating",
+   "url": "https://finance.yahoo.com/markets/article/nvidia-stock-leads-chip-sector-lower-as-house-passes-export-bill-135500219.html"
   },
   {
-   "title": "Week ahead: US GDP and inflation data (AskTraders)",
-   "url": "https://www.asktraders.com/analysis/week-ahead-us-gdp-and-inflation-data-land-before-london-shuts/"
+   "title": "New export controls put global AI chip industry on edge, rattling markets",
+   "url": "https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947"
+  },
+  {
+   "title": "The week ahead: inflation, GDP data close out Christmas week",
+   "url": "https://finviz.com/news/434897/the-week-ahead-inflation-gdp-data-close-out-christmas-week"
   }
  ],
- "news_up_pct": 18,
+ "news_up_pct": 31,
  "report": "us_premarket",
  "title": "미국장 개장 전 AI·반도체 브리핑",
- "date": "2026-12-22",
- "generated_kst": "2026-12-22T17:00+09:00",
+ "date": "2026-12-23",
+ "generated_kst": "2026-12-23T17:00+09:00",
  "disclaimer": "확률은 뉴스 점수 기반의 단순 추정치이며 투자 자문이 아닙니다.",
- "final_up": 19,
- "market_up": 20
+ "final_up": 18,
+ "market_up": 5
 }
