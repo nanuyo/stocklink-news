@@ -1,11 +1,11 @@
 {
  "tone": "down",
- "headline": "📉 하락 우세 68% (상승 32%)",
- "summary": "하원을 통과한 대중 반도체 수출통제 법안(ECMA)이 대통령 서명을 기다리고 있고, 중국이 보복을 경고하고 있어요. 장비주 약세도 겹쳐 하락 요인이 더 무겁습니다. 반대로 SpaceX의 대규모 엔비디아 칩 구매 보도와 미·중 휴전 연장 소식은 상승 요인이에요. 보조 지표를 보면 SOX는 -2.91%로 마감했고 나스닥100 선물은 +1.32%로 올랐습니다. 장 마감 후 NVDA·AVGO·AMD·TSM·MU는 0% 안팎이라 신호가 엇갈려요. 일부 라이브 보도는 칩주 반등 마감을 전해 스크립트 수치와도 맞지 않습니다.",
+ "headline": "📉 하락 우세 58% (상승 42%)",
+ "summary": "오늘 한국 증시 휴장 — 다음 거래일 기준 참고용. 크리스마스이브 미국 단축장에서 나스닥은 올랐지만, 트럼프가 대중 반도체 수출통제 강화 법안에 서명하겠다고 했다는 보도에 SOX는 -0.90%로 밀렸습니다(서명 여부는 미확정). 나스닥100 선물은 +0.44%로 우호적이지만, NVDA·AVGO·AMD·TSM·MU와 EWY가 모두 소폭 약세여서 반도체 투자심리는 다소 위축된 상태입니다.",
  "blocks": [
   {
    "type": "table",
-   "title": "📊 시장 가격 신호 (합성 -0.73% → 상승 32%)",
+   "title": "📊 시장 가격 신호 (합성 -0.38% → 상승 40%)",
    "columns": [
     "지표",
     "직전 종가 대비",
@@ -14,50 +14,50 @@
    "rows": [
     [
      "SOX 지수",
-     "-2.91%",
-     "12/23 16:00 EST"
+     "-0.90%",
+     "12/24 13:00 EST"
     ],
     [
      "나스닥100 선물",
-     "+1.32%",
-     "12/23 16:35 EST"
+     "+0.44%",
+     "12/24 13:00 EST"
     ],
     [
      "NVDA",
-     "+0.04%",
-     "12/23 16:45 EST"
+     "-0.79%",
+     "12/24 16:45 EST"
     ],
     [
      "AVGO",
-     "+0.23%",
-     "12/23 16:45 EST"
+     "-0.48%",
+     "12/24 16:35 EST"
     ],
     [
      "AMD",
-     "+0.07%",
-     "12/23 16:45 EST"
+     "-0.37%",
+     "12/24 16:45 EST"
     ],
     [
      "TSM",
-     "+0.60%",
-     "12/23 16:45 EST"
+     "-0.46%",
+     "12/24 16:40 EST"
     ],
     [
      "MU",
-     "-0.06%",
-     "12/23 16:45 EST"
+     "-0.37%",
+     "12/24 16:45 EST"
     ],
     [
      "EWY",
-     "+0.00%",
-     "12/23 16:20 EST"
+     "-0.59%",
+     "12/24 15:50 EST"
     ]
    ]
   },
   {
    "type": "text",
    "title": "🌙 간밤 한국 야간선물",
-   "text": "12/23 밤 코스피200 야간선물 종가와 등락률은 검색으로 찾지 못했어요. 가장 최근 확인값은 12/22 22:50 기준 775.45pt(-1.27%, 앤트위키)입니다. 개장 전에 실시간 시세를 다시 확인하세요."
+   "text": "코스피200 야간선물 종가와 등락률은 신뢰할 만한 출처에서 확인하지 못했습니다. 크리스마스 휴장으로 다음 거래일은 28일(월)입니다. 참고로 한국 투자자 흐름을 보여주는 EWY는 -0.59%였습니다."
   },
   {
    "type": "table",
@@ -71,18 +71,18 @@
    ],
    "rows": [
     [
-     "SpaceX의 대규모 엔비디아 칩 구매 보도로 NVDA 장중 상승 (금액은 교차 확인 안 됨)",
-     "NVDA, SK하이닉스(HBM)",
+     "FT 보도: SpaceX가 엔비디아 AI칩 구매용으로 약 400억달러 차입 추진",
+     "NVDA, SK하이닉스·삼성전자(HBM)",
      "2",
-     "0.6",
-     "1.2"
+     "0.7",
+     "1.4"
     ],
     [
-     "미·중 무역 휴전 연장 보도 (칩·희토류 갈등은 그대로)",
-     "반도체 전반",
-     "2",
+     "미·중 무역휴전 연장 보도로 관세 확전 우려 완화",
+     "AMD, MU, TSM",
+     "1",
      "0.6",
-     "1.2"
+     "0.6"
     ]
    ]
   },
@@ -98,22 +98,15 @@
    ],
    "rows": [
     [
-     "수출통제현대화법(ECMA) 하원 331-0 통과 후 서명 대기, 중국 보복 경고",
-     "SOX, NVDA, AMD, 장비주",
+     "트럼프, 대중 반도체 수출통제 강화 법안(의회 통과) 서명 의사 보도 — 단일 출처, 미확정",
+     "SOX 전반, NVDA, AMD, MU",
      "3",
-     "0.9",
-     "2.7"
+     "0.6",
+     "1.8"
     ],
     [
-     "수출 규제 우려로 장비주 중심 약세 (12/23 장중)",
-     "장비주, 한미반도체",
-     "2",
-     "0.8",
-     "1.6"
-    ],
-    [
-     "S&P, 엔비디아 신용등급 AA→AA- 강등 여파",
-     "NVDA",
+     "중국, 수출통제 법안에 '단호한 대응' 예고 — 보복 리스크",
+     "MU, 메모리주, 장비주",
      "1",
      "0.7",
      "0.7"
@@ -123,21 +116,21 @@
   {
    "type": "text",
    "title": "🧮 뉴스 점수 계산",
-   "text": "U = 1.2 + 1.2 = 2.4, D = 2.7 + 1.6 + 0.7 = 5.0 → 뉴스 상승 32% / 하락 68%"
+   "text": "U = 1.4 + 0.6 = 2.0, D = 1.8 + 0.7 = 2.5 → 뉴스 상승 44% / 하락 56%"
   },
   {
    "type": "list",
    "title": "🇰🇷 오늘 한국 AI·반도체주 시사점",
    "items": [
-    "ECMA 서명 여부와 중국 대응이 핵심 변수예요. 장비·소부장주(한미반도체 등)의 변동성이 클 수 있습니다.",
-    "SK하이닉스·삼성전자는 SpaceX·엔비디아 수요 기대(HBM)와 규제 리스크가 맞서는 구도예요.",
-    "SOX 약세와 나스닥 선물 강세가 엇갈려요. 장 초반 외국인 수급을 확인한 뒤 대응하는 게 좋습니다. 내일(12/25)은 성탄절 휴장입니다."
+    "수출통제 법안 서명 여부가 핵심 변수입니다. 서명이 확정되면 28일 SK하이닉스·삼성전자·한미반도체에 부담이 될 수 있습니다.",
+    "SpaceX의 대규모 엔비디아 칩 구매 추진은 HBM 수요에 긍정적입니다. 낙폭을 줄여 줄 재료입니다.",
+    "MU·AMD가 1%대 약세를 보여 메모리주 단기 차익실현 압력이 있을 수 있습니다. 휴장 중 나올 뉴스를 확인할 필요가 있습니다."
    ]
   },
   {
    "type": "text",
    "title": "🧮 최종 확률",
-   "text": "뉴스 32% × 0.5 + 시장 신호 32% × 0.5 = 상승 32% / 하락 68%"
+   "text": "뉴스 44% × 0.5 + 시장 신호 40% × 0.5 = 상승 42% / 하락 58%"
   },
   {
    "type": "text",
@@ -147,44 +140,36 @@
  ],
  "sources": [
   {
-   "title": "Chip stocks under pressure as export curbs weigh on equipment makers (NVDA)",
-   "url": "https://seekingalpha.com/news/4686378-chip-stocks-fall-as-export-curbs-weigh-on-equipment-makers?feed_item_type=news"
+   "title": "Wall Street Rallies on Santa Hopes, but Chip Stocks Slip - Seoul Economic Daily",
+   "url": "https://en.sedaily.com/world/2026/12/25/wall-street-rallies-on-santa-hopes-but-chip-stocks-slip"
   },
   {
-   "title": "Stock Market Today Live, December 23, 2026: US and China Extend Their Trade Truce",
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-23-2026"
+   "title": "Stock Market Today Live, December 24, 2026: US Stocks Close Higher on Christmas Eve",
+   "url": "https://stocktitan.net/articles/stock-market-today-live-december-24-2026"
   },
   {
-   "title": "Premarket, December 23, 2026: Core PCE seen at 3.3% as chip bill awaits Trump",
-   "url": "https://premarketdaily.com/2026/12/23/will-trump-sign-the-chip-bill-weighing-on-nvidia-as-pce-inflation-looms/"
+   "title": "Chips export package cleared for Trump's signature",
+   "url": "https://rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature"
   },
   {
-   "title": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating",
-   "url": "https://finance.yahoo.com/markets/article/nvidia-stock-leads-chip-sector-lower-as-house-passes-export-bill-135500219.html"
+   "title": "China vows 'resolute' countermeasures after Congress passes chip export bill",
+   "url": "https://cryptobriefing.com/china-countermeasures-chip-export-controls-act/"
   },
   {
-   "title": "S&P 500 falls 0.42% to 7,318.07 as semiconductor index drops 4.57%",
-   "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-22"
+   "title": "SpaceX Needs $40 Billion To Buy Chips From Nvidia — Here's Why",
+   "url": "https://www.bgr.com/2281034/spacex-needs-40-billion-for-nvidia-chips/"
   },
   {
-   "title": "China warns it will oppose new export controls",
-   "url": "https://siliconangle.com/2026/12/21/china-warns-it-will-oppose-new-export-controls-after-u-s-senate-votes-to-impose-tighter-restrictions-on-chip-sales/"
-  },
-  {
-   "title": "KOSPI shrugs off Wall Street slump as Korean chip stocks stabilize",
-   "url": "https://www.koreatimes.co.kr/economy/20261223/kospi-shrugs-off-wall-street-slump-as-korean-chip-stocks-stabilize"
-  },
-  {
-   "title": "코스피 야간선물 실시간 차트",
-   "url": "https://www.ant.wiki/night"
+   "title": "Why Is NVIDIA Corporation (NVDA) Stock Up +0.43% Today?",
+   "url": "https://tickeron.com/blogs/why-is-nvidia-corporation-nvda-stock-up-0-43-today-74974/"
   }
  ],
- "news_up_pct": 32,
+ "news_up_pct": 44,
  "report": "kr_morning",
  "title": "AI·반도체 한국 아침 브리핑",
- "date": "2026-12-24",
- "generated_kst": "2026-12-24T06:46+09:00",
+ "date": "2026-12-25",
+ "generated_kst": "2026-12-25T06:46+09:00",
  "disclaimer": "확률은 뉴스 점수 기반의 단순 추정치이며 투자 자문이 아닙니다.",
- "final_up": 32,
- "market_up": 32
+ "final_up": 42,
+ "market_up": 40
 }
