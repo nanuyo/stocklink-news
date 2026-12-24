@@ -1,7 +1,7 @@
 {
  "tone": "info",
- "headline": "📅 12/23(수) 실적·지표 — 밤 10시 30분 PCE·GDP·실업수당 동시 발표, AI주 실적 없음",
- "summary": "오늘 밤 22:30(KST)에 11월 PCE, 3분기 GDP 확정치, 내구재 주문, 실업수당청구가 한꺼번에 나옵니다. 근원 PCE 예상치는 전월비 0.2%, 전년비 3.3%입니다. 1월 금리인상 확률이 약 80%로 반영된 상태라 PCE가 가장 큰 변수입니다. AI 관련 종목 실적 발표는 없습니다.",
+ "headline": "📅 12/24(목) 실적·지표 — 오늘 밤은 실업수당청구 하나, 미국장은 새벽 3시 조기 마감",
+ "summary": "오늘 밤 22:30에 나오는 신규 실업수당청구가 유일한 주요 지표입니다. 미국 증시는 크리스마스이브라 13:00 ET(KST 25일 03:00)에 일찍 끝나고, 25일은 휴장입니다. 이 시간대에 확인된 AI주 실적 발표는 없습니다.",
  "blocks": [
   {
    "type": "table",
@@ -15,59 +15,24 @@
    ],
    "rows": [
     [
-     "12/23 22:30 / 08:30",
-     "11월 근원 PCE (전월비 / 전년비)",
-     "+0.2% / 3.3%",
-     "+0.3% / 3.3%",
-     "상"
-    ],
-    [
-     "12/23 22:30 / 08:30",
-     "11월 PCE (전월비 / 전년비)",
-     "0.0% / 3.7%",
-     "+0.3% / 3.8%",
-     "상"
-    ],
-    [
-     "12/23 22:30 / 08:30",
-     "11월 개인소득 / 개인소비",
-     "+0.3% / +0.3%",
-     "+0.7% / +0.3%",
+     "12/24 22:30 / 12/24 08:30",
+     "신규 실업수당청구 (12/19 주간)",
+     "19.0만 건 (ActionForex 기준)",
+     "18.1만 건",
      "중"
     ],
     [
-     "12/23 22:30 / 08:30",
-     "3분기 GDP 확정치 (연율)",
-     "+4.3%",
-     "+4.3%",
+     "12/25 03:00 / 12/24 13:00",
+     "미국 증시 조기 마감 (옵션은 13:15 ET)",
+     "-",
+     "-",
      "중"
     ],
     [
-     "12/23 22:30 / 08:30",
-     "11월 내구재 주문 (예비)",
-     "-0.7% (일부 -0.3%)",
-     "+0.2%",
-     "중"
-    ],
-    [
-     "12/23 22:30 / 08:30",
-     "11월 핵심 자본재 주문",
-     "+0.8%",
-     "+1.2%",
-     "중"
-    ],
-    [
-     "12/23 22:30 / 08:30",
-     "신규 실업수당청구 (12/19 주)",
-     "18.8만",
-     "18.1만",
-     "중"
-    ],
-    [
-     "12/24 00:00 / 12/23 10:00",
-     "11월 신규주택판매 (전월비)",
-     "-5.9%",
-     "+14.2%",
+     "12/25 04:00 / 12/24 14:00",
+     "미국 채권시장 조기 마감 (SIFMA 권고)",
+     "-",
+     "-",
      "하"
     ]
    ]
@@ -88,7 +53,7 @@
      "해당 없음",
      "-",
      "-",
-     "크리스마스 주간이라 AI 종목 실적 발표가 없습니다. MU는 12/17에 이미 발표했습니다."
+     "12/24~25 사이 AI 관련 종목 실적 발표 일정은 확인되지 않았습니다."
     ]
    ]
   },
@@ -96,46 +61,50 @@
    "type": "list",
    "title": "⚠️ 체크포인트",
    "items": [
-    "근원 PCE: 은행별 예상치가 0.21~0.26%로 갈립니다. 0.3%로 반올림되거나 전년비 3.4%가 나오면 1월 금리인상 베팅(약 80%)이 더 커지고, 금리에 민감한 AI·기술주에 부담이 됩니다.",
-    "실업수당청구: 12/24 연방기관 휴무로 하루 앞당겨 오늘 밤 발표됩니다(일부 캘린더는 목요일로 표기). 직전치 18.1만 건은 1969년 이후 최저였습니다. 노동시장이 탄탄하게 나오면 긴축 우려를 키웁니다.",
-    "유동성: 12/24(목)는 미국 증시가 ET 13시(KST 25일 03시)에 조기 마감하고, 12/25는 휴장입니다. 거래가 얇아 지표 결과에 변동성이 커질 수 있습니다."
+    "실업수당청구: 지난주 18.1만 건은 1969년 이후 가장 낮은 수준이었습니다. 다만 일부 주의 전산이 해킹돼 수치가 실제보다 낮게 잡혔을 수 있다는 지적이 있습니다. 이번 주에 크게 반등하는지 봐야 합니다.",
+    "조기 마감: 거래가 적은 반일장이라 작은 뉴스에도 지수가 크게 흔들릴 수 있습니다. 산타랠리가 이어질지 지켜볼 만합니다.",
+    "다음 거래일 미리보기: 12/25(금)은 크리스마스로 휴장이고, 정규장은 12/28(월)에 다시 열립니다."
    ]
   }
  ],
  "sources": [
   {
-   "title": "Key Events This Holiday-Shortened Week: Core PCE, GDP And Durable Goods",
-   "url": "https://www.zerohedge.com/markets/key-events-holiday-shortened-week-core-pce-gdp-and-durable-goods"
+   "title": "ActionForex Economic Calendar Summary 12/21–12/25",
+   "url": "https://www.actionforex.com/economic-calendar/664649-summary-12-21-12-25-2/"
   },
   {
-   "title": "United States: Core PCE inflation seen near peak - Wells Fargo",
-   "url": "https://www.fxstreet.com/news/united-states-core-pce-inflation-seen-near-peak-wells-fargo-202612210950"
+   "title": "TD Economics Upcoming Releases (2026-12-18)",
+   "url": "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-18/upcoming.htm"
   },
   {
-   "title": "PCE and GDP Face Same-Day Test Wednesday — BigGo Finance",
-   "url": "https://finance.biggo.com/news/0f494b17-ed61-462a-af50-3e7763d18c39"
+   "title": "The week ahead: inflation, GDP data close out Christmas week (Finviz)",
+   "url": "https://finviz.com/news/434897/the-week-ahead-inflation-gdp-data-close-out-christmas-week"
   },
   {
-   "title": "Financial Frontier Week Ahead: PCE, Paychex & Christmas Close",
-   "url": "https://kellyabbott1.substack.com/p/financial-frontier-daily-2026-12-20"
+   "title": "US jobless claims fall from 195,000 to 181,000 (StockAnalysis)",
+   "url": "https://stockanalysis.com/news/jobless-claims-december-17-2026/"
   },
   {
-   "title": "US Initial Jobless Claims: Next Release Wednesday, 23 December 2026",
-   "url": "https://www.financecalendar.com/weekly-jobless-claims/"
+   "title": "US initial claims 181K vs 195K estimate (investingLive)",
+   "url": "https://investinglive.com/news/us-initial-claims-for-the-current-week-181k-vs-195k-estimate/"
   },
   {
-   "title": "The Week Ahead: Inflation, GDP Data Close Out Christmas Week - Schaeffer's",
-   "url": "https://www.schaeffersresearch.com/content/news/2026/12/17/the-week-ahead-inflation-gdp-data-close-out-christmas-week"
+   "title": "Hacked state systems cloud initial unemployment claims data (TheStreet Pro)",
+   "url": "https://pro.thestreet.com/market-commentary/hacked-state-systems-cloud-initial-unemployment-claims-data"
   },
   {
-   "title": "US PCE preview: 0.2% or 0.3%? Banks' core inflation forecasts sit on a knife edge",
-   "url": "https://investinglive.com/stocks/us-pce-preview-0-2-or-0-3-banks-core-inflation-forecasts-sit-on-a-knife-edge/"
+   "title": "Is the Stock Market Open on Christmas Eve 2026? (Coinpaper)",
+   "url": "https://coinpaper.com/40841/is-the-stock-market-open-on-christmas-eve-2026-nyse-and-nasdaq-holiday-hours"
+  },
+  {
+   "title": "Finance Calendar – Earnings 2026-12-24",
+   "url": "https://www.financecalendar.com/events/category/earnings-season/day/2026-12-24/"
   }
  ],
  "news_up_pct": null,
  "report": "us_events",
  "title": "AI 미국주식 실적·경제지표 일정",
- "date": "2026-12-23",
- "generated_kst": "2026-12-23T19:40+09:00",
+ "date": "2026-12-24",
+ "generated_kst": "2026-12-24T19:40+09:00",
  "disclaimer": "일정은 변경될 수 있으며 투자 자문이 아닙니다."
 }
