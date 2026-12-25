@@ -1,110 +1,34 @@
 {
- "tone": "info",
- "headline": "📅 12/24(목) 실적·지표 — 오늘 밤은 실업수당청구 하나, 미국장은 새벽 3시 조기 마감",
- "summary": "오늘 밤 22:30에 나오는 신규 실업수당청구가 유일한 주요 지표입니다. 미국 증시는 크리스마스이브라 13:00 ET(KST 25일 03:00)에 일찍 끝나고, 25일은 휴장입니다. 이 시간대에 확인된 AI주 실적 발표는 없습니다.",
- "blocks": [
-  {
-   "type": "table",
-   "title": "🧾 경제지표",
-   "columns": [
-    "시각(KST / ET)",
-    "지표",
-    "예상",
-    "이전",
-    "중요도"
-   ],
-   "rows": [
-    [
-     "12/24 22:30 / 12/24 08:30",
-     "신규 실업수당청구 (12/19 주간)",
-     "19.0만 건 (ActionForex 기준)",
-     "18.1만 건",
-     "중"
-    ],
-    [
-     "12/25 03:00 / 12/24 13:00",
-     "미국 증시 조기 마감 (옵션은 13:15 ET)",
-     "-",
-     "-",
-     "중"
-    ],
-    [
-     "12/25 04:00 / 12/24 14:00",
-     "미국 채권시장 조기 마감 (SIFMA 권고)",
-     "-",
-     "-",
-     "하"
-    ]
-   ]
-  },
-  {
-   "type": "table",
-   "title": "💼 AI주 실적",
-   "columns": [
-    "시각(KST / ET)",
-    "종목",
-    "EPS 예상",
-    "매출 예상",
-    "주목 포인트"
-   ],
-   "rows": [
-    [
-     "-",
-     "해당 없음",
-     "-",
-     "-",
-     "12/24~25 사이 AI 관련 종목 실적 발표 일정은 확인되지 않았습니다."
-    ]
-   ]
-  },
-  {
-   "type": "list",
-   "title": "⚠️ 체크포인트",
-   "items": [
-    "실업수당청구: 지난주 18.1만 건은 1969년 이후 가장 낮은 수준이었습니다. 다만 일부 주의 전산이 해킹돼 수치가 실제보다 낮게 잡혔을 수 있다는 지적이 있습니다. 이번 주에 크게 반등하는지 봐야 합니다.",
-    "조기 마감: 거래가 적은 반일장이라 작은 뉴스에도 지수가 크게 흔들릴 수 있습니다. 산타랠리가 이어질지 지켜볼 만합니다.",
-    "다음 거래일 미리보기: 12/25(금)은 크리스마스로 휴장이고, 정규장은 12/28(월)에 다시 열립니다."
-   ]
-  }
- ],
+ "tone": "holiday",
+ "headline": "오늘 밤 해당 이벤트 없음",
+ "summary": "12/25(금) 크리스마스로 미국 증시가 휴장합니다. 오늘 밤부터 내일 KST 20시(토 06:00 ET)까지 발표되는 AI주 실적과 주요 지표는 없습니다. 다음 주는 휴장 전 마지막 주로 거래가 적고, 12월 FOMC 의사록(12/30 전후 예상, 공식 일정 미확인)과 1/1 신년 휴장이 핵심입니다.",
+ "blocks": [],
  "sources": [
   {
-   "title": "ActionForex Economic Calendar Summary 12/21–12/25",
-   "url": "https://www.actionforex.com/economic-calendar/664649-summary-12-21-12-25-2/"
+   "title": "Stock Market Holidays in 2026: NYSE, NASDAQ and Wall Street Holidays (Kiplinger)",
+   "url": "https://www.kiplinger.com/investing/stock-market-holidays"
   },
   {
-   "title": "TD Economics Upcoming Releases (2026-12-18)",
-   "url": "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-18/upcoming.htm"
+   "title": "NYSE Holidays & Trading Hours",
+   "url": "https://www.nyse.com/trade/hours-calendars"
   },
   {
-   "title": "The week ahead: inflation, GDP data close out Christmas week (Finviz)",
-   "url": "https://finviz.com/news/434897/the-week-ahead-inflation-gdp-data-close-out-christmas-week"
+   "title": "Finder - NYSE holidays",
+   "url": "https://www.finder.com/stock-trading/nyse-holidays"
   },
   {
-   "title": "US jobless claims fall from 195,000 to 181,000 (StockAnalysis)",
-   "url": "https://stockanalysis.com/news/jobless-claims-december-17-2026/"
+   "title": "Fed - Meeting calendars, statements, and minutes (2021-2027)",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
   },
   {
-   "title": "US initial claims 181K vs 195K estimate (investingLive)",
-   "url": "https://investinglive.com/news/us-initial-claims-for-the-current-week-181k-vs-195k-estimate/"
-  },
-  {
-   "title": "Hacked state systems cloud initial unemployment claims data (TheStreet Pro)",
-   "url": "https://pro.thestreet.com/market-commentary/hacked-state-systems-cloud-initial-unemployment-claims-data"
-  },
-  {
-   "title": "Is the Stock Market Open on Christmas Eve 2026? (Coinpaper)",
-   "url": "https://coinpaper.com/40841/is-the-stock-market-open-on-christmas-eve-2026-nyse-and-nasdaq-holiday-hours"
-  },
-  {
-   "title": "Finance Calendar – Earnings 2026-12-24",
-   "url": "https://www.financecalendar.com/events/category/earnings-season/day/2026-12-24/"
+   "title": "Thrive in Markets - Calendar week of 2026-12-28",
+   "url": "https://thriveinmarkets.com/calendar/2026-12-28/"
   }
  ],
  "news_up_pct": null,
  "report": "us_events",
  "title": "AI 미국주식 실적·경제지표 일정",
- "date": "2026-12-24",
- "generated_kst": "2026-12-24T19:40+09:00",
+ "date": "2026-12-25",
+ "generated_kst": "2026-12-25T19:40+09:00",
  "disclaimer": "일정은 변경될 수 있으며 투자 자문이 아닙니다."
 }
