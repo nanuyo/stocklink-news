@@ -1,252 +1,26 @@
 {
- "tone": "up",
- "headline": "🌅 12/24(목) 간밤 미국증시 — 미·중 무역휴전 6개월 연장에 3대 지수 동반 상승, 다우 50,500 돌파",
- "summary": "크리스마스 이브라 오후 1시(ET)에 일찍 마감한 장에서 미·중 무역휴전 연장과 대형 기술주 강세로 다우 +0.86%, S&P 500 +0.71%, 나스닥 +0.63% 올랐습니다. 반도체는 수출통제 법안 부담으로 상대적으로 약했습니다. 25일은 휴장이며 다음 거래일은 12/28(월)입니다.",
- "blocks": [
-  {
-   "type": "table",
-   "title": "📊 주요 지수",
-   "columns": [
-    "지수",
-    "종가",
-    "등락률"
-   ],
-   "rows": [
-    [
-     "다우",
-     "50,539.15",
-     "+0.86%"
-    ],
-    [
-     "S&P 500",
-     "7,430.93",
-     "+0.71%"
-    ],
-    [
-     "나스닥 종합",
-     "25,187.15",
-     "+0.63%"
-    ],
-    [
-     "러셀 2000",
-     "2,701.40",
-     "+0.47%"
-    ],
-    [
-     "필라델피아 반도체(SOX)",
-     "확인 불가",
-     "당일 수치 확인 못함 (주간 약 -4.4%)"
-    ],
-    [
-     "VIX",
-     "약 14.86",
-     "약 -5% (전일 15.68)"
-    ]
-   ]
-  },
-  {
-   "type": "table",
-   "title": "💵 금리·환율·원자재",
-   "columns": [
-    "항목",
-    "값",
-    "변동"
-   ],
-   "rows": [
-    [
-     "미 국채 10년물",
-     "약 5.03%",
-     "보합~+2bp"
-    ],
-    [
-     "미 국채 2년물",
-     "약 4.87%",
-     "소폭 상승"
-    ],
-    [
-     "달러인덱스",
-     "약 106.1~106.4",
-     "출처마다 엇갈림(±0.2%)"
-    ],
-    [
-     "원/달러(야간)",
-     "1,337.0원",
-     "+0.1원"
-    ],
-    [
-     "WTI",
-     "약 $80.8",
-     "약 -0.6%"
-    ],
-    [
-     "금",
-     "약 $3,645",
-     "약 +0.7%"
-    ],
-    [
-     "비트코인",
-     "약 $47,000~48,000",
-     "약 -1.3% (출처마다 차이)"
-    ]
-   ]
-  },
-  {
-   "type": "table",
-   "title": "🔥 주요 종목",
-   "columns": [
-    "종목",
-    "등락률",
-    "이유"
-   ],
-   "rows": [
-    [
-     "마이크로소프트(MSFT)",
-     "+1.43%",
-     "대형주 중 상승 주도"
-    ],
-    [
-     "메타(META)",
-     "+1.77% (장중)",
-     "커뮤니케이션 섹터 강세"
-    ],
-    [
-     "알파벳(GOOGL)",
-     "+1.09% (장중)",
-     "커뮤니케이션 섹터 강세"
-    ],
-    [
-     "애플(AAPL)",
-     "+0.79%",
-     "대형 기술주 동반 상승"
-    ],
-    [
-     "엔비디아(NVDA)",
-     "+0.4~0.7%",
-     "무역 마찰 완화로 AI주 반등"
-    ],
-    [
-     "아마존(AMZN)",
-     "+0.39% (장중)",
-     "대형주 동반 강세"
-    ],
-    [
-     "테슬라(TSLA)",
-     "-0.11%",
-     "보합권"
-    ],
-    [
-     "TSMC(TSM)",
-     "+0.46% (장중)",
-     "휴전 연장으로 대만 증시 강세"
-    ],
-    [
-     "브로드컴(AVGO)",
-     "약 -0.3% (장중)",
-     "반도체 차익실현"
-    ],
-    [
-     "마이크론(MU)",
-     "약 -1.4% (장중)",
-     "수출통제 법안 부담"
-    ],
-    [
-     "AMD",
-     "약세 (-1%대)",
-     "반도체 약세"
-    ],
-    [
-     "마벨·AMAT·인텔·테라다인",
-     "하락",
-     "S&P 500 하락 상위권, 반도체 장비주에 수출통제 우려"
-    ]
-   ]
-  },
-  {
-   "type": "list",
-   "title": "🏭 섹터 동향",
-   "items": [
-    "11개 섹터 모두 상승",
-    "강세: 커뮤니케이션 서비스, 부동산",
-    "상대 약세: IT(상승폭 최하위권), 반도체·데이터센터",
-    "상승 438개 대 하락 60개로 상승 종목이 압도적",
-    "거래량 약 104억 주로 20일 평균(186억 주)보다 크게 적음"
-   ]
-  },
-  {
-   "type": "list",
-   "title": "📰 시장을 움직인 이유",
-   "items": [
-    "미·중 무역휴전 6개월 연장(2027년 7월 10일까지), 중국도 공식 확인",
-    "전날 나온 11월 근원 PCE가 전월 대비 +0.2%로 둔화, 인플레이션 부담 완화",
-    "반도체 수출통제 법안(Export Controls Modernization Act)이 의회를 통과했지만 트럼프 대통령은 아직 서명하지 않음. 트럼프가 신중한 입장이지만 반도체주 부담은 남아 있음",
-    "S&P 500은 11/13 이후 최고 종가. 주간으로는 S&P +1.8%, 다우 +1.95%, 나스닥 +1.2%",
-    "산타 랠리 기간이 시작됐지만, 연휴 직전이라 거래가 얇았음"
-   ]
-  },
-  {
-   "type": "list",
-   "title": "🇰🇷 오늘 한국 증시 시사점",
-   "items": [
-    "반도체: 미·중 휴전 연장은 호재지만 SOX 주간 약세와 수출통제 법안 서명 여부가 변수입니다. 삼성전자·SK하이닉스는 제한적 반등이 예상됩니다",
-    "환율: 야간 1,337원으로 안정적이며, 외국인 수급 부담은 크지 않을 전망입니다",
-    "2차전지·소재: 무역 긴장이 완화된 점은 긍정적이지만 중국의 희토류 규제 가능성은 계속 지켜봐야 합니다 (한국 증시는 25일 성탄절 휴장 후 다음 개장 때 반영)"
-   ]
-  }
- ],
+ "tone": "holiday",
+ "headline": "간밤 미국 증시 휴장 (크리스마스)",
+ "summary": "12월 25일(금, ET) 크리스마스로 미국 증시가 쉬었습니다. 26일은 토요일이라 다음 정규장은 12월 28일(월, ET)이며, 한국 시간으로는 29일(화) 새벽에 마감합니다.",
+ "blocks": [],
  "sources": [
   {
-   "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
-   "url": "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/"
+   "title": "NYSE Holidays & Trading Hours",
+   "url": "https://www.nyse.com/trade/hours-calendars"
   },
   {
-   "title": "Stock market news for Dec. 24, 2026 (CNBC)",
-   "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+   "title": "NYSE Group Announces 2026, 2027 and 2028 Holiday and Early Closings Calendar",
+   "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/"
   },
   {
-   "title": "US stocks close early on Christmas Eve but not without a few gifts for the bulls",
-   "url": "https://investinglive.com/stocks/us-stocks-close-early-on-christmas-eve-but-not-without-a-few-gifts-for-the-bulls/"
-  },
-  {
-   "title": "S&P 500 Takes Off on a Christmas Eve Flight: Stock Market Today (Kiplinger)",
-   "url": "https://www.kiplinger.com/investing/stocks/s-and-p-500-takes-off-on-a-christmas-eve-flight-stock-market-today"
-  },
-  {
-   "title": "Stock Market Midday, Dec. 24 (Motley Fool)",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-midday-dec-24-markets-rally-on-u-s-china-trade-truce-extension/"
-  },
-  {
-   "title": "Big Tech Stocks Rise in Regular Session, META Up 1.77%",
-   "url": "https://longbridge.com/en/news/309694570"
-  },
-  {
-   "title": "US Stocks Close Christmas Eve Higher, All 11 Sectors Up",
-   "url": "https://leprivatebanker.com/2026/12/24/us-stocks-close-christmas-eve-higher-as-sp-500-gains-0-7-to-7431-and-tech-rebound-extends-with-all-11-sectors-up/"
-  },
-  {
-   "title": "U.S. and China extend trade truce by 6 months (NBC News)",
-   "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200"
-  },
-  {
-   "title": "S&P 500 Awaits Trump Chip Call After Cooler 0.2% Core PCE",
-   "url": "https://journalarta.com/en/2026/12/24/sp-500-rebound-runs-on-light-volume-as-trump-weighs-china-chip-curbs/"
-  },
-  {
-   "title": "Chip Index Tumbles 4.6% as U.S. Export Control Bill Clears Congress",
-   "url": "https://en.sedaily.com/world/2026/12/23/chip-index-tumbles-46-percent-as-us-export-control-bill"
-  },
-  {
-   "title": "Christmas Eve Rally Sees Bitcoin, Gold",
-   "url": "https://fxdailyreport.com/christmas-eve-rally-sees-bitcoin-reclaim-50000-gold-climb-1"
-  },
-  {
-   "title": "[12월 24일] 환율 동향 및 전망 (KB Think)",
-   "url": "https://kbthink.com/investment/fx/daily/261224.html"
+   "title": "Stock Market Holidays in 2026: NYSE, NASDAQ and Wall Street Holidays (Kiplinger)",
+   "url": "https://www.kiplinger.com/investing/stock-market-holidays"
   }
  ],
  "news_up_pct": null,
  "report": "us_close",
  "title": "간밤 미국증시 브리핑",
- "date": "2026-12-25",
- "generated_kst": "2026-12-25T07:48+09:00",
+ "date": "2026-12-26",
+ "generated_kst": "2026-12-26T07:48+09:00",
  "disclaimer": "투자 자문이 아닌 정보 요약입니다."
 }
