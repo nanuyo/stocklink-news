@@ -1,11 +1,11 @@
 {
  "tone": "down",
- "headline": "📉 하락 우세 58% (상승 42%)",
- "summary": "오늘 한국 증시 휴장 — 다음 거래일 기준 참고용. 크리스마스이브 미국 단축장에서 나스닥은 올랐지만, 트럼프가 대중 반도체 수출통제 강화 법안에 서명하겠다고 했다는 보도에 SOX는 -0.90%로 밀렸습니다(서명 여부는 미확정). 나스닥100 선물은 +0.44%로 우호적이지만, NVDA·AVGO·AMD·TSM·MU와 EWY가 모두 소폭 약세여서 반도체 투자심리는 다소 위축된 상태입니다.",
+ "headline": "📉 하락 우세 62% (상승 38%)",
+ "summary": "트럼프가 대중 AI칩 수출통제 법안에 서명하겠다고 했고, 중국은 보복을 경고했습니다. 이 수출통제 리스크가 SpaceX의 엔비디아 대량 구매 보도라는 호재보다 큽니다. 미국 마지막 거래일(12/24 조기폐장, 12/25 휴장)에 SOX는 -0.90%, NVDA 등 대형 반도체주는 0.3~0.7% 내렸습니다. 다만 나스닥100 선물은 +0.44%, EWY는 +0.17%로 하락 압력이 크지는 않았습니다.",
  "blocks": [
   {
    "type": "table",
-   "title": "📊 시장 가격 신호 (합성 -0.38% → 상승 40%)",
+   "title": "📊 시장 가격 신호 (합성 -0.29% → 상승 43%)",
    "columns": [
     "지표",
     "직전 종가 대비",
@@ -24,40 +24,40 @@
     ],
     [
      "NVDA",
-     "-0.79%",
-     "12/24 16:45 EST"
+     "-0.68%",
+     "12/24 16:55 EST"
     ],
     [
      "AVGO",
-     "-0.48%",
-     "12/24 16:35 EST"
+     "-0.40%",
+     "12/24 16:55 EST"
     ],
     [
      "AMD",
-     "-0.37%",
-     "12/24 16:45 EST"
+     "-0.29%",
+     "12/24 16:55 EST"
     ],
     [
      "TSM",
-     "-0.46%",
-     "12/24 16:40 EST"
+     "-0.29%",
+     "12/24 16:55 EST"
     ],
     [
      "MU",
      "-0.37%",
-     "12/24 16:45 EST"
+     "12/24 16:55 EST"
     ],
     [
      "EWY",
-     "-0.59%",
-     "12/24 15:50 EST"
+     "+0.17%",
+     "12/24 16:50 EST"
     ]
    ]
   },
   {
    "type": "text",
    "title": "🌙 간밤 한국 야간선물",
-   "text": "코스피200 야간선물 종가와 등락률은 신뢰할 만한 출처에서 확인하지 못했습니다. 크리스마스 휴장으로 다음 거래일은 28일(월)입니다. 참고로 한국 투자자 흐름을 보여주는 EWY는 -0.59%였습니다."
+   "text": "코스피200 야간선물 종가와 등락률은 검색으로 확인하지 못했습니다(12/25 성탄절 휴장). 참고로 12/24 정규장 코스피는 5200선에서 마감했습니다. 미국발 반도체 훈풍으로 올랐지만 외국인 순매도에 상승 폭이 줄었습니다."
   },
   {
    "type": "table",
@@ -71,15 +71,15 @@
    ],
    "rows": [
     [
-     "FT 보도: SpaceX가 엔비디아 AI칩 구매용으로 약 400억달러 차입 추진",
-     "NVDA, SK하이닉스·삼성전자(HBM)",
+     "NYT: SpaceX, 2027년 엔비디아 칩 약 2,500억달러 구매 예정(단일 익명 소식통, 미확인)",
+     "NVDA, SK하이닉스, 삼성전자, 한미반도체",
      "2",
      "0.7",
      "1.4"
     ],
     [
-     "미·중 무역휴전 연장 보도로 관세 확전 우려 완화",
-     "AMD, MU, TSM",
+     "트럼프 '최상위 칩만 대중 수출 제한하면 된다' 시사 → 규제 범위 완화 기대",
+     "NVDA, AMD",
      "1",
      "0.6",
      "0.6"
@@ -98,39 +98,39 @@
    ],
    "rows": [
     [
-     "트럼프, 대중 반도체 수출통제 강화 법안(의회 통과) 서명 의사 보도 — 단일 출처, 미확정",
-     "SOX 전반, NVDA, AMD, MU",
+     "트럼프, 대중 AI칩 수출통제 법안(Export Controls Modernization Act) 서명 의사 표명. 상·하원 만장일치 통과, 동맹국 장비 수출 제한도 포함(서명은 아직 미확인)",
+     "NVDA, AMD, SOX 전반, 장비주, 삼성전자·SK하이닉스",
      "3",
-     "0.6",
-     "1.8"
+     "0.9",
+     "2.7"
     ],
     [
-     "중국, 수출통제 법안에 '단호한 대응' 예고 — 보복 리스크",
-     "MU, 메모리주, 장비주",
-     "1",
-     "0.7",
-     "0.7"
+     "중국 상무부, 법안 발효 시 '단호한 대응'과 '충격 책임은 미국' 경고. 미중 관세휴전 1/10 만료 임박",
+     "SOX 전반, TSM, MU, 한국 메모리",
+     "2",
+     "0.6",
+     "1.2"
     ]
    ]
   },
   {
    "type": "text",
    "title": "🧮 뉴스 점수 계산",
-   "text": "U = 1.4 + 0.6 = 2.0, D = 1.8 + 0.7 = 2.5 → 뉴스 상승 44% / 하락 56%"
+   "text": "U = 1.4 + 0.6 = 2.0, D = 2.7 + 1.2 = 3.9 → 뉴스 상승 34% / 하락 66%"
   },
   {
    "type": "list",
    "title": "🇰🇷 오늘 한국 AI·반도체주 시사점",
    "items": [
-    "수출통제 법안 서명 여부가 핵심 변수입니다. 서명이 확정되면 28일 SK하이닉스·삼성전자·한미반도체에 부담이 될 수 있습니다.",
-    "SpaceX의 대규모 엔비디아 칩 구매 추진은 HBM 수요에 긍정적입니다. 낙폭을 줄여 줄 재료입니다.",
-    "MU·AMD가 1%대 약세를 보여 메모리주 단기 차익실현 압력이 있을 수 있습니다. 휴장 중 나올 뉴스를 확인할 필요가 있습니다."
+    "수출통제 법안 서명이 임박해 장 초반 반도체 투자심리가 위축될 수 있습니다. 특히 동맹국 장비 수출 제한 조항은 중국 공장을 가진 삼성전자·SK하이닉스와 장비주에 부담입니다.",
+    "SpaceX 대량 구매 보도는 엔비디아향 HBM 수요 기대를 받쳐줍니다. SK하이닉스와 한미반도체의 하단을 지지할 수 있습니다.",
+    "미국 대형 반도체주 낙폭이 1% 미만이고 나스닥 선물은 오름세입니다. 급락보다는 외국인 수급과 법안 서명 뉴스에 따라 움직이는 장세가 예상됩니다."
    ]
   },
   {
    "type": "text",
    "title": "🧮 최종 확률",
-   "text": "뉴스 44% × 0.5 + 시장 신호 40% × 0.5 = 상승 42% / 하락 58%"
+   "text": "뉴스 34% × 0.5 + 시장 신호 43% × 0.5 = 상승 38% / 하락 62%"
   },
   {
    "type": "text",
@@ -140,36 +140,44 @@
  ],
  "sources": [
   {
-   "title": "Wall Street Rallies on Santa Hopes, but Chip Stocks Slip - Seoul Economic Daily",
-   "url": "https://en.sedaily.com/world/2026/12/25/wall-street-rallies-on-santa-hopes-but-chip-stocks-slip"
+   "title": "Trump says he will sign bill cracking down on chip exports (Axios)",
+   "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
   },
   {
-   "title": "Stock Market Today Live, December 24, 2026: US Stocks Close Higher on Christmas Eve",
-   "url": "https://stocktitan.net/articles/stock-market-today-live-december-24-2026"
+   "title": "Trump to Sign Bill Restricting China's Access to AI Chips; Beijing Threatens Retaliation (US News/Reuters)",
+   "url": "https://www.usnews.com/news/top-news/articles/2026-12-24/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports"
   },
   {
-   "title": "Chips export package cleared for Trump's signature",
-   "url": "https://rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature"
+   "title": "Trump says he will sign export controls bill into law (CBS News)",
+   "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
   },
   {
-   "title": "China vows 'resolute' countermeasures after Congress passes chip export bill",
-   "url": "https://cryptobriefing.com/china-countermeasures-chip-export-controls-act/"
+   "title": "China: US bears responsibility for shocks if chip bill takes effect (CGTN)",
+   "url": "https://news.cgtn.com/news/2026-12-25/China-US-bears-responsibility-for-shocks-if-chip-bill-takes-effect-1Tawj6zsH5e/share_amp.html"
   },
   {
-   "title": "SpaceX Needs $40 Billion To Buy Chips From Nvidia — Here's Why",
-   "url": "https://www.bgr.com/2281034/spacex-needs-40-billion-for-nvidia-chips/"
+   "title": "China threatens countermeasures over US chip export bill as trade truce nears January 10 expiry",
+   "url": "https://stockanalysis.com/news/china-countermeasures-us-chip-export-bill/"
   },
   {
-   "title": "Why Is NVIDIA Corporation (NVDA) Stock Up +0.43% Today?",
-   "url": "https://tickeron.com/blogs/why-is-nvidia-corporation-nvda-stock-up-0-43-today-74974/"
+   "title": "SpaceX reportedly plans $250 billion Nvidia chip purchase in 2027 (Proactive Investors)",
+   "url": "https://www.proactiveinvestors.com/companies/news/1104041/spacex-reportedly-plans-250-billion-nvidia-chip-purchase-in-2027-1104041.html"
+  },
+  {
+   "title": "지수 선물 시황 - 연휴 앞두고 물가 우려 확산에도 엔비디아 중심으로 투심 개선 (인베스팅닷컴)",
+   "url": "https://kr.investing.com/analysis/article-200460457"
+  },
+  {
+   "title": "[오늘의증시] '산타랠리' 가능할까...미래기금·美반도체 훈풍에 5200피 마감 (이코노미스트)",
+   "url": "https://economist.co.kr/article/view/ecn202612240041"
   }
  ],
- "news_up_pct": 44,
+ "news_up_pct": 34,
  "report": "kr_morning",
  "title": "AI·반도체 한국 아침 브리핑",
- "date": "2026-12-25",
- "generated_kst": "2026-12-25T06:46+09:00",
+ "date": "2026-12-28",
+ "generated_kst": "2026-12-28T06:46+09:00",
  "disclaimer": "확률은 뉴스 점수 기반의 단순 추정치이며 투자 자문이 아닙니다.",
- "final_up": 42,
- "market_up": 40
+ "final_up": 38,
+ "market_up": 43
 }
