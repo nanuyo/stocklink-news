@@ -1,17 +1,158 @@
 {
- "tone": "holiday",
- "headline": "🏖️ 미국 증시 휴장 — 크리스마스(Christmas Day)",
- "summary": "오늘(12/25 금, ET)은 크리스마스라 NYSE·나스닥 모두 하루 종일 휴장입니다. 어제(12/24)는 오후 1시(ET) 조기 마감했고, 다음 정규장은 12/28(월)입니다. 휴장 전 마지막 장에서 반도체주는 소폭 약세였습니다(SOXX -0.34%, NVDA -0.68%). 나스닥100 선물: +0.44% (12/24 13:00 ET 확인).",
+ "tone": "down",
+ "headline": "📉 하락 우세 71% (상승 29%)",
+ "summary": "트럼프 대통령이 12/27(일) 대중 AI 칩 수출통제 법안(Export Controls Modernization Act)을 서명 없이 발효시키겠다고 밝혔습니다. 중국은 보복을 예고했습니다. 이 때문에 반도체주 전반에 부담이 커졌고, SK하이닉스는 HBM4E 양산 소식에도 서울 증시에서 약세였습니다. 나스닥100 선물 -1.38% (12/28 02:50 ET).",
  "blocks": [
   {
-   "type": "list",
-   "title": "⏰ 체크포인트",
-   "items": [
-    "12/25(금) 미국 증시·채권시장 전일 휴장 — 크리스마스",
-    "12/26(토) 정규장 없음(주말)",
-    "12/28(월) 09:30 ET(한국 23:30) 미국 정규장 재개",
-    "2027-01-01(금) 신정 휴장 → 2027-01-04(월) 재개"
+   "type": "table",
+   "title": "📊 시장 가격 신호 (합성 -0.82% → 상승 30%)",
+   "columns": [
+    "지표",
+    "직전 종가 대비",
+    "기준 시각"
+   ],
+   "rows": [
+    [
+     "나스닥100 선물",
+     "-1.38%",
+     "12/28 02:50 EST"
+    ],
+    [
+     "SOXX",
+     "-0.34%",
+     "12/24 16:55 EST"
+    ],
+    [
+     "NVDA",
+     "-0.68%",
+     "12/24 16:55 EST"
+    ],
+    [
+     "AVGO",
+     "-0.40%",
+     "12/24 16:55 EST"
+    ],
+    [
+     "AMD",
+     "-0.29%",
+     "12/24 16:55 EST"
+    ],
+    [
+     "TSM",
+     "-0.29%",
+     "12/24 16:55 EST"
+    ],
+    [
+     "MU",
+     "-0.37%",
+     "12/24 16:55 EST"
+    ],
+    [
+     "TSMC(대만)",
+     "+0.00%",
+     "12/28 13:30 CST"
+    ],
+    [
+     "SK하이닉스",
+     "-3.74%",
+     "12/28 15:00 KST"
+    ],
+    [
+     "ASML(암스테르담)",
+     "+0.76%",
+     "12/24 14:00 CET"
+    ]
    ]
+  },
+  {
+   "type": "table",
+   "title": "📈 상승요인",
+   "columns": [
+    "뉴스",
+    "종목",
+    "영향도",
+    "가중치",
+    "점수"
+   ],
+   "rows": [
+    [
+     "SK하이닉스, 8단 HBM4E 개발 완료·초기 양산 시작 발표(12/27)",
+     "MU, NVDA, AMD, SOX",
+     "2",
+     "0.9",
+     "1.8"
+    ],
+    [
+     "트럼프 '법안 불필요' 언급 → 행정부가 집행을 느슨하게 할 수 있다는 기대(추정)",
+     "NVDA, AMD",
+     "1",
+     "0.5",
+     "0.5"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "📉 하락요인",
+   "columns": [
+    "뉴스",
+    "종목",
+    "영향도",
+    "가중치",
+    "점수"
+   ],
+   "rows": [
+    [
+     "트럼프, 대중 AI 칩·장비 수출통제 법안을 서명 없이 발효시키기로(12/27). 대중 AI 칩 판매 승인권 제한·동맹국 장비 수출 압박·칩 추적 의무",
+     "NVDA, AMD, ASML, TSM, SOX",
+     "3",
+     "1.0",
+     "3.0"
+    ],
+    [
+     "중국 상무부 '단호한 대응조치' 예고, 희토류 수출 제한 검토 보도",
+     "NVDA, ASML, TSM, 반도체 전반",
+     "2",
+     "0.7",
+     "1.4"
+    ],
+    [
+     "SK하이닉스 -2.5~3.7%, 코스피 약세. 외국인 매도·실적 추정치 하향",
+     "MU, SOX",
+     "1",
+     "0.8",
+     "0.8"
+    ],
+    [
+     "NVDA 증권 집단소송(수출통제 준수 관련)·내부통제 지적",
+     "NVDA",
+     "1",
+     "0.6",
+     "0.6"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "title": "🧮 뉴스 점수 계산",
+   "text": "U = 1.8 + 0.5 = 2.3, D = 3.0 + 1.4 + 0.8 + 0.6 = 5.8 → 뉴스 상승 28% / 하락 72%"
+  },
+  {
+   "type": "list",
+   "title": "⏰ 오늘 장중 체크포인트",
+   "items": [
+    "08:30 ET (22:30 KST) 11월 상품수지 예비치",
+    "09:30 ET (23:30 KST) 정규장 개장. 성탄 연휴 뒤 첫 거래일(12/24 이후)이라 거래가 얇음",
+    "10:30 ET (00:30 KST, 12/29) 댈러스 연은 제조업지수",
+    "11:30·13:00 ET 전후 (01:30·03:00 KST, 12/29) 2년·5년물 국채 입찰",
+    "중국 보복 조치 구체화 여부, 수출통제 법안 발효 시점 관련 후속 보도",
+    "주중 일정: 12/30 FOMC 의사록·중국 PMI, 1/1 미국 증시 휴장"
+   ]
+  },
+  {
+   "type": "text",
+   "title": "🧮 최종 확률",
+   "text": "뉴스 28% × 0.5 + 시장 신호 30% × 0.5 = 상승 29% / 하락 71%"
   },
   {
    "type": "text",
@@ -21,22 +162,48 @@
  ],
  "sources": [
   {
-   "title": "NYSE Holidays & Trading Hours",
-   "url": "https://www.nyse.com/trade/hours-calendars?os=io"
+   "title": "Trump says he will let export-control bill become law without his signature",
+   "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
   },
   {
-   "title": "Nasdaq Holiday Trading Hours",
-   "url": "https://www.nasdaq.com/holiday-trading-hours"
+   "title": "Trump Will Not Sign China AI Chip Bill but Will Let It Become Law",
+   "url": "https://www.usnews.com/news/politics/articles/2026-12-27/trump-says-he-will-let-export-control-bill-become-law-without-his-signature"
   },
   {
-   "title": "Stock Market Holidays in 2026: NYSE, NASDAQ and Wall Street Holidays (Kiplinger)",
-   "url": "https://www.kiplinger.com/investing/stock-market-holidays"
+   "title": "Stock futures fall ahead of final trading week of 2026: Live updates",
+   "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+  },
+  {
+   "title": "Why is SK Hynix stock sliding today?",
+   "url": "https://ca.investing.com/news/stock-market-news/why-is-sk-hynix-stock-sliding-today-93CH-5029231"
+  },
+  {
+   "title": "US Stock Futures Fall as Trump Backs AI Chip Export Curbs Bill",
+   "url": "https://en.bloomingbit.io/feed/news/127451"
+  },
+  {
+   "title": "China vows retaliatory moves over U.S. chip export bill (NVDA)",
+   "url": "https://seekingalpha.com/news/4686745-china-vows-retaliatory-moves-over-us-chip-export-bill?feed_item_type=news"
+  },
+  {
+   "title": "NVDA investor alert (class action)",
+   "url": "https://stockhouse.com/news/press-releases/2026/12/27/nvda-investor-alert-nvidia-corporation-investors-with-substantial-losses"
+  },
+  {
+   "title": "Weekly Event Calendar 12/27/2026-12/31/2026",
+   "url": "https://investrade.com/weekly-event-calendar-12-27-2026-12-31-2026/"
+  },
+  {
+   "title": "Week Ahead - Dec 28th",
+   "url": "https://tradingeconomics.com/articles/12242026175241.htm"
   }
  ],
- "news_up_pct": null,
+ "news_up_pct": 28,
  "report": "us_premarket",
  "title": "미국장 개장 전 AI·반도체 브리핑",
- "date": "2026-12-25",
- "generated_kst": "2026-12-25T17:00+09:00",
- "disclaimer": "확률은 뉴스 점수 기반의 단순 추정치이며 투자 자문이 아닙니다."
+ "date": "2026-12-28",
+ "generated_kst": "2026-12-28T17:00+09:00",
+ "disclaimer": "확률은 뉴스 점수 기반의 단순 추정치이며 투자 자문이 아닙니다.",
+ "final_up": 29,
+ "market_up": 30
 }
