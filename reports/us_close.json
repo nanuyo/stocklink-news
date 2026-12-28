@@ -1,26 +1,257 @@
 {
- "tone": "holiday",
- "headline": "간밤 미국 증시 휴장 (크리스마스)",
- "summary": "12월 25일(금, ET) 크리스마스로 미국 증시가 쉬었습니다. 26일은 토요일이라 다음 정규장은 12월 28일(월, ET)이며, 한국 시간으로는 29일(화) 새벽에 마감합니다.",
- "blocks": [],
+ "tone": "down",
+ "headline": "🌅 [12/28(월)] 간밤 미국증시 — AI칩 수출규제 법안·미국의 쿠바 공습에 기술주 약세, 3대 지수 소폭 하락",
+ "summary": "AI칩 수출 통제 법안이 1월 2일 법제화될 전망이고 미국이 쿠바를 공습하면서 나스닥이 0.38% 내렸습니다. 다만 장중 낙폭을 대부분 회복했고, 필라델피아 반도체지수(SOX)는 장비주 강세로 0.8% 올랐습니다.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "📊 주요 지수",
+   "columns": [
+    "지수",
+    "종가",
+    "등락률"
+   ],
+   "rows": [
+    [
+     "다우",
+     "50,481.92",
+     "-0.11%"
+    ],
+    [
+     "S&P 500",
+     "7,418.97",
+     "-0.16%"
+    ],
+    [
+     "나스닥 종합",
+     "25,090.63",
+     "-0.38%"
+    ],
+    [
+     "러셀 2000",
+     "2,692.19",
+     "-0.34%"
+    ],
+    [
+     "필라델피아 반도체(SOX)",
+     "종가 확인 불가",
+     "+0.8%"
+    ],
+    [
+     "VIX",
+     "15.43",
+     "+4.1%"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "💵 금리·환율·원자재",
+   "columns": [
+    "항목",
+    "값",
+    "변동"
+   ],
+   "rows": [
+    [
+     "미 국채 10년물",
+     "5.04%",
+     "+1bp"
+    ],
+    [
+     "미 국채 2년물",
+     "확인 불가 (입찰 낙찰금리 4.864%)",
+     "2024년 5월 이후 최고 낙찰"
+    ],
+    [
+     "달러인덱스",
+     "약 106.4 (장중)",
+     "+0.3%"
+    ],
+    [
+     "원/달러(야간)",
+     "확인 불가",
+     "-"
+    ],
+    [
+     "WTI",
+     "$80.12",
+     "-1.0%"
+    ],
+    [
+     "금",
+     "$3,607",
+     "-1.1%"
+    ],
+    [
+     "비트코인",
+     "$48,645",
+     "-1.8%"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "🔥 주요 종목",
+   "columns": [
+    "종목",
+    "등락률",
+    "이유"
+   ],
+   "rows": [
+    [
+     "엔비디아",
+     "보합",
+     "수출규제로 장중 -1%대, 이후 회복"
+    ],
+    [
+     "애플",
+     "-0.6%",
+     "대형주 차익 매도"
+    ],
+    [
+     "마이크로소프트",
+     "-0.6%",
+     "대형주 약세"
+    ],
+    [
+     "아마존",
+     "-0.1%",
+     "보합권"
+    ],
+    [
+     "알파벳",
+     "-1.2%",
+     "통신서비스 업종 약세 주도"
+    ],
+    [
+     "메타",
+     "-1.1%",
+     "통신서비스 업종 약세"
+    ],
+    [
+     "테슬라",
+     "-1.95%",
+     "쿠바 리스크·AI 불확실성"
+    ],
+    [
+     "브로드컴",
+     "+1.4%",
+     "반도체 반등"
+    ],
+    [
+     "AMD",
+     "종가 확인 불가",
+     "장 초반 하락 (프리마켓 -1.9%)"
+    ],
+    [
+     "TSMC",
+     "확인 불가",
+     "-"
+    ],
+    [
+     "마이크론",
+     "-1.8%",
+     "수출규제 우려, 중국 CXMT 제재 명단 제외 검토로 경쟁 부담"
+    ],
+    [
+     "ASML",
+     "+4.3%",
+     "장비주 강세"
+    ],
+    [
+     "램리서치",
+     "+3.8%",
+     "장비주 강세"
+    ],
+    [
+     "뉴포트리스에너지",
+     "+26.7%",
+     "FLNG 1 생산 재개"
+    ],
+    [
+     "고프로",
+     "+25.9%",
+     "스타맨 옵티컬과 합병 준비"
+    ],
+    [
+     "크리티컬메탈스",
+     "+19%",
+     "중국의 희토류 보복 가능성 베팅"
+    ],
+    [
+     "USA 레어어스",
+     "+13%",
+     "희토류 테마"
+    ],
+    [
+     "모더나",
+     "-6.4%",
+     "S&P 최대 낙폭, 도이체방크의 밸류에이션 지적"
+    ]
+   ]
+  },
+  {
+   "type": "list",
+   "title": "🏭 섹터 동향",
+   "items": [
+    "강세: 에너지 +0.5%로 1위 (셰브론·엑슨)",
+    "강세: 필수소비재 (달러트리 +4.3%, 달러제너럴 +3.5%)",
+    "약세: 통신서비스 -1%로 최하위 (알파벳·메타)",
+    "약세: 기술·임의소비재 장중 -0.7%, 금융 -0.1%로 7일 연속 상승 마감",
+    "천연가스 선물 -14%로 2월 이후 최악, EQT·익스팬드에너지 약세"
+   ]
+  },
+  {
+   "type": "list",
+   "title": "🌙 장 마감 후 실적·시간외",
+   "items": [
+    "주요 실적 발표 없음 (S&P 500 기업 발표 0곳)"
+   ]
+  },
+  {
+   "type": "list",
+   "title": "📰 시장을 움직인 이유",
+   "items": [
+    "AI칩 수출통제 법안: 트럼프가 서명하지 않되 거부권도 쓰지 않아 1월 2일 법제화 예정, 중국은 희토류 보복을 시사",
+    "미국이 아바나항 군사시설을 정밀 타격(드론·미사일 프로그램 겨냥), 항공·여행주 약세",
+    "11월 상품 무역적자 1,627억 달러로 사상 최대 (예상 1,456억), AI 장비 수입 급증",
+    "2년물·5년물 국채 입찰 부진, 10년물 금리 5%대 유지",
+    "연준 발언 없음, 12월 FOMC 의사록은 수요일 공개"
+   ]
+  },
+  {
+   "type": "list",
+   "title": "🇰🇷 오늘 한국 증시 시사점",
+   "items": [
+    "반도체: 수출규제 법제화와 메모리 약세(마이크론 -1.8%, 장중 SK하이닉스 ADR 약 -4%)로 삼성전자·SK하이닉스에 부담, 다만 장비주 강세는 소부장에 우호적",
+    "희토류·소재: 중국 보복 우려로 희토류 관련주에 테마성 수급 가능",
+    "2차전지: 테슬라 -2%, 원자재 약세로 관련주 투자심리 약화 가능"
+   ]
+  }
+ ],
  "sources": [
   {
-   "title": "NYSE Holidays & Trading Hours",
-   "url": "https://www.nyse.com/trade/hours-calendars"
+   "title": "How major US stock indexes fared Monday 12/28/2026",
+   "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-monday-12-28-2026/"
   },
   {
-   "title": "NYSE Group Announces 2026, 2027 and 2028 Holiday and Early Closings Calendar",
-   "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/"
+   "title": "Stock market today: Dow, S&P 500, Nasdaq slip, pressured by chip curb concerns and US attack on Cuba",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
   },
   {
-   "title": "Stock Market Holidays in 2026: NYSE, NASDAQ and Wall Street Holidays (Kiplinger)",
-   "url": "https://www.kiplinger.com/investing/stock-market-holidays"
+   "title": "Stock Market Today, Dec. 28: Stocks Slip as Tensions with Cuba and New AI Chip Export Curbs Weigh on Tech",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/"
+  },
+  {
+   "title": "Stock Market Today: December 28, 2026",
+   "url": "https://pro.thestreet.com/stock-market-today/2026-12-28"
   }
  ],
  "news_up_pct": null,
  "report": "us_close",
  "title": "간밤 미국증시 브리핑",
- "date": "2026-12-26",
- "generated_kst": "2026-12-26T07:48+09:00",
+ "date": "2026-12-29",
+ "generated_kst": "2026-12-29T07:48+09:00",
  "disclaimer": "투자 자문이 아닌 정보 요약입니다."
 }
