@@ -1,34 +1,103 @@
 {
- "tone": "holiday",
- "headline": "오늘 밤 해당 이벤트 없음",
- "summary": "12/25(금) 크리스마스로 미국 증시가 휴장합니다. 오늘 밤부터 내일 KST 20시(토 06:00 ET)까지 발표되는 AI주 실적과 주요 지표는 없습니다. 다음 주는 휴장 전 마지막 주로 거래가 적고, 12월 FOMC 의사록(12/30 전후 예상, 공식 일정 미확인)과 1/1 신년 휴장이 핵심입니다.",
- "blocks": [],
+ "tone": "info",
+ "headline": "📅 12/28(월) 실적·지표 — 연말 한산, 오늘 밤은 상품무역수지·댈러스 연은 지수뿐",
+ "summary": "오늘 밤(KST 22:30)에는 11월 상품무역수지 속보치가, 자정 넘어(00:30)에는 댈러스 연은 제조업지수가 나옵니다. 이번 주에는 AI 관련 대형주 실적이 없고, 가장 큰 이벤트는 수요일(12/30) 14:00 ET, 한국 시각 12/31 04:00에 나오는 FOMC 의사록입니다.",
+ "blocks": [
+  {
+   "type": "table",
+   "title": "🧾 경제지표",
+   "columns": [
+    "시각(KST / ET)",
+    "지표",
+    "예상",
+    "이전",
+    "중요도"
+   ],
+   "rows": [
+    [
+     "12/28 22:30 / 12/28 08:30",
+     "11월 상품무역수지 속보치(도·소매 재고 동시 발표)",
+     "-1,497억~-1,457억 달러(범위)",
+     "-1,495억 달러(10월, 예상 -1,330억)",
+     "중"
+    ],
+    [
+     "12/29 00:30 / 12/28 10:30",
+     "12월 댈러스 연은 제조업지수",
+     "미확인",
+     "6.8(11월)",
+     "하"
+    ],
+    [
+     "12/29 03:00경 / 12/28 13:00경",
+     "미 국채 2년물(690억)·5년물(700억) 입찰 결과",
+     "-",
+     "-",
+     "하"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "💼 AI주 실적",
+   "columns": [
+    "시각(KST / ET)",
+    "종목",
+    "EPS 예상",
+    "매출 예상",
+    "주목 포인트"
+   ],
+   "rows": [
+    [
+     "-",
+     "해당 없음",
+     "-",
+     "-",
+     "이번 주에는 대형주·지수 영향 종목의 실적 발표가 없음(Ennis·SIFCO 등 소형주만)"
+    ]
+   ]
+  },
+  {
+   "type": "list",
+   "title": "⚠️ 체크포인트",
+   "items": [
+    "상품무역수지: 10월 적자는 AI 관련 수입 급증으로 19개월 만에 최대였습니다. 11월에도 반도체·서버 수입이 이어지는지 확인할 필요가 있습니다.",
+    "국채 입찰: 연준이 12월에 금리를 4.00~4.25%로 올렸고, 시장은 1월 추가 인상 확률을 약 83~85%로 봅니다. 2·5년물 입찰 수요가 약하면 금리가 오르고 기술주에 부담이 될 수 있습니다.",
+    "FOMC 의사록: 수요일(12/30) 14:00 ET, 한국 시각 12/31 04:00에 나옵니다. 이번 주 최대 변수이고, 1월 인상 신호가 있는지가 관건입니다.",
+    "다음 거래일 미리보기: 12/29(화) 09:00 ET, 한국 시각 23:00에 케이스-실러 주택가격지수가 나오고, 같은 날 FHFA 주택가격지수와 댈러스 연은 서비스업지수도 나옵니다. 1/1(금)은 새해 첫날로 휴장입니다."
+   ]
+  }
+ ],
  "sources": [
   {
-   "title": "Stock Market Holidays in 2026: NYSE, NASDAQ and Wall Street Holidays (Kiplinger)",
-   "url": "https://www.kiplinger.com/investing/stock-market-holidays"
-  },
-  {
-   "title": "NYSE Holidays & Trading Hours",
-   "url": "https://www.nyse.com/trade/hours-calendars"
-  },
-  {
-   "title": "Finder - NYSE holidays",
-   "url": "https://www.finder.com/stock-trading/nyse-holidays"
-  },
-  {
-   "title": "Fed - Meeting calendars, statements, and minutes (2021-2027)",
-   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
-  },
-  {
-   "title": "Thrive in Markets - Calendar week of 2026-12-28",
+   "title": "Economic Calendar Week of Dec 28, 2026 (ThriveInMarkets)",
    "url": "https://thriveinmarkets.com/calendar/2026-12-28/"
+  },
+  {
+   "title": "Week Ahead - Dec 28th (Trading Economics)",
+   "url": "https://tradingeconomics.com/articles/12242026175241.htm"
+  },
+  {
+   "title": "Weekly Economic Calendar 28th - 1st January 2027 (Newsquawk)",
+   "url": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"
+  },
+  {
+   "title": "US Goods Trade Balance Advance (Oct) -149.50B vs. Exp. -133B (Newsquawk)",
+   "url": "https://www.newsquawk.com/headlines/us-goods-trade-balance-advance-oct--14950b-vs-exp--133b-prev--13508b"
+  },
+  {
+   "title": "Advance Economic Indicators Report, October 2026 (Census)",
+   "url": "https://www.census.gov/econ/indicators/2026/advance_report2610.pdf"
+  },
+  {
+   "title": "AI imports push goods trade gap to 19-month high (TheStreet)",
+   "url": "https://pro.thestreet.com/market-commentary/ai-imports-push-goods-trade-gap-to-19-month-high-well-above-forecasts"
   }
  ],
  "news_up_pct": null,
  "report": "us_events",
  "title": "AI 미국주식 실적·경제지표 일정",
- "date": "2026-12-25",
- "generated_kst": "2026-12-25T19:40+09:00",
+ "date": "2026-12-28",
+ "generated_kst": "2026-12-28T19:40+09:00",
  "disclaimer": "일정은 변경될 수 있으며 투자 자문이 아닙니다."
 }
