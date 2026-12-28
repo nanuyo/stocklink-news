@@ -1,11 +1,11 @@
 {
  "tone": "down",
- "headline": "📉 하락 우세 62% (상승 38%)",
- "summary": "트럼프가 대중 AI칩 수출통제 법안에 서명하겠다고 했고, 중국은 보복을 경고했습니다. 이 수출통제 리스크가 SpaceX의 엔비디아 대량 구매 보도라는 호재보다 큽니다. 미국 마지막 거래일(12/24 조기폐장, 12/25 휴장)에 SOX는 -0.90%, NVDA 등 대형 반도체주는 0.3~0.7% 내렸습니다. 다만 나스닥100 선물은 +0.44%, EWY는 +0.17%로 하락 압력이 크지는 않았습니다.",
+ "headline": "📉 하락 우세 58% (상승 42%)",
+ "summary": "트럼프가 대중 AI칩 수출통제 강화 법안을 서명 없이 발효시키겠다고 밝혀 하락 재료가 우세합니다. 메모리주(MU·SK하이닉스 ADR)가 특히 약했습니다. 다만 SOX는 ASML 강세로 +0.84% 반등 마감했고, 나스닥100 선물은 -0.25%, 주요 반도체주 시간외는 소폭 약세여서 가격 신호는 혼조입니다.",
  "blocks": [
   {
    "type": "table",
-   "title": "📊 시장 가격 신호 (합성 -0.29% → 상승 43%)",
+   "title": "📊 시장 가격 신호 (합성 +0.22% → 상승 56%)",
    "columns": [
     "지표",
     "직전 종가 대비",
@@ -14,50 +14,50 @@
    "rows": [
     [
      "SOX 지수",
-     "-0.90%",
-     "12/24 13:00 EST"
+     "+0.84%",
+     "12/28 16:00 EST"
     ],
     [
      "나스닥100 선물",
-     "+0.44%",
-     "12/24 13:00 EST"
+     "-0.25%",
+     "12/28 16:35 EST"
     ],
     [
      "NVDA",
-     "-0.68%",
-     "12/24 16:55 EST"
+     "-0.20%",
+     "12/28 16:46 EST"
     ],
     [
      "AVGO",
-     "-0.40%",
-     "12/24 16:55 EST"
+     "-0.09%",
+     "12/28 16:40 EST"
     ],
     [
      "AMD",
-     "-0.29%",
-     "12/24 16:55 EST"
+     "-0.34%",
+     "12/28 16:45 EST"
     ],
     [
      "TSM",
-     "-0.29%",
-     "12/24 16:55 EST"
+     "-0.13%",
+     "12/28 16:40 EST"
     ],
     [
      "MU",
-     "-0.37%",
-     "12/24 16:55 EST"
+     "-0.20%",
+     "12/28 16:45 EST"
     ],
     [
      "EWY",
-     "+0.17%",
-     "12/24 16:50 EST"
+     "-0.03%",
+     "12/28 16:28 EST"
     ]
    ]
   },
   {
    "type": "text",
    "title": "🌙 간밤 한국 야간선물",
-   "text": "코스피200 야간선물 종가와 등락률은 검색으로 확인하지 못했습니다(12/25 성탄절 휴장). 참고로 12/24 정규장 코스피는 5200선에서 마감했습니다. 미국발 반도체 훈풍으로 올랐지만 외국인 순매도에 상승 폭이 줄었습니다."
+   "text": "코스피200 야간선물 확정 종가는 확인하지 못했습니다. 한 시세 페이지에 12/29 05:08 기준 784.7(+0.77%)로 나오지만 신뢰도가 낮아 참고만 하세요. 국내 기사(EBN)는 쿠바 공습, 반도체 규제, 배당락 때문에 변동성이 커질 수 있다고 봤습니다."
   },
   {
    "type": "table",
@@ -71,18 +71,18 @@
    ],
    "rows": [
     [
-     "NYT: SpaceX, 2027년 엔비디아 칩 약 2,500억달러 구매 예정(단일 익명 소식통, 미확인)",
-     "NVDA, SK하이닉스, 삼성전자, 한미반도체",
+     "SOX +0.84% 반등 마감(9825.07), ASML ADR +4.28%",
+     "SOX·ASML·장비주",
      "2",
-     "0.7",
-     "1.4"
+     "1.0",
+     "2.0"
     ],
     [
-     "트럼프 '최상위 칩만 대중 수출 제한하면 된다' 시사 → 규제 범위 완화 기대",
-     "NVDA, AMD",
+     "브로드컴 +1.44%, AMD +0.63% 상승 마감",
+     "AVGO·AMD",
      "1",
-     "0.6",
-     "0.6"
+     "1.0",
+     "1.0"
     ]
    ]
   },
@@ -98,86 +98,107 @@
    ],
    "rows": [
     [
-     "트럼프, 대중 AI칩 수출통제 법안(Export Controls Modernization Act) 서명 의사 표명. 상·하원 만장일치 통과, 동맹국 장비 수출 제한도 포함(서명은 아직 미확인)",
-     "NVDA, AMD, SOX 전반, 장비주, 삼성전자·SK하이닉스",
+     "트럼프, 대중 AI칩 수출통제 강화 법안(Export Controls Modernization Act) 서명 없이 발효 허용 방침",
+     "NVDA·AMD·AVGO·ASML 등 섹터 전체",
      "3",
-     "0.9",
-     "2.7"
+     "1.0",
+     "3.0"
     ],
     [
-     "중국 상무부, 법안 발효 시 '단호한 대응'과 '충격 책임은 미국' 경고. 미중 관세휴전 1/10 만료 임박",
-     "SOX 전반, TSM, MU, 한국 메모리",
+     "메모리주 약세: 마이크론 -1.81%, SK하이닉스 ADR -2.37%",
+     "MU·SK하이닉스·삼성전자",
+     "2",
+     "0.9",
+     "1.8"
+    ],
+    [
+     "중국의 보복 경고(자국 기업 보호 조치 예고)",
+     "반도체 전반",
      "2",
      "0.6",
      "1.2"
+    ],
+    [
+     "미국의 쿠바 공습으로 위험회피 확산, 나스닥 -0.38%",
+     "기술주 전반",
+     "1",
+     "0.9",
+     "0.9"
+    ],
+    [
+     "CXMT 펜타곤 리스트 제외 보도(미확인, 마이크론 경쟁 우려)",
+     "MU·메모리",
+     "1",
+     "0.5",
+     "0.5"
     ]
    ]
   },
   {
    "type": "text",
    "title": "🧮 뉴스 점수 계산",
-   "text": "U = 1.4 + 0.6 = 2.0, D = 2.7 + 1.2 = 3.9 → 뉴스 상승 34% / 하락 66%"
+   "text": "U = 2.0 + 1.0 = 3.0, D = 3.0 + 1.8 + 1.2 + 0.9 + 0.5 = 7.4 → 뉴스 상승 29% / 하락 71%"
   },
   {
    "type": "list",
    "title": "🇰🇷 오늘 한국 AI·반도체주 시사점",
    "items": [
-    "수출통제 법안 서명이 임박해 장 초반 반도체 투자심리가 위축될 수 있습니다. 특히 동맹국 장비 수출 제한 조항은 중국 공장을 가진 삼성전자·SK하이닉스와 장비주에 부담입니다.",
-    "SpaceX 대량 구매 보도는 엔비디아향 HBM 수요 기대를 받쳐줍니다. SK하이닉스와 한미반도체의 하단을 지지할 수 있습니다.",
-    "미국 대형 반도체주 낙폭이 1% 미만이고 나스닥 선물은 오름세입니다. 급락보다는 외국인 수급과 법안 서명 뉴스에 따라 움직이는 장세가 예상됩니다."
+    "SK하이닉스 ADR(-2.37%)과 마이크론(-1.81%)이 약해 SK하이닉스·삼성전자는 장 초반 약세 압력이 예상됩니다.",
+    "수출통제 법안 발효가 확실해져 중국 대응(보복 조치)에 따라 외국인 반도체 수급이 바뀔 수 있습니다.",
+    "ASML 강세와 SOX 반등은 한미반도체 등 장비주에 일부 완충 역할을 할 수 있습니다. 배당락 영향도 함께 보세요."
    ]
   },
   {
    "type": "text",
    "title": "🧮 최종 확률",
-   "text": "뉴스 34% × 0.5 + 시장 신호 43% × 0.5 = 상승 38% / 하락 62%"
+   "text": "뉴스 29% × 0.5 + 시장 신호 56% × 0.5 = 상승 42% / 하락 58%"
   },
   {
    "type": "text",
    "title": "🎯 최근 적중률",
-   "text": "최근 20회 최종 확률 적중 60% (12/20) · 뉴스만 45% (9/20) · 시장 신호만 60% (12/20)"
+   "text": "최근 20회 최종 확률 적중 65% (13/20) · 뉴스만 50% (10/20) · 시장 신호만 60% (12/20)"
   }
  ],
  "sources": [
   {
-   "title": "Trump says he will sign bill cracking down on chip exports (Axios)",
-   "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
+   "title": "뉴욕증시, 반도체 수출통제·쿠바 공습에 하락…나스닥 0.38%↓ (뉴스핌)",
+   "url": "https://www.newspim.com/news/view/20261229000017"
   },
   {
-   "title": "Trump to Sign Bill Restricting China's Access to AI Chips; Beijing Threatens Retaliation (US News/Reuters)",
-   "url": "https://www.usnews.com/news/top-news/articles/2026-12-24/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports"
+   "title": "[뉴욕증시] 美 쿠바 공습·대중 반도체 규제에 일제히 하락 (아시아경제)",
+   "url": "https://view.asiae.co.kr/article/2026122906321497047"
   },
   {
-   "title": "Trump says he will sign export controls bill into law (CBS News)",
-   "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/"
+   "title": "Stock market today: Dow, S&P 500, Nasdaq slip, pressured by chip curb concerns and US attack on Cuba (Yahoo Finance)",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
   },
   {
-   "title": "China: US bears responsibility for shocks if chip bill takes effect (CGTN)",
-   "url": "https://news.cgtn.com/news/2026-12-25/China-US-bears-responsibility-for-shocks-if-chip-bill-takes-effect-1Tawj6zsH5e/share_amp.html"
+   "title": "Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps (Yahoo Finance)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-nvidia-micron-fall-125729311.html"
   },
   {
-   "title": "China threatens countermeasures over US chip export bill as trade truce nears January 10 expiry",
-   "url": "https://stockanalysis.com/news/china-countermeasures-us-chip-export-bill/"
+   "title": "Stock market news for Dec. 28, 2026 (CNBC)",
+   "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
   },
   {
-   "title": "SpaceX reportedly plans $250 billion Nvidia chip purchase in 2027 (Proactive Investors)",
-   "url": "https://www.proactiveinvestors.com/companies/news/1104041/spacex-reportedly-plans-250-billion-nvidia-chip-purchase-in-2027-1104041.html"
+   "title": "Trump set to sign bill seeking AI chip curbs on China: What we know (Al Jazeera)",
+   "url": "https://aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
   },
   {
-   "title": "지수 선물 시황 - 연휴 앞두고 물가 우려 확산에도 엔비디아 중심으로 투심 개선 (인베스팅닷컴)",
-   "url": "https://kr.investing.com/analysis/article-200460457"
+   "title": "쿠바 공습에 반도체 규제까지…코스피, 배당락 겹쳐 변동성 확대 (EBN)",
+   "url": "https://www.ebn.co.kr/news/articleView.html?idxno=1735347"
   },
   {
-   "title": "[오늘의증시] '산타랠리' 가능할까...미래기금·美반도체 훈풍에 5200피 마감 (이코노미스트)",
-   "url": "https://economist.co.kr/article/view/ecn202612240041"
+   "title": "코스피200 야간선물 실시간 시세 (참고용)",
+   "url": "https://www.prekospi.com/"
   }
  ],
- "news_up_pct": 34,
+ "news_up_pct": 29,
  "report": "kr_morning",
  "title": "AI·반도체 한국 아침 브리핑",
- "date": "2026-12-28",
- "generated_kst": "2026-12-28T06:46+09:00",
+ "date": "2026-12-29",
+ "generated_kst": "2026-12-29T06:46+09:00",
  "disclaimer": "확률은 뉴스 점수 기반의 단순 추정치이며 투자 자문이 아닙니다.",
- "final_up": 38,
- "market_up": 43
+ "final_up": 42,
+ "market_up": 56
 }
