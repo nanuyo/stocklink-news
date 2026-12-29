@@ -1,7 +1,7 @@
 {
  "tone": "info",
- "headline": "📅 12/28(월) 실적·지표 — 연말 한산, 오늘 밤은 상품무역수지·댈러스 연은 지수뿐",
- "summary": "오늘 밤(KST 22:30)에는 11월 상품무역수지 속보치가, 자정 넘어(00:30)에는 댈러스 연은 제조업지수가 나옵니다. 이번 주에는 AI 관련 대형주 실적이 없고, 가장 큰 이벤트는 수요일(12/30) 14:00 ET, 한국 시각 12/31 04:00에 나오는 FOMC 의사록입니다.",
+ "headline": "📅 12/29(화) 실적·지표 — 주택가격 지표만 있는 조용한 연말장, AI주 실적 없음",
+ "summary": "오늘 밤은 케이스-실러·FHFA 주택가격과 댈러스 연은 서비스업 지수 정도만 나옵니다. 비중 큰 이벤트인 FOMC 의사록은 이 시간창 밖인 12/31(목) 04:00 KST에 공개됩니다.",
  "blocks": [
   {
    "type": "table",
@@ -15,24 +15,24 @@
    ],
    "rows": [
     [
-     "12/28 22:30 / 12/28 08:30",
-     "11월 상품무역수지 속보치(도·소매 재고 동시 발표)",
-     "-1,497억~-1,457억 달러(범위)",
-     "-1,495억 달러(10월, 예상 -1,330억)",
+     "12/29 23:00 / 12/29 09:00",
+     "S&P 케이스-실러 20개 도시 주택가격(10월, 전년비)",
+     "+2.4%",
+     "+2.6%",
      "중"
     ],
     [
-     "12/29 00:30 / 12/28 10:30",
-     "12월 댈러스 연은 제조업지수",
-     "미확인",
-     "6.8(11월)",
+     "12/29 23:00 / 12/29 09:00",
+     "FHFA 주택가격지수(10월)",
+     "확인 불가",
+     "확인 불가",
      "하"
     ],
     [
-     "12/29 03:00경 / 12/28 13:00경",
-     "미 국채 2년물(690억)·5년물(700억) 입찰 결과",
-     "-",
-     "-",
+     "12/30 00:30 / 12/29 10:30",
+     "댈러스 연은 서비스업 지수(12월)",
+     "확인 불가",
+     "확인 불가",
      "하"
     ]
    ]
@@ -53,7 +53,7 @@
      "해당 없음",
      "-",
      "-",
-     "이번 주에는 대형주·지수 영향 종목의 실적 발표가 없음(Ennis·SIFCO 등 소형주만)"
+     "연말이라 AI 대형주 실적 발표 없음"
     ]
    ]
   },
@@ -61,43 +61,43 @@
    "type": "list",
    "title": "⚠️ 체크포인트",
    "items": [
-    "상품무역수지: 10월 적자는 AI 관련 수입 급증으로 19개월 만에 최대였습니다. 11월에도 반도체·서버 수입이 이어지는지 확인할 필요가 있습니다.",
-    "국채 입찰: 연준이 12월에 금리를 4.00~4.25%로 올렸고, 시장은 1월 추가 인상 확률을 약 83~85%로 봅니다. 2·5년물 입찰 수요가 약하면 금리가 오르고 기술주에 부담이 될 수 있습니다.",
-    "FOMC 의사록: 수요일(12/30) 14:00 ET, 한국 시각 12/31 04:00에 나옵니다. 이번 주 최대 변수이고, 1월 인상 신호가 있는지가 관건입니다.",
-    "다음 거래일 미리보기: 12/29(화) 09:00 ET, 한국 시각 23:00에 케이스-실러 주택가격지수가 나오고, 같은 날 FHFA 주택가격지수와 댈러스 연은 서비스업지수도 나옵니다. 1/1(금)은 새해 첫날로 휴장입니다."
+    "케이스-실러(23:00 KST): 예상 +2.4%로 둔화 전망. 집값 둔화가 이어지는지, 금리 인상 부담이 주택에 미치는지 확인.",
+    "연말 얇은 거래량: 트레이딩이코노믹스는 거래가 적어 AI 관련 뉴스에 시장이 민감할 수 있다고 봄. S&P500은 10월 고점 대비 5% 넘게 하락한 상태.",
+    "시간창 밖 FOMC 의사록: 12/31(목) 04:00 KST(12/30 14:00 ET). 12월 25bp 인상(4.00~4.25%)이 만장일치였는데, 그 안에 매파 의견이 얼마나 있었는지 주목. 1월 인상 확률은 약 85%로 반영돼 있음.",
+    "다음 일정: 12/31(목) 미국 신규 실업수당청구. 1/1(금)은 새해 휴장."
    ]
   }
  ],
  "sources": [
   {
-   "title": "Economic Calendar Week of Dec 28, 2026 (ThriveInMarkets)",
-   "url": "https://thriveinmarkets.com/calendar/2026-12-28/"
+   "title": "Weekly Economic Calendar 28th - 1st January 2027 (Newsquawk)",
+   "url": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"
+  },
+  {
+   "title": "Primer: FOMC Minutes due Wednesday December 30th (Newsquawk)",
+   "url": "https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est"
   },
   {
    "title": "Week Ahead - Dec 28th (Trading Economics)",
    "url": "https://tradingeconomics.com/articles/12242026175241.htm"
   },
   {
-   "title": "Weekly Economic Calendar 28th - 1st January 2027 (Newsquawk)",
-   "url": "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027"
+   "title": "TD Economics Upcoming Releases (2026-12-24)",
+   "url": "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-24/upcoming.htm"
   },
   {
-   "title": "US Goods Trade Balance Advance (Oct) -149.50B vs. Exp. -133B (Newsquawk)",
-   "url": "https://www.newsquawk.com/headlines/us-goods-trade-balance-advance-oct--14950b-vs-exp--133b-prev--13508b"
+   "title": "US Consumer Confidence Retreated in December (PR Newswire, 12/22 기발표)",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261222ny25571/us-consumer-confidence-retreated-in-december"
   },
   {
-   "title": "Advance Economic Indicators Report, October 2026 (Census)",
-   "url": "https://www.census.gov/econ/indicators/2026/advance_report2610.pdf"
-  },
-  {
-   "title": "AI imports push goods trade gap to 19-month high (TheStreet)",
-   "url": "https://pro.thestreet.com/market-commentary/ai-imports-push-goods-trade-gap-to-19-month-high-well-above-forecasts"
+   "title": "Earnings Calendar (Investing.com)",
+   "url": "https://uk.investing.com/earnings-calendar/"
   }
  ],
  "news_up_pct": null,
  "report": "us_events",
  "title": "AI 미국주식 실적·경제지표 일정",
- "date": "2026-12-28",
- "generated_kst": "2026-12-28T19:40+09:00",
+ "date": "2026-12-29",
+ "generated_kst": "2026-12-29T19:40+09:00",
  "disclaimer": "일정은 변경될 수 있으며 투자 자문이 아닙니다."
 }
