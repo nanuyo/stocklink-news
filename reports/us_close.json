@@ -1,7 +1,7 @@
 {
  "tone": "down",
- "headline": "🌅 [12/29(화)] 간밤 미국증시 — 미 국채 10년물 5.1% 돌파와 AI 우려에 기술주 약세, 나스닥 -0.6%",
- "summary": "7년물 국채 입찰이 부진해 10년물 금리가 5.1%를 넘었습니다. AI 투자 회의론과 대중 반도체 규제 우려가 겹쳐 나스닥 -0.61%, SOX -1.9%로 마감했고, 마이크론은 7거래일째 하락했습니다.",
+ "headline": "🌅 [12/30(수)] 간밤 미국증시 — 연준 의사록 '추가 금리인상' 시사에 3대 지수 3일 연속 하락",
+ "summary": "12월 FOMC 의사록에서 거의 모든 위원이 추가 인상이 적절하다고 봤습니다. 이에 다우는 1% 내리며 5만선을 내줬고 나스닥은 0.83% 하락했습니다. 반도체(SOX -1.49%)와 소형주(러셀 -1.53%)가 특히 약했습니다.",
  "blocks": [
   {
    "type": "table",
@@ -14,33 +14,33 @@
    "rows": [
     [
      "다우",
-     "50,455.94",
-     "-0.05%"
+     "49,962.51",
+     "-0.98%"
     ],
     [
      "S&P 500",
-     "7,393.40",
-     "-0.34%"
+     "7,331.44",
+     "-0.84%"
     ],
     [
      "나스닥 종합",
-     "24,936.33",
-     "-0.61%"
+     "24,729.82",
+     "-0.83%"
     ],
     [
      "러셀 2000",
-     "2,686.33",
-     "-0.2%"
+     "2,645.17",
+     "-1.53%"
     ],
     [
      "필라델피아 반도체(SOX)",
-     "확인 불가",
-     "-1.9%"
+     "9,491.35",
+     "-1.49%"
     ],
     [
      "VIX",
-     "15.43(미확정)",
-     "장중 17.29까지 상승"
+     "16.82",
+     "+8.17%"
     ]
    ]
   },
@@ -55,38 +55,38 @@
    "rows": [
     [
      "미 국채 10년물",
-     "약 5.06%",
-     "장중 5.105%, 12/4 이후 최고"
+     "5.06%",
+     "-1bp (장중 5.08%, 약 4주 최고)"
     ],
     [
      "미 국채 2년물",
-     "약 4.87~4.89%",
-     "전날 2년물 입찰 4.864%(2024년 5월 이후 최고)"
+     "4.83%",
+     "-2bp"
     ],
     [
      "달러인덱스",
-     "106.46(장중)",
-     "+0.06%"
+     "약 107",
+     "+0.2% (의사록 직후 소폭 약세)"
     ],
     [
-     "원/달러",
-     "1,333원(29일 주간 종가)",
-     "-7원 / 야간 종가 확인 불가"
+     "원/달러(야간)",
+     "확인 불가",
+     "-"
     ],
     [
      "WTI",
-     "$79.77(장중)",
-     "-0.15%"
+     "약 $76~77",
+     "-2.4~-3% (미 원유재고 예상 밖 증가)"
     ],
     [
-     "금",
-     "$3,610.8(선물, 장중)",
-     "+0.21%"
+     "금(선물)",
+     "$3,532.40",
+     "-0.9%"
     ],
     [
      "비트코인",
-     "약 $48,200",
-     "24시간 -1.25%"
+     "약 $48,850~49,665",
+     "+1.7~+3.2% (출처별 차이)"
     ]
    ]
   },
@@ -101,38 +101,58 @@
    "rows": [
     [
      "엔비디아(NVDA)",
-     "-1.2%",
-     "AI 투자 회의론, 대중 반도체 규제법"
+     "-2.46%",
+     "1월 시행 칩 수출통제법 우려, 하루 시총 약 750억달러 증발"
     ],
     [
-     "알파벳(GOOGL)",
-     "-1.6%",
-     "대형 기술주 차익실현"
+     "메타(META)",
+     "-2.34%",
+     "금리 상승에 따른 기술주 매도"
     ],
     [
-     "마이크로소프트(MSFT)",
-     "-0.4%",
-     "기술주 전반 약세"
+     "테슬라(TSLA)",
+     "+0.86%",
+     "약세장 속 소폭 상승"
+    ],
+    [
+     "애플(AAPL)",
+     "약 -0.9%",
+     "삼성에 메모리 대금 약 30% 더 지급 합의 보도(장 마감 직전 기준)"
+    ],
+    [
+     "브로드컴(AVGO)",
+     "약 -1.0%",
+     "오라클 157억달러 칩 구매 자금을 브로드컴이 댄다는 디인포메이션 보도(장 마감 직전 기준)"
     ],
     [
      "마이크론(MU)",
-     "-4.54%",
-     "7일 연속 하락, $712.4. 펜타곤이 CXMT를 중국 군사기업 명단에서 빼며 경쟁 우려"
+     "약 -2.0%",
+     "8거래일 연속 하락, 메모리 가격 둔화·CXMT 경쟁 우려(장 마감 직전 기준)"
     ],
     [
-     "KLA·램리서치·AMAT",
-     "-1.1~-1.5%(장전)",
-     "반도체 장비주 동반 약세"
+     "MSFT·GOOGL·AMZN·AMD·TSM",
+     "확인 불가",
+     "구글은 제미나이 코드 도난 이슈"
     ],
     [
-     "모더나(MRNA)",
-     "+6.9%",
-     "S&P 500 상승률 1위"
+     "블랙베리(BB)",
+     "+12.77%",
+     "AI 해킹 우려로 보안주 동반 강세(장중 기준)"
     ],
     [
-     "옥타(OKTA)",
-     "약 +5%",
-     "급등"
+     "크라우드스트라이크(CRWD)",
+     "+4.61%",
+     "제미나이 코드 도난·와이오밍 비상사태 등 사이버보안 수요 기대(장중 기준)"
+    ],
+    [
+     "코어위브(CRWV)",
+     "-4.68%",
+     "AI 인프라주 약세"
+    ],
+    [
+     "USA 레어어스(USAR)",
+     "-8.39%",
+     "급락(장중 기준)"
     ]
    ]
   },
@@ -140,87 +160,79 @@
    "type": "list",
    "title": "🏭 섹터 동향",
    "items": [
-    "11개 섹터 대부분 하락, S&P 500 종목의 약 58%가 내림",
-    "약세: 정보기술 -0.7%, 반도체·고밸류 기술주",
-    "강세: 장중 에너지가 유일한 상승 섹터(유가는 소폭 하락)",
-    "중국 전기차·희토류 관련주 강세(샤오펑 주도)"
+    "약세: 기술·반도체가 하락을 주도했습니다(SOX -1.49%, 램리서치 -2.97%, ARM -2.44%).",
+    "약세: 소형주(러셀2000 -1.53%)가 가장 부진했습니다.",
+    "강세: 사이버보안(CRWD·OKTA·ZS·PANW·FTNT)이 거의 유일하게 올랐습니다.",
+    "시장 폭: 추적 대형주 44개 중 8개만 상승, 36개 하락"
    ]
   },
   {
    "type": "list",
    "title": "📰 시장을 움직인 이유",
    "items": [
-    "7년물 440억달러 입찰 부진: 낙찰금리 4.985%, 3년 만의 최대 테일, 응찰률 2.296(2021년 이후 최저)",
-    "10년물 금리 5.105%로 12/4 이후 최고 → 고밸류 성장주 압박",
-    "부채로 조달하는 AI 인프라 투자의 수익성 의문 지속",
-    "중국의 첨단 칩 접근을 막는 법이 트럼프 서명 없이 발효 예정 → 반도체 규제 우려",
-    "미군의 쿠바 공습으로 지정학 불안이 이어지고, S&P 500 '데드크로스' 경계"
+    "12월 FOMC 의사록: 거의 모든 위원이 추가 인상이 적절하다고 봤습니다. 일부는 25bp보다 큰 인상 가능성도 언급했습니다.",
+    "의사록상 2% 물가 목표 진전은 '정체'됐고, 위원 18명 중 17명이 2027년 말 금리를 현 수준(4.00~4.25%)보다 높게 봤습니다.",
+    "10년물 금리가 장중 5.08%까지 올라 주식 밸류에이션 부담이 커졌습니다.",
+    "미국 칩 수출통제법 시행(새해)과 미국의 쿠바 공습 등 정책·지정학 리스크가 겹쳤습니다.",
+    "미 원유재고가 감소 예상과 달리 약 500만배럴 늘어 유가가 2~3% 떨어졌습니다. 1/1 신정 휴장 전 연말 거래는 한산했습니다."
    ]
   },
   {
    "type": "list",
    "title": "🇰🇷 오늘 한국 증시 시사점",
    "items": [
-    "반도체: SOX -1.9%, 마이크론 -4.5%, SK하이닉스 ADR 약세 → 삼성전자·SK하이닉스와 장비주 약세 출발 가능",
-    "금리·환율: 미 10년물 5%대 고착 → 성장주·2차전지 등 고밸류 업종 부담, 원화 약세 압력 주의",
-    "AI·대중 규제 이슈: 미중 반도체 갈등이 커지면 메모리 업황 우려가 확대될 수 있음. 연말 수급 장세로 변동성도 예상"
+    "반도체: SOX 하락, 마이크론 8일 연속 하락, 엔비디아 수출통제 우려로 SK하이닉스·삼성전자에 부담입니다. 다만 애플의 삼성 메모리 단가 30% 인상 보도는 메모리 가격 측면에서 우호적입니다.",
+    "금리·성장주: 미 10년물 5%대와 2027년 추가 인상 시사는 외국인 수급과 성장주(인터넷·바이오)에 부담입니다.",
+    "2차전지: 테슬라 소폭 상승(+0.86%)은 긍정적이지만, 소형주 급락과 위험회피 분위기로 탄력은 제한될 수 있습니다."
    ]
   }
  ],
  "sources": [
   {
-   "title": "How major US stock indexes fared Tuesday 12/29/2026",
-   "url": "https://krmg.com/2026/12/29/how-major-us-stock-indexes-fared-tuesday-12-29-2026/"
+   "title": "How major US stock indexes fared Wednesday 12/30/2026 (AP/US News)",
+   "url": "https://www.usnews.com/news/business/articles/2026-12-30/how-major-us-stock-indexes-fared-wednesday-12-30-2026"
   },
   {
-   "title": "Stock market today: Dow, S&P 500, Nasdaq decline as Micron leads chip stocks lower, Treasury yields rise",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+   "title": "How major US stock indexes fared Wednesday 12/30/2026 (Yahoo Finance)",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html"
   },
   {
-   "title": "US stocks end lower as AI worries, rising yields stir caution",
-   "url": "https://www.freemalaysiatoday.com/category/business/2026/12/30/us-stocks-end-lower-as-ai-worries-rising-yields-stir-caution"
+   "title": "Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
   },
   {
-   "title": "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution",
-   "url": "https://www.marketscreener.com/news/s-p-500-nasdaq-end-lower-as-ai-worries-rising-yields-stir-caution-ce7959d8dd8cf120"
+   "title": "S&P 500 falls 0.84% to 7,331.44 as major indexes log third straight losing session",
+   "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-30"
   },
   {
-   "title": "U.S. Stocks Close Lower amid Rising Treasury Yields and Renewed AI Worries",
-   "url": "https://www.tipranks.com/news/u-s-stocks-close-lower-amid-rising-treasury-yields-and-renewed-ai-worries"
+   "title": "Stocks slide for third straight day as Fed minutes confirm 2027 rate-hike path",
+   "url": "https://ceoeconomy.com/article/stocks-slide-for-third-straight-day-as-fed-minutes-confirm-2027-rate-h"
   },
   {
-   "title": "Stock Market Today Live, December 29, 2026: Tech Stocks Drag the Market Lower",
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+   "title": "Stock Market Today: Dow Drops 493 Points on Fed Minutes",
+   "url": "https://pomegra.io/news/stock-market-today-dow-drops-493-points-on-fed-minutes"
   },
   {
-   "title": "Terrible 7 Year Auction Closes Out 2026",
-   "url": "https://zerohedge.com/markets/terrible-7-year-auction-closes-out-2026-biggest-tail-3-years-lowest-foreign-demand-2021"
+   "title": "Fed minutes: Almost all participants see further rate hikes as appropriate",
+   "url": "https://investinglive.com/central-banks/fed-minutes-almost-all-participants-see-further-rate-hikes-as-appropriate/"
   },
   {
-   "title": "US futures edge lower as 10-year yield holds at 5.06% before 7-year sale",
-   "url": "https://mlq.ai/news/us-futures-edge-lower-as-10-year-yield-holds-at-506-before-7-year-sale/"
+   "title": "US stocks slide for third straight day ahead of the release of Fed minutes - The Korea Times",
+   "url": "https://www.koreatimes.co.kr/world/20261231/us-stocks-slide-for-third-straight-day-ahead-of-the-release-of-fed-minutes"
   },
   {
-   "title": "Bitcoin Risks $45K Slide as US 10-Year Treasury Yield Hits 5.103%",
-   "url": "https://finscans.com/news/2026/12/29/bitcoin-risks-45k-slide-as-us-10-year-treasury-yield-hits"
+   "title": "Micron Stock Slips for 8th Straight Day: What's Going On? - Benzinga",
+   "url": "https://benzinga.com/trading-ideas/movers/26/12/64516709/micron-stock-slips-for-8th-straight-day-whats-going-on"
   },
   {
-   "title": "미국증시, 나스닥 0.62% 하락…마이크론·SK하이닉스 ADR 약세",
-   "url": "https://topstarnews.net/news/articleView.html?idxno=16313279"
-  },
-  {
-   "title": "마이크론 7일째 하락…중국발 변수에 기술주 약세",
-   "url": "https://m.news.nate.com/view/20261230n02790"
-  },
-  {
-   "title": "US stock market today, December 29: Chinese EV and rare earth stocks rally",
-   "url": "https://businessupturn.com/usa/money/us-markets/us-stock-market-today-december-29-chinese-ev-and-rare-earth-stocks-rally-with-xpeng-leading-gains/"
+   "title": "World shares stay down after Fed minutes, oil drops as US inventories rise",
+   "url": "https://www.marketscreener.com/news/world-shares-stay-down-after-fed-minutes-oil-drops-as-us-inventories-rise-ce7959d8d08ff522"
   }
  ],
  "news_up_pct": null,
  "report": "us_close",
  "title": "간밤 미국증시 브리핑",
- "date": "2026-12-30",
- "generated_kst": "2026-12-30T07:48+09:00",
+ "date": "2026-12-31",
+ "generated_kst": "2026-12-31T07:48+09:00",
  "disclaimer": "투자 자문이 아닌 정보 요약입니다."
 }
