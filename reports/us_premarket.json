@@ -1,11 +1,11 @@
 {
- "tone": "up",
- "headline": "📈 상승 우세 60% (하락 40%)",
- "summary": "어제(ET) 장 마감 뒤 새로 확인된 AI·반도체 대형 뉴스는 없습니다. 1월 1일 시행될 대중국 AI칩 수출통제법과 중국 보복 우려가 이어지는 부담입니다. 다만 어제 SOX가 장중 하락을 딛고 +0.84%로 마감했고, 밤사이 아시아·유럽 반도체도 올랐습니다(SK하이닉스 +2.03%, TSMC +0.94%, ASML +2.06%). 시간외에서는 SOXX +0.24%, NVDA -0.03%로 보합권입니다. 나스닥100 선물 +0.18%(12/29 02:45 ET).",
+ "tone": "down",
+ "headline": "📉 하락 우세 62% (상승 38%)",
+ "summary": "밤사이 새로 나온 대형 호재는 없었습니다. 대중 수출통제법이 1/1 시행을 앞두고 있고, 메모리 가격 정점 우려와 미 10년물 5%대 금리가 부담입니다. 한국에서는 SK하이닉스(-2.85%)와 삼성전자(-2.76%)가 약했습니다. 반면 TSMC 대만 본주는 +1.64%로 마감했고, 시간외 SOXX·AVGO·TSM은 소폭 올랐습니다. 나스닥100 선물 +0.25% (12/30 02:45 ET).",
  "blocks": [
   {
    "type": "table",
-   "title": "📊 시장 가격 신호 (합성 +0.42% → 상승 60%)",
+   "title": "📊 시장 가격 신호 (합성 +0.08% → 상승 52%)",
    "columns": [
     "지표",
     "직전 종가 대비",
@@ -14,53 +14,53 @@
    "rows": [
     [
      "나스닥100 선물",
-     "+0.18%",
-     "12/29 02:45 EST"
+     "+0.25%",
+     "12/30 02:45 EST"
     ],
     [
      "SOXX",
-     "+0.24%",
-     "12/28 19:55 EST"
+     "+0.09%",
+     "12/29 19:55 EST"
     ],
     [
      "NVDA",
-     "-0.03%",
-     "12/28 19:55 EST"
+     "-0.19%",
+     "12/29 19:55 EST"
     ],
     [
      "AVGO",
-     "+0.21%",
-     "12/28 19:55 EST"
+     "+0.26%",
+     "12/29 19:55 EST"
     ],
     [
      "AMD",
-     "+0.23%",
-     "12/28 19:55 EST"
+     "+0.14%",
+     "12/29 19:55 EST"
     ],
     [
      "TSM",
-     "+0.14%",
-     "12/28 19:55 EST"
+     "+0.36%",
+     "12/29 19:55 EST"
     ],
     [
      "MU",
-     "+0.22%",
-     "12/28 19:55 EST"
+     "+0.05%",
+     "12/29 19:55 EST"
     ],
     [
      "TSMC(대만)",
-     "+0.94%",
-     "12/29 13:30 CST"
+     "+1.64%",
+     "12/30 13:30 CST"
     ],
     [
      "SK하이닉스",
-     "+2.03%",
-     "12/29 15:00 KST"
+     "-2.85%",
+     "12/30 15:00 KST"
     ],
     [
      "ASML(암스테르담)",
-     "+2.06%",
-     "12/28 17:30 CET"
+     "-0.06%",
+     "12/29 17:30 CET"
     ]
    ]
   },
@@ -76,18 +76,11 @@
    ],
    "rows": [
     [
-     "12/28 SOX, 장중 하락 딛고 +0.84% 마감. 장비주 주도(ASML·램리서치 약 +4%). 마감 전 뉴스라 가중치를 낮춤",
-     "SOX, ASML, LRCX",
-     "1",
-     "0.6",
-     "0.6"
-    ],
-    [
-     "TSMC 2027년 선단공정 5~10% 가격 인상 보도(공식 발표 아님)",
-     "TSM",
-     "1",
-     "0.5",
-     "0.5"
+     "TSMC 대만 본주 +1.64% 마감, 장 초반 약세를 딛고 반등",
+     "TSM, SOX",
+     "2",
+     "0.7",
+     "1.4"
     ]
    ]
   },
@@ -103,84 +96,95 @@
    ],
    "rows": [
     [
-     "트럼프, 서명 없이 수출통제현대화법 발효 허용. 1/1 시행. 중국은 희토류 수출 제한 등 대응 경고",
-     "NVDA, AMD, MU, ARM, 장비주",
+     "대중 첨단칩·장비 수출 제한법 금요일(1/1) 시행 예정, 이미 일부 반영",
+     "NVDA, AMD, 장비주",
+     "3",
+     "0.6",
+     "1.8"
+    ],
+    [
+     "메모리 가격 정점 우려 지속(전일 MU -4.5%), 한국 SK하이닉스 -2.85%·삼성전자 -2.76%",
+     "MU, SK하이닉스, 삼성",
+     "2",
+     "0.8",
+     "1.6"
+    ],
+    [
+     "미 10년물 금리 5.06%와 AI 투자 회의론으로 기술주 부담",
+     "MSFT, ORCL, NVDA 등",
      "2",
      "0.7",
      "1.4"
-    ],
-    [
-     "오픈AI 매출 성장 둔화 보도(12/28)",
-     "MSFT, ORCL, NVDA",
-     "1",
-     "0.5",
-     "0.5"
     ]
    ]
   },
   {
    "type": "text",
    "title": "🧮 뉴스 점수 계산",
-   "text": "U = 0.6 + 0.5 = 1.1, D = 1.4 + 0.5 = 1.9 → 뉴스 상승 37% / 하락 63%. 밤사이 새 뉴스가 없어 모두 12/28 장중 이전 이슈이고 가중치를 낮췄습니다."
+   "text": "U = 1.4, D = 1.8 + 1.6 + 1.4 = 4.8 → 뉴스 상승 23% / 하락 77%"
   },
   {
    "type": "list",
    "title": "⏰ 오늘 장중 체크포인트",
    "items": [
-    "미국 정규장 개장 09:30 ET (KST 23:30)",
-    "중국 상무부의 수출통제법 대응 발표 여부(1/1 시행 전)",
-    "마이크론 등 메모리주 반등 여부(12/28 유일하게 -1.4% 하락)",
-    "연말이라 거래량이 적어 변동성이 커질 수 있음",
-    "주요 AI·반도체 실적 일정 없음(검색으로 확인된 일정 없음)"
+    "미국 정규장 09:30–16:00 ET (KST 12/30 23:30 – 12/31 06:00)",
+    "미 10년물 금리가 5% 위에 머무는지 확인",
+    "MU 등 메모리주가 전일 급락 뒤 반등하는지 확인",
+    "12/31 올해 마지막 거래일, 1/1 신년 휴장",
+    "1/1 대중 칩 수출통제법 시행 전 관련 뉴스 확인"
    ]
   },
   {
    "type": "text",
    "title": "🧮 최종 확률",
-   "text": "뉴스 확률 없음(근거 부족) → 시장 신호만 사용: 상승 60%"
+   "text": "뉴스 23% × 0.5 + 시장 신호 52% × 0.5 = 상승 38% / 하락 62%"
   },
   {
    "type": "text",
    "title": "🎯 최근 적중률",
-   "text": "최근 19회 최종 확률 적중 47% (9/19) · 뉴스만 45% (9/20) · 시장 신호만 50% (10/20)"
+   "text": "최근 19회 최종 확률 적중 42% (8/19) · 뉴스만 45% (9/20) · 시장 신호만 45% (9/20)"
   }
  ],
  "sources": [
   {
-   "title": "Stocks close lower on Cuba and China curbs, but the chip index rose 0.8%",
-   "url": "https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026"
+   "title": "Stock market today: Dow, S&P 500, Nasdaq decline as Micron leads chip stocks lower, Treasury yields rise",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
   },
   {
-   "title": "Chip stocks slide premarket as China export bill nears law, with Nvidia down 2.5%",
-   "url": "https://stockanalysis.com/news/chip-stocks-fall-premarket-chip-bill-law/"
+   "title": "Stock Market Today, Dec. 29: Nasdaq Slides as Micron Leads Tech Sell-Off and Treasury Yields Rise",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/"
   },
   {
-   "title": "Markets News, Dec. 28, 2026: Major Indexes Fall to Start Holiday-Shortened Week",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-futures-fall-135250883.html"
+   "title": "investingLive Asia-Pacific market news: Chip shares sink Seoul",
+   "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-sink-seoul/"
   },
   {
-   "title": "Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom",
-   "url": "https://finance.yahoo.com/technology/articles/nvidia-amd-micron-stocks-leads-181511186.html"
+   "title": "Asian shares are mixed after a pullback in major tech stocks drags Wall St lower (AP)",
+   "url": "https://wtop.com/world/2026/12/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/"
   },
   {
-   "title": "China weighs broader rare earth export curbs in showdown over U.S. chip bill (Reuters)",
-   "url": "https://www.bnnbloomberg.ca/business/international/2026/12/23/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"
+   "title": "코스피, 1.16% 내린 5177.80으로 폐장…올해 22.87% 상승",
+   "url": "https://news.nate.com/view/20261230n22953"
   },
   {
-   "title": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
-   "url": "https://broadbandbreakfast.com/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/"
+   "title": "거침없이 달린 코스피…5000선 지키고 올해 마침표",
+   "url": "https://www.hankyung.com/article/2026123014066"
   },
   {
-   "title": "TSMC eyes price hikes of up to 25 percent in 2027",
-   "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-eyes-price-hikes-of-up-to-25-percent-on-chip-production-services-in-2027-report-claims-plans-to-raise-baseline-prices-by-5-percent-to-10-percent-on-advanced-nodes"
+   "title": "Asian stocks sink as Trump to allow US chip bill to become law",
+   "url": "https://www.france24.com/en/live-news/20261228-asian-stocks-sink-as-trump-to-allow-us-chip-bill-to-become-law"
+  },
+  {
+   "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+   "url": "https://www.opb.org/article/2026/12/22/heres-whats-in-the-new-bill-limiting-nvidia-chip-sales-to-china/"
   }
  ],
- "news_up_pct": 37,
+ "news_up_pct": 23,
  "report": "us_premarket",
  "title": "미국장 개장 전 AI·반도체 브리핑",
- "date": "2026-12-29",
- "generated_kst": "2026-12-29T17:00+09:00",
+ "date": "2026-12-30",
+ "generated_kst": "2026-12-30T17:00+09:00",
  "disclaimer": "확률은 뉴스 점수 기반의 단순 추정치이며 투자 자문이 아닙니다.",
- "final_up": 60,
- "market_up": 60
+ "final_up": 38,
+ "market_up": 52
 }
