@@ -1,11 +1,11 @@
 {
  "tone": "down",
- "headline": "📉 하락 우세 64% (상승 36%)",
- "summary": "오늘 한국 증시 휴장 — 다음 거래일 기준 참고용. 내년 1월 1일 발효되는 미국 AI칩 대중 수출금지법과 금리 부담이 오라클·브로드컴 OpenAI 칩 자금조달, 구글 TPU 증산 같은 호재보다 무겁습니다. 직전 미국장에서 SOX는 -1.49%로 약세였습니다. NVDA·MU는 시간외에서 소폭 하락했고 나스닥100 선물은 데이터가 없습니다.",
+ "headline": "📉 하락 우세 76% (상승 24%)",
+ "summary": "오늘 한국 증시 휴장 — 다음 거래일 기준 참고용. 다음 거래일은 1월 4일(월)입니다. 간밤 미국 쪽 뉴스는 부정적인 내용이 많았습니다. 1월 1일 발효되는 대중 반도체 수출통제법, 금리 인상을 시사한 연준 의사록, 연말 기준 1999년 이후 최고인 10년물 금리 5.21%, BofA의 SOX 추가 하락 경고, AI 지출 우려가 겹쳤습니다. 2026년 마지막 거래일에 SOX는 -1.60% 내렸고 나스닥은 -0.96%였습니다. 반면 NVDA(+0.10%), AVGO(+0.20%), AMD(+0.03%)는 보합권으로 마감했고 TSM·MU는 소폭 하락했습니다. 나스닥100 선물은 데이터가 없어 확인하지 못했습니다.",
  "blocks": [
   {
    "type": "table",
-   "title": "📊 시장 가격 신호 (합성 -0.91% → 상승 27%)",
+   "title": "📊 시장 가격 신호 (합성 -0.89% → 상승 28%)",
    "columns": [
     "지표",
     "직전 종가 대비",
@@ -14,8 +14,8 @@
    "rows": [
     [
      "SOX 지수",
-     "-1.49%",
-     "12/30 16:00 EST"
+     "-1.60%",
+     "12/31 16:00 EST"
     ],
     [
      "나스닥100 선물",
@@ -24,40 +24,40 @@
     ],
     [
      "NVDA",
-     "-0.40%",
-     "12/30 16:45 EST"
+     "+0.10%",
+     "12/31 16:45 EST"
     ],
     [
      "AVGO",
-     "-0.09%",
-     "12/30 16:45 EST"
+     "+0.20%",
+     "12/31 16:40 EST"
     ],
     [
      "AMD",
-     "-0.17%",
-     "12/30 16:45 EST"
+     "+0.03%",
+     "12/31 16:45 EST"
     ],
     [
      "TSM",
-     "+0.03%",
-     "12/30 16:35 EST"
+     "-0.03%",
+     "12/31 16:40 EST"
     ],
     [
      "MU",
-     "-0.20%",
-     "12/30 16:45 EST"
+     "-0.08%",
+     "12/31 16:45 EST"
     ],
     [
      "EWY",
-     "-0.08%",
-     "12/30 16:40 EST"
+     "+0.06%",
+     "12/31 16:35 EST"
     ]
    ]
   },
   {
    "type": "text",
    "title": "🌙 간밤 한국 야간선물",
-   "text": "12/30 밤이 연내 마지막 야간거래였습니다. 22:20 기준 코스피200 야간선물은 806.12로 주간 종가보다 0.26% 낮았습니다(콕스뉴스). 저녁 내내 802~811 사이에서 움직였습니다. 06시 최종 종가는 출처끼리 수치가 달라 확인하지 못했습니다. 코스피는 12/30 5,177.80으로 올해 거래를 마쳤고, 나흘 쉰 뒤 1/4에 다시 엽니다."
+   "text": "12월 31일 밤에는 코스피200 야간선물이 열리지 않았습니다. 올해 마지막 거래는 12/30 밤 세션이었고 12/31 오전 6시에 끝났습니다. TokenPost에 따르면 이 세션은 정산가 대비 -2.33% 내린 783.75로 마감했습니다(날짜 표기에 모호한 부분이 있음). 12/31 미국장 흐름은 1월 4일 정규장 시초가에 한꺼번에 반영됩니다."
   },
   {
    "type": "table",
@@ -71,22 +71,15 @@
    ],
    "rows": [
     [
-     "오라클, OpenAI 칩용으로 브로드컴에서 최대 157억 달러 자금조달(CNBC 보도)",
-     "AVGO, TSM",
+     "마이크론 2027년 HBM 완판, Counterpoint는 삼성 HBM 점유율 31%→40% 전망 (시간창 직전 뉴스)",
+     "MU·삼성전자·SK하이닉스",
      "2",
-     "0.8",
-     "1.6"
+     "0.6",
+     "1.2"
     ],
     [
-     "구글, 2027년 AI칩 생산량이 엔비디아와 맞먹을 것으로 기대. 메타는 TPU 대량 임차(로이터 인용)",
-     "AVGO, TSM, 메모리(HBM)",
-     "2",
-     "0.8",
-     "1.6"
-    ],
-    [
-     "화요일 급락 뒤 수요일 장전 칩주 일부 반등(AMD 장전 +1%대)",
-     "AMD, 반도체 전반",
+     "엔비디아는 H200 중국 출하를 11월에 이미 중단해 직접 타격은 제한적, 미중 휴전은 7/10까지 유지",
+     "NVDA",
      "1",
      "0.6",
      "0.6"
@@ -105,46 +98,60 @@
    ],
    "rows": [
     [
-     "수출통제현대화법 1/1 발효, 중국에 최첨단 AI칩(블랙웰 등) 판매 금지. 중국은 희토류 보복을 검토 중(CBS)",
-     "NVDA, AMD, 반도체 전반",
+     "수출통제현대화법 1/1 발효: 블랙웰 중국 판매 금지, 위치 검증 의무화, 중국은 보복 예고",
+     "NVDA·AMD·SOX 전반",
      "3",
-     "0.9",
-     "2.7"
+     "0.8",
+     "2.4"
     ],
     [
-     "연준 의사록을 앞두고 금리인상 우려와 국채금리 상승 부담. 연말이라 거래가 얇음",
-     "반도체·대형 기술주",
+     "연준 의사록이 2027년 추가 금리 인상 시사, 10년물 5.21%로 마감",
+     "AI·반도체 전반",
+     "2",
+     "0.9",
+     "1.8"
+    ],
+    [
+     "BofA, SOX 10~15% 추가 하락(8,000~8,500)과 1분기 바닥 가능성 경고",
+     "SOX 전반",
+     "2",
+     "0.7",
+     "1.4"
+    ],
+    [
+     "부채로 조달한 AI 투자와 수익성 우려로 장 시작 전 반도체주 약세",
+     "NVDA·AMD·INTC",
      "2",
      "0.6",
      "1.2"
     ],
     [
-     "구글 TPU 확대로 엔비디아 점유율 잠식 우려",
-     "NVDA",
+     "유가 6% 급등과 구리 관세 여파로 3대 지수 약 0.9% 하락, 연말 4거래일 연속 하락",
+     "나스닥·반도체",
      "1",
-     "0.8",
-     "0.8"
+     "0.9",
+     "0.9"
     ]
    ]
   },
   {
    "type": "text",
    "title": "🧮 뉴스 점수 계산",
-   "text": "U = 1.6+1.6+0.6 = 3.8, D = 2.7+1.2+0.8 = 4.7 → 뉴스 상승 45% / 하락 55%"
+   "text": "U = 1.2 + 0.6 = 1.8, D = 2.4 + 1.8 + 1.4 + 1.2 + 0.9 = 7.7 → 뉴스 상승 19% / 하락 81%"
   },
   {
    "type": "list",
    "title": "🇰🇷 오늘 한국 AI·반도체주 시사점",
    "items": [
-    "오늘은 휴장입니다. 1/4 개장 때 미국 수출금지법 발효(1/1) 뒤 엔비디아와 중국 보복 움직임이 삼성전자·SK하이닉스 심리에 먼저 반영될 수 있습니다.",
-    "구글 TPU와 OpenAI 맞춤형 칩 증산은 HBM 수요에 긍정적입니다. SK하이닉스·삼성전자·한미반도체의 중장기 호재입니다.",
-    "SOX 약세와 금리 부담으로 단기 변동성이 클 수 있습니다. 휴장 중 미국장 흐름을 확인하세요."
+    "1/4 시초가에 SOX -1.6%와 수출통제법 발효가 함께 반영됩니다. 삼성전자·SK하이닉스는 갭하락 출발 가능성에 주의하세요.",
+    "4분기에 삼성(-34%)·하이닉스(-30%대)가 이미 크게 빠져 악재가 상당 부분 반영됐습니다. HBM4E 양산과 점유율 확대 기대는 하단을 받쳐줄 수 있습니다.",
+    "미국 금리 5%대와 연준 인상 시사로 고밸류 장비주(한미반도체 등)의 변동성이 커질 수 있습니다."
    ]
   },
   {
    "type": "text",
    "title": "🧮 최종 확률",
-   "text": "뉴스 45% × 0.5 + 시장 신호 27% × 0.5 = 상승 36% / 하락 64%"
+   "text": "뉴스 19% × 0.5 + 시장 신호 28% × 0.5 = 상승 24% / 하락 76%"
   },
   {
    "type": "text",
@@ -154,40 +161,52 @@
  ],
  "sources": [
   {
-   "title": "A new law will bar advanced AI chip sales to China starting Jan. 1 - CBS News",
-   "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/"
+   "title": "Why Nvidia, AMD and Intel stocks are falling in premarket today",
+   "url": "https://invezz.com/news/2026/12/31/why-nvidia-amd-and-intel-stocks-are-falling-in-premarket-today/"
   },
   {
-   "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says - CNBC",
-   "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+   "title": "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
   },
   {
-   "title": "Google expects to match Nvidia on AI chip volume in 2027, Reuters reports - TNW",
-   "url": "https://thenextweb.com/news/google-ai-chips-tpu-match-nvidia-volume-2027"
+   "title": "S&P 500 ends 2026 up 6.1% after a four-day slide as oil jumps 6%",
+   "url": "https://mlq.ai/news/sp-500-ends-2026-up-61-after-a-four-day-slide-as-oil-jumps-6/"
   },
   {
-   "title": "Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom - Yahoo Finance",
-   "url": "https://finance.yahoo.com/technology/articles/nvidia-amd-micron-stocks-leads-181511186.html"
+   "title": "Particle: Fed Minutes Trigger Year-End Selloff That Hits Tech and Chip Stocks",
+   "url": "https://particle.news/story/fed-minutes-trigger-year-end-selloff-that-hits-tech-and-chip-stocks"
   },
   {
-   "title": "Markets Flattish in Penultimate Trading Day of 2026 - Zacks",
-   "url": "https://www.zacks.com/stock/news/3052911/markets-flattish-in-penultimate-trading-day-of-2026"
+   "title": "Nvidia's China AI Chip Curbs Become Federal Law on 1 January — Chip Dispatch",
+   "url": "https://chipdispatch.com/articles/nvidia-s-china-ai-chip-curbs-harden-into-federal-law"
   },
   {
-   "title": "올해 마지막 거래일 코스피 1%대 하락… AI 우려·美 금리에 반도체 약세 - 뉴데일리",
-   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/30/2026123050062.html"
+   "title": "Nvidia Faces China Chip Curbs as Export Controls Become Law Jan. 1 — FinScans",
+   "url": "https://finscans.com/news/2026/12/28/nvidia-faces-china-chip-curbs-as-export-controls-become-law"
   },
   {
-   "title": "코스피 야간선물 관련 기사 - 콕스뉴스",
-   "url": "https://www.coxnews.co.kr/news/articleView.html?idxno=7066"
+   "title": "Samsung, SK Hynix Shares Plunge Over 30% in Q4 as Memory Chip Industry Faces 2027 Earnings Downside Risk",
+   "url": "https://tradingkey.com/analysis/stocks/more/262365359-samsung-sk-hynix-shares-tumble-2027-memory-earnings-downside-tradingkey"
+  },
+  {
+   "title": "Micron Stock Falls 11% as Sold-Out HBM Meets Soft PC Demand — Chip Dispatch",
+   "url": "https://chipdispatch.com/articles/microns-shares-fall-11-as-sold-out-hbm-meets-softer-pc-demand"
+  },
+  {
+   "title": "코스피 야간선물 보는 법, 1월 4일 시초가는 반도체지수부터",
+   "url": "https://www.ebc.com/kr/forex/kospi-night-futures-how-to-read"
+  },
+  {
+   "title": "코스피200 야간선물, 정산가보다 2.33% 하락",
+   "url": "https://www.tokenpost.kr/news/market/462131"
   }
  ],
- "news_up_pct": 45,
+ "news_up_pct": 19,
  "report": "kr_morning",
  "title": "AI·반도체 한국 아침 브리핑",
- "date": "2026-12-31",
- "generated_kst": "2026-12-31T06:46+09:00",
+ "date": "2027-01-01",
+ "generated_kst": "2027-01-01T06:46+09:00",
  "disclaimer": "확률은 뉴스 점수 기반의 단순 추정치이며 투자 자문이 아닙니다.",
- "final_up": 36,
- "market_up": 27
+ "final_up": 24,
+ "market_up": 28
 }
