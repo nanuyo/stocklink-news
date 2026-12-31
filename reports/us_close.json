@@ -1,7 +1,7 @@
 {
  "tone": "down",
- "headline": "🌅 [12/30(수)] 간밤 미국증시 — 연준 의사록 '추가 금리인상' 시사에 3대 지수 3일 연속 하락",
- "summary": "12월 FOMC 의사록에서 거의 모든 위원이 추가 인상이 적절하다고 봤습니다. 이에 다우는 1% 내리며 5만선을 내줬고 나스닥은 0.83% 하락했습니다. 반도체(SOX -1.49%)와 소형주(러셀 -1.53%)가 특히 약했습니다.",
+ "headline": "🌅 [12/31(목)] 간밤 미국증시 — 유가 급등·구리 관세에 3대 지수 0.9%대 하락, 연간 S&P 500 +6.1%로 마감",
+ "summary": "2026년 마지막 거래일에 나스닥이 0.96%, S&P 500이 0.90% 내렸고 S&P 500은 4일 연속 하락했습니다. 이란 긴장으로 유가가 약 6% 뛰었고, 미 10년물 금리가 5.2%로 올랐으며, 정제 구리 관세 소식에 기술주와 산업재가 약했습니다.",
  "blocks": [
   {
    "type": "table",
@@ -14,33 +14,33 @@
    "rows": [
     [
      "다우",
-     "49,962.51",
-     "-0.98%"
+     "49,520.78",
+     "-0.88%"
     ],
     [
      "S&P 500",
-     "7,331.44",
-     "-0.84%"
+     "7,265.61",
+     "-0.90%"
     ],
     [
      "나스닥 종합",
-     "24,729.82",
-     "-0.83%"
+     "24,493.17",
+     "-0.96%"
     ],
     [
      "러셀 2000",
-     "2,645.17",
-     "-1.53%"
+     "2,621.44",
+     "-0.90%"
     ],
     [
      "필라델피아 반도체(SOX)",
-     "9,491.35",
-     "-1.49%"
+     "당일 수치 확인 불가 (연간 +31.8%)",
+     "확인 불가"
     ],
     [
      "VIX",
-     "16.82",
-     "+8.17%"
+     "17.69",
+     "+5.17%"
     ]
    ]
   },
@@ -55,38 +55,38 @@
    "rows": [
     [
      "미 국채 10년물",
-     "5.06%",
-     "-1bp (장중 5.08%, 약 4주 최고)"
+     "약 5.20%",
+     "+14bp 안팎 (1999년 이후 가장 높은 연말 수준)"
     ],
     [
      "미 국채 2년물",
-     "4.83%",
-     "-2bp"
+     "확인 불가",
+     "확인 불가"
     ],
     [
      "달러인덱스",
-     "약 107",
-     "+0.2% (의사록 직후 소폭 약세)"
+     "당일 수치 확인 불가 (연간 +9%, 약 107.5)",
+     "확인 불가"
     ],
     [
      "원/달러(야간)",
      "확인 불가",
-     "-"
+     "확인 불가"
     ],
     [
-     "WTI",
-     "약 $76~77",
-     "-2.4~-3% (미 원유재고 예상 밖 증가)"
+     "WTI (2월물)",
+     "$80.87",
+     "+5.91%"
     ],
     [
-     "금(선물)",
-     "$3,532.40",
-     "-0.9%"
+     "금",
+     "$3,586.20",
+     "+1.49%"
     ],
     [
      "비트코인",
-     "약 $48,850~49,665",
-     "+1.7~+3.2% (출처별 차이)"
+     "약 $49,500",
+     "보합권 (연간 약 -44%)"
     ]
    ]
   },
@@ -100,59 +100,89 @@
    ],
    "rows": [
     [
-     "엔비디아(NVDA)",
-     "-2.46%",
-     "1월 시행 칩 수출통제법 우려, 하루 시총 약 750억달러 증발"
+     "애플",
+     "-0.8%",
+     "기술주 전반 약세"
     ],
     [
-     "메타(META)",
-     "-2.34%",
-     "금리 상승에 따른 기술주 매도"
+     "마이크로소프트",
+     "-1.1%",
+     "기술주 전반 약세"
     ],
     [
-     "테슬라(TSLA)",
-     "+0.86%",
-     "약세장 속 소폭 상승"
+     "엔비디아",
+     "-1.3%",
+     "대중국 반도체 제한법 시행(1/1)을 앞둔 부담"
     ],
     [
-     "애플(AAPL)",
-     "약 -0.9%",
-     "삼성에 메모리 대금 약 30% 더 지급 합의 보도(장 마감 직전 기준)"
+     "아마존",
+     "-0.7%",
+     "기술주 전반 약세"
     ],
     [
-     "브로드컴(AVGO)",
-     "약 -1.0%",
-     "오라클 157억달러 칩 구매 자금을 브로드컴이 댄다는 디인포메이션 보도(장 마감 직전 기준)"
+     "알파벳",
+     "-0.3%",
+     "소폭 약세"
     ],
     [
-     "마이크론(MU)",
-     "약 -2.0%",
-     "8거래일 연속 하락, 메모리 가격 둔화·CXMT 경쟁 우려(장 마감 직전 기준)"
+     "메타",
+     "-0.3%",
+     "소폭 약세"
     ],
     [
-     "MSFT·GOOGL·AMZN·AMD·TSM",
+     "테슬라",
+     "+0.6%",
+     "소폭 반등 (연간 -13%)"
+    ],
+    [
+     "브로드컴",
+     "-1.74%",
+     "반도체 규제 우려"
+    ],
+    [
+     "AMD",
+     "-1.41%",
+     "반도체 규제 우려"
+    ],
+    [
+     "마이크론",
+     "-2.61%",
+     "반도체 규제 우려"
+    ],
+    [
+     "TSMC",
      "확인 불가",
-     "구글은 제미나이 코드 도난 이슈"
+     "당일 보도 없음"
     ],
     [
-     "블랙베리(BB)",
-     "+12.77%",
-     "AI 해킹 우려로 보안주 동반 강세(장중 기준)"
+     "프리포트맥모란",
+     "+12.5%",
+     "정제 구리 수입품 관세 15% 부과 수혜"
     ],
     [
-     "크라우드스트라이크(CRWD)",
-     "+4.61%",
-     "제미나이 코드 도난·와이오밍 비상사태 등 사이버보안 수요 기대(장중 기준)"
+     "허드베이 미네랄스",
+     "+13%",
+     "구리 가격 급등"
     ],
     [
-     "코어위브(CRWV)",
-     "-4.68%",
-     "AI 인프라주 약세"
+     "제트블루",
+     "-13.1%",
+     "유가 급등에 연료비 부담"
     ],
     [
-     "USA 레어어스(USAR)",
-     "-8.39%",
-     "급락(장중 기준)"
+     "프론티어",
+     "-10.3%",
+     "유가 급등"
+    ],
+    [
+     "앤트로픽(ANT)",
+     "-5.65%",
+     "보호예수 해제 물량(1/5)과 경쟁 우려"
+    ],
+    [
+     "노르웨이지안 크루즈",
+     "-5.06%",
+     "유가 급등"
     ]
    ]
   },
@@ -160,79 +190,55 @@
    "type": "list",
    "title": "🏭 섹터 동향",
    "items": [
-    "약세: 기술·반도체가 하락을 주도했습니다(SOX -1.49%, 램리서치 -2.97%, ARM -2.44%).",
-    "약세: 소형주(러셀2000 -1.53%)가 가장 부진했습니다.",
-    "강세: 사이버보안(CRWD·OKTA·ZS·PANW·FTNT)이 거의 유일하게 올랐습니다.",
-    "시장 폭: 추적 대형주 44개 중 8개만 상승, 36개 하락"
+    "강세: 에너지(XLE +0.11%)만 11개 섹터 중 유일하게 올랐습니다. 엑슨과 셰브론은 1% 넘게 올랐습니다.",
+    "약세: 산업재(XLI -1.49%), 기술(XLK -1.37%), 부동산(XLRE -1.33%) 순으로 약했습니다.",
+    "테마: 구리 광산주는 급등했고 항공·크루즈주는 급락했습니다.",
+    "2026년 연간: 에너지 섹터가 +40.3%로 가장 좋았습니다."
    ]
   },
   {
    "type": "list",
    "title": "📰 시장을 움직인 이유",
    "items": [
-    "12월 FOMC 의사록: 거의 모든 위원이 추가 인상이 적절하다고 봤습니다. 일부는 25bp보다 큰 인상 가능성도 언급했습니다.",
-    "의사록상 2% 물가 목표 진전은 '정체'됐고, 위원 18명 중 17명이 2027년 말 금리를 현 수준(4.00~4.25%)보다 높게 봤습니다.",
-    "10년물 금리가 장중 5.08%까지 올라 주식 밸류에이션 부담이 커졌습니다.",
-    "미국 칩 수출통제법 시행(새해)과 미국의 쿠바 공습 등 정책·지정학 리스크가 겹쳤습니다.",
-    "미 원유재고가 감소 예상과 달리 약 500만배럴 늘어 유가가 2~3% 떨어졌습니다. 1/1 신정 휴장 전 연말 거래는 한산했습니다."
+    "이란 긴장: 트럼프 행정부가 이란 추가 공습을 검토한다는 NYT 보도가 나왔습니다. 호르무즈 해협 선박 피해 소식도 겹쳐 브렌트유가 7% 넘게 뛰어 $90을 넘었습니다.",
+    "구리 관세: 트럼프 대통령이 정제 구리 수입품에 2027년 15%, 2028년 30% 관세를 부과하라고 지시했습니다. 코멕스 구리는 +10%였습니다.",
+    "연준: 의사록에서 다수 위원이 추가 금리 인상을 예상하고 인플레이션 상방 위험을 우려한 것으로 나타났습니다. 10년물 금리는 5.2%로 올랐습니다.",
+    "고용지표: 신규 실업수당 청구는 18.8만 건으로 예상(19만 건)보다 적었지만 시장 영향은 작았습니다.",
+    "반도체 규제: 중국의 미국 첨단 칩 접근을 제한하는 법이 1/1 시행을 앞두면서 칩주가 약했습니다. 미국 증시는 1/1 휴장하고 1/4(월)에 다시 열립니다."
    ]
   },
   {
    "type": "list",
    "title": "🇰🇷 오늘 한국 증시 시사점",
    "items": [
-    "반도체: SOX 하락, 마이크론 8일 연속 하락, 엔비디아 수출통제 우려로 SK하이닉스·삼성전자에 부담입니다. 다만 애플의 삼성 메모리 단가 30% 인상 보도는 메모리 가격 측면에서 우호적입니다.",
-    "금리·성장주: 미 10년물 5%대와 2027년 추가 인상 시사는 외국인 수급과 성장주(인터넷·바이오)에 부담입니다.",
-    "2차전지: 테슬라 소폭 상승(+0.86%)은 긍정적이지만, 소형주 급락과 위험회피 분위기로 탄력은 제한될 수 있습니다."
+    "반도체: 미국 대중국 칩 제한법 시행과 미 반도체주 약세(마이크론 -2.6%)로 삼성전자와 SK하이닉스에 부담이 될 수 있습니다. 첫 거래일 수급을 확인할 필요가 있습니다.",
+    "정유·항공: WTI가 약 6% 급등해 정유주는 유리하고 항공주는 부담입니다.",
+    "구리·2차전지: 구리값 급등은 비철금속·전선주에 우호적입니다. 반면 배터리 소재 원가에는 부담이 될 수 있습니다. 미 금리 5%대와 강달러로 환율 상방 압력에도 주의가 필요합니다."
    ]
   }
  ],
  "sources": [
   {
-   "title": "How major US stock indexes fared Wednesday 12/30/2026 (AP/US News)",
-   "url": "https://www.usnews.com/news/business/articles/2026-12-30/how-major-us-stock-indexes-fared-wednesday-12-30-2026"
+   "title": "How major US stock indexes fared Thursday 12/31/2026 (AP)",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-220624000.html"
   },
   {
-   "title": "How major US stock indexes fared Wednesday 12/30/2026 (Yahoo Finance)",
-   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html"
+   "title": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump (Yahoo Finance)",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
   },
   {
-   "title": "Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+   "title": "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street (Motley Fool)",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
   },
   {
-   "title": "S&P 500 falls 0.84% to 7,331.44 as major indexes log third straight losing session",
-   "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-30"
-  },
-  {
-   "title": "Stocks slide for third straight day as Fed minutes confirm 2027 rate-hike path",
-   "url": "https://ceoeconomy.com/article/stocks-slide-for-third-straight-day-as-fed-minutes-confirm-2027-rate-h"
-  },
-  {
-   "title": "Stock Market Today: Dow Drops 493 Points on Fed Minutes",
-   "url": "https://pomegra.io/news/stock-market-today-dow-drops-493-points-on-fed-minutes"
-  },
-  {
-   "title": "Fed minutes: Almost all participants see further rate hikes as appropriate",
-   "url": "https://investinglive.com/central-banks/fed-minutes-almost-all-participants-see-further-rate-hikes-as-appropriate/"
-  },
-  {
-   "title": "US stocks slide for third straight day ahead of the release of Fed minutes - The Korea Times",
-   "url": "https://www.koreatimes.co.kr/world/20261231/us-stocks-slide-for-third-straight-day-ahead-of-the-release-of-fed-minutes"
-  },
-  {
-   "title": "Micron Stock Slips for 8th Straight Day: What's Going On? - Benzinga",
-   "url": "https://benzinga.com/trading-ideas/movers/26/12/64516709/micron-stock-slips-for-8th-straight-day-whats-going-on"
-  },
-  {
-   "title": "World shares stay down after Fed minutes, oil drops as US inventories rise",
-   "url": "https://www.marketscreener.com/news/world-shares-stay-down-after-fed-minutes-oil-drops-as-us-inventories-rise-ce7959d8d08ff522"
+   "title": "Stock Market Today Live, December 31, 2026: S&P 500 Falls for a Fourth Month in a Row (StockTitan)",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
   }
  ],
  "news_up_pct": null,
  "report": "us_close",
  "title": "간밤 미국증시 브리핑",
- "date": "2026-12-31",
- "generated_kst": "2026-12-31T07:48+09:00",
+ "date": "2027-01-01",
+ "generated_kst": "2027-01-01T07:48+09:00",
  "disclaimer": "투자 자문이 아닌 정보 요약입니다."
 }
