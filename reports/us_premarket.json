@@ -1,238 +1,61 @@
 {
- "tone": "down",
- "headline": "📉 하락 우세 56% (상승 44%)",
- "summary": "간밤 호재와 악재가 거의 비슷합니다. 호재는 브로드컴의 오라클 칩 대금 금융 지원, 마이크론 2027년 물량 완판, SK하이닉스의 ASML 장비 대량 구매입니다. 악재는 1월 1일 발효되는 대중국 반도체 수출통제법과 중국 무어스레드의 엔비디아 추격입니다. 시세는 약세입니다. 전일 SOX가 -1.49%, NVDA가 -2.46%로 마감했고 시간외 반도체주도 -0.1~-0.5%였습니다. 대만 TSMC(-1.15%)와 SK하이닉스(-2.85%)도 내렸습니다. 연말이라 거래가 얇습니다. 나스닥100 선물: 오늘(12/31) 시세 확인 불가(03:00 ET 기준 데이터 없음).",
+ "tone": "holiday",
+ "headline": "🏖️ 미국 증시 휴장 — 새해 첫날(New Year's Day)",
+ "summary": "오늘(1/1 금) 뉴욕증시(NYSE·나스닥)는 새해 첫날이라 문을 닫고, 정규장은 1/4(월) 09:30 ET에 다시 열립니다. 12/31 시간외 거래에서 AI·반도체주는 소폭 약세였습니다(SOXX -0.21%, NVDA -0.30%, MU -0.65%). 12/31 아시아 장에서는 TSMC -1.15%, SK하이닉스는 12/30 종가 기준 -2.85%였습니다. 나스닥100 선물: 데이터 없음(확인 불가).",
  "blocks": [
   {
-   "type": "table",
-   "title": "📊 시장 가격 신호 (합성 -0.55% → 상승 36%)",
-   "columns": [
-    "지표",
-    "직전 종가 대비",
-    "기준 시각"
-   ],
-   "rows": [
-    [
-     "나스닥100 선물",
-     "데이터 없음",
-     ""
-    ],
-    [
-     "SOXX",
-     "-0.26%",
-     "12/30 19:55 EST"
-    ],
-    [
-     "NVDA",
-     "-0.53%",
-     "12/30 19:55 EST"
-    ],
-    [
-     "AVGO",
-     "-0.33%",
-     "12/30 19:55 EST"
-    ],
-    [
-     "AMD",
-     "-0.44%",
-     "12/30 19:55 EST"
-    ],
-    [
-     "TSM",
-     "-0.10%",
-     "12/30 19:55 EST"
-    ],
-    [
-     "MU",
-     "-0.38%",
-     "12/30 19:55 EST"
-    ],
-    [
-     "TSMC(대만)",
-     "-1.15%",
-     "12/31 13:30 CST"
-    ],
-    [
-     "SK하이닉스",
-     "-2.85%",
-     "12/30 15:00 KST"
-    ],
-    [
-     "ASML(암스테르담)",
-     "-0.20%",
-     "12/30 17:30 CET"
-    ]
-   ]
-  },
-  {
-   "type": "table",
-   "title": "📈 상승요인",
-   "columns": [
-    "뉴스",
-    "종목",
-    "영향도",
-    "가중치",
-    "점수"
-   ],
-   "rows": [
-    [
-     "브로드컴이 오라클에 최대 157억 달러 금융 제공. 오픈AI 맞춤칩 구매용(The Information 보도, 미확정)",
-     "AVGO, ORCL",
-     "2",
-     "0.7",
-     "1.4"
-    ],
-    [
-     "마이크론 2027년 메모리 물량 완판 보도",
-     "MU, 메모리",
-     "2",
-     "0.6",
-     "1.2"
-    ],
-    [
-     "SK하이닉스, ASML 장비 65억 유로어치 구매 계획 보도",
-     "ASML, 장비",
-     "2",
-     "0.6",
-     "1.2"
-    ],
-    [
-     "앤트로픽 AI 모델, AMD 칩 이식 작업을 며칠 만에 끝냄",
-     "AMD",
-     "1",
-     "0.6",
-     "0.6"
-    ],
-    [
-     "TSMC 2027년 첨단공정 가격 5~10% 인상 보도(세부 내용 미확인)",
-     "TSM",
-     "1",
-     "0.5",
-     "0.5"
-    ]
-   ]
-  },
-  {
-   "type": "table",
-   "title": "📉 하락요인",
-   "columns": [
-    "뉴스",
-    "종목",
-    "영향도",
-    "가중치",
-    "점수"
-   ],
-   "rows": [
-    [
-     "반도체 수출통제 현대화법 1/1 발효. 블랙웰 중국 판매 금지, 수출칩 위치 확인 의무화",
-     "NVDA, AMD, 섹터 전체",
-     "3",
-     "0.8",
-     "2.4"
-    ],
-    [
-     "연준 의사록 매파적. 2027년 추가 금리 인상 가능성(전일 장중 발표, 영향 이어짐)",
-     "기술주 전반",
-     "2",
-     "0.5",
-     "1.0"
-    ],
-    [
-     "오라클·브로드컴 맞춤칩 확대로 엔비디아 수요 잠식 우려",
-     "NVDA",
-     "1",
-     "0.7",
-     "0.7"
-    ],
-    [
-     "중국 무어스레드, 256칩 학습 시스템 공개. GB300급 성능 주장",
-     "NVDA",
-     "1",
-     "0.6",
-     "0.6"
-    ]
-   ]
-  },
-  {
-   "type": "text",
-   "title": "🧮 뉴스 점수 계산",
-   "text": "U = 1.4+1.2+1.2+0.6+0.5 = 4.9, D = 2.4+1.0+0.7+0.6 = 4.7 → 뉴스 상승 51% / 하락 49%"
-  },
-  {
    "type": "list",
-   "title": "⏰ 오늘 장중 체크포인트",
+   "title": "⏰ 체크포인트",
    "items": [
-    "08:30 ET (22:30 KST) 주간 신규 실업수당 청구. 예상 약 19만 건, 이전 18.1만 건",
-    "09:30 ET (23:30 KST) 2026년 마지막 거래일 정규장 개장. 연말 거래가 얇아 변동성 주의",
-    "10:30 ET (00:30 KST) 천연가스 재고",
-    "채권시장 조기 마감 여부는 SIFMA 공지로 따로 확인 필요",
-    "1/1(금) 미국 증시 휴장 + 반도체 수출통제 현대화법 발효",
-    "한국 증시는 12/31 휴장, 1/4 새해 첫 거래"
+    "1/1(금) 미국 증시 휴장 — 새해 첫날",
+    "1/4(월) 09:30 ET (1/4 23:30 KST) 뉴욕증시 정규장 재개",
+    "1/4(월) CES 2027 미디어 데이 시작",
+    "1/5(화) 엔비디아 전시 시작(엔비디아 행사 페이지 기준). 젠슨 황의 미디어·애널리스트 세션 보도가 있으나 출처 1곳뿐이라 미확정",
+    "1/6(수) CES 2027 정식 개막(1/6~1/9, 라스베이거스). 엔비디아는 피지컬 AI·로보틱스 중심으로 전시",
+    "1/6(수) 17:00 PT (1/7 10:00 KST) 레노버 테크월드 기조연설(스피어)",
+    "ISM 12월 제조업 PMI는 1/4 발표 가능성이 높지만 공식 일정은 확인하지 못함"
    ]
-  },
-  {
-   "type": "text",
-   "title": "🧮 최종 확률",
-   "text": "뉴스 51% × 0.5 + 시장 신호 36% × 0.5 = 상승 44% / 하락 56%"
   },
   {
    "type": "text",
    "title": "🎯 최근 적중률",
-   "text": "최근 19회 최종 확률 적중 42% (8/19) · 뉴스만 45% (9/20) · 시장 신호만 40% (8/20)"
+   "text": "최근 19회 최종 확률 적중 42% (8/19) · 뉴스만 40% (8/20) · 시장 신호만 40% (8/20)"
   }
  ],
  "sources": [
   {
-   "title": "Stock Market Today, December 30, 2026: S&P 500 Falls for a Third Day",
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026"
+   "title": "NYSE Group Announces 2027, 2028 and 2029 Holiday and Early Closings Calendar",
+   "url": "https://www.morningstar.com/news/business-wire/20261222674522/nyse-group-announces-2027-2028-and-2029-holiday-and-early-closings-calendar"
   },
   {
-   "title": "How Major US Stock Indexes Fared Wednesday 12/30/2026",
-   "url": "https://www.usnews.com/news/business/articles/2026-12-30/how-major-us-stock-indexes-fared-wednesday-12-30-2026"
+   "title": "Holidays & Trading Hours (NYSE)",
+   "url": "https://www.nyse.com/markets/hours-calendars?=hp_banner"
   },
   {
-   "title": "Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes",
-   "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+   "title": "Stock Market Hours for New Year 2027: Is the Market Open on December 31 and January 1?",
+   "url": "https://financefeeds.com/stock-market-hours-new-year-2027/"
   },
   {
-   "title": "New York Stocks Fall for Third Straight Day… Nvidia Drops 2.5% as AI Chip Competition Fears Spread",
-   "url": "https://finance.biggo.com/news/a415d2e9-53ab-4783-ac66-cad17a21e291"
+   "title": "NVIDIA at CES 2027",
+   "url": "https://www.nvidia.com/en-au/events/ces/"
   },
   {
-   "title": "[서울데이터랩] 미국 증시, 연말 차익실현에 일제 하락…반도체 약세에 나스닥 0.83%↓",
-   "url": "https://www.seoul.co.kr/news/economy/2026/12/31/20261231500002"
+   "title": "CES 2027 Runs Jan. 6-9: 3 Keynotes on Day One, With Times",
+   "url": "https://fourweekmba.com/ai-ces-2027-runs-jan-6-9-3-keynotes-on-day-one-with-times/"
   },
   {
-   "title": "수출통제법 발효 앞두고 반도체주 일제히 하락",
-   "url": "https://m.news.nate.com/view/20261231n03084"
+   "title": "CES 2027 preview: Jensen's comeback, price hikes and the rise of physical AI",
+   "url": "https://cybernews.com/events/ces/ces-2027-preview-jensens-comeback-price-hikes-and-the-rise-of-physical-ai/"
   },
   {
-   "title": "What's Going On With Nvidia Stock on Wednesday? - Benzinga",
-   "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64500506/whats-going-on-with-nvidia-stock-on-wednesday-4"
-  },
-  {
-   "title": "AI News - Dec 30, 2026 - AI Security, Governance and Chip Competition",
-   "url": "https://riorundown.substack.com/p/ai-news-dec-30-2026-ai-security-governance"
-  },
-  {
-   "title": "AI news today, 30 December 2026: Oracle borrows up to $16bn for OpenAI chips",
-   "url": "https://www.aiaffairs.com/audio/2026-12-30/"
-  },
-  {
-   "title": "Chip stocks slide premarket as China export bill nears law",
-   "url": "https://stockanalysis.com/news/chip-stocks-fall-premarket-chip-bill-law/"
-  },
-  {
-   "title": "TD Economics upcoming calendar",
-   "url": "https://economics.td.com/domains/economics.td.com/documents/reports/bottom-line/tables/2026-12-24/upcoming.htm"
+   "title": "Release Dates for the ISM Manufacturing and Services PMI Reports",
+   "url": "https://ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/"
   }
  ],
- "news_up_pct": 51,
+ "news_up_pct": null,
  "report": "us_premarket",
  "title": "미국장 개장 전 AI·반도체 브리핑",
- "date": "2026-12-31",
- "generated_kst": "2026-12-31T17:00+09:00",
- "disclaimer": "확률은 뉴스 점수 기반의 단순 추정치이며 투자 자문이 아닙니다.",
- "final_up": 44,
- "market_up": 36
+ "date": "2027-01-01",
+ "generated_kst": "2027-01-01T17:00+09:00",
+ "disclaimer": "확률은 뉴스 점수 기반의 단순 추정치이며 투자 자문이 아닙니다."
 }
