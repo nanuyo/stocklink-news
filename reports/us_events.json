@@ -1,95 +1,30 @@
 {
- "tone": "info",
- "headline": "📅 12/31(목) 실적·지표 — 오늘 밤 신규 실업수당청구만 발표, AI주 실적 없음, 1/1 휴장",
- "summary": "오늘 밤 주요 지표는 22:30 KST(08:30 ET) 신규 실업수당청구 하나입니다. 예상 19.0만, 이전 18.1만입니다. AI주 실적 발표는 없고, 내일(1/1 금) 미국 증시는 새해 첫날이라 쉽니다.",
- "blocks": [
-  {
-   "type": "table",
-   "title": "🧾 경제지표",
-   "columns": [
-    "시각(KST / ET)",
-    "지표",
-    "예상",
-    "이전",
-    "중요도"
-   ],
-   "rows": [
-    [
-     "12/31 22:30 / 12/31 08:30",
-     "신규 실업수당청구(12/26 주간)",
-     "19.0만",
-     "18.1만",
-     "중"
-    ],
-    [
-     "12/31 22:30 / 12/31 08:30",
-     "연속 실업수당청구",
-     "—",
-     "165만",
-     "하"
-    ],
-    [
-     "1/1 00:30 / 12/31 10:30",
-     "EIA 천연가스 재고(12/25 주간)",
-     "—",
-     "-101 Bcf",
-     "하"
-    ]
-   ]
-  },
-  {
-   "type": "table",
-   "title": "💼 AI주 실적",
-   "columns": [
-    "시각(KST / ET)",
-    "종목",
-    "EPS 예상",
-    "매출 예상",
-    "주목 포인트"
-   ],
-   "rows": [
-    [
-     "—",
-     "해당 없음",
-     "—",
-     "—",
-     "12/31 실적 발표 일정 없음(Earnings Whispers 기준)"
-    ]
-   ]
-  },
-  {
-   "type": "list",
-   "title": "⚠️ 체크포인트",
-   "items": [
-    "실업수당청구(22:30 KST): 연휴 주간이라 수치가 흔들릴 수 있습니다. 예상과 2~3만 이상 차이 나면 의미 있는 변화로 봅니다.",
-    "금리 경로: 연준은 12월에 금리를 올렸고, 시장은 1월 추가 인상을 예상합니다(AP). 고용지표가 강하게 나오면 금리 인상 부담이 커질 수 있습니다.",
-    "연말 마지막 거래일입니다. 1/1(금)은 새해 첫날로 휴장해, 이번 주는 거래일이 4일뿐입니다. 거래량이 적어 변동성이 커질 수 있습니다.",
-    "다음 거래일 미리보기: 1/4(월) 10:00 ET(1/5 00:00 KST) 건설지출 발표. ISM 제조업과 JOLTS(이전 774만)는 1/5(화) 10:00 ET로 잡혀 있으나, 시각은 미확정입니다."
-   ]
-  }
- ],
+ "tone": "holiday",
+ "headline": "오늘 밤 해당 이벤트 없음",
+ "summary": "1월 1일(금)은 새해 첫날이라 NYSE·나스닥 모두 종일 휴장합니다. 오늘 밤부터 내일 KST 저녁 8시 전까지 AI주 실적과 주요 지표 발표는 없습니다. 다음 거래일은 1/4(월) 09:30 ET(1/4 23:30 KST)에 장을 엽니다. 이날 12월 ISM 제조업 PMI가 나올 수 있지만, 검색에서 공식 일정과 예상치는 확인하지 못했습니다.",
+ "blocks": [],
  "sources": [
   {
-   "title": "U.S. Economic Calendar (Week of Dec 28, 2026) - Earnings Whispers",
-   "url": "https://www.earningswhispers.com/economic-calendar/20261228"
+   "title": "NYSE Group Announces 2027, 2028 and 2029 Holiday and Early Closings Calendar",
+   "url": "https://www.morningstar.com/news/business-wire/20261222674522/nyse-group-announces-2027-2028-and-2029-holiday-and-early-closings-calendar"
   },
   {
-   "title": "Earnings Calendar - Earnings Whispers",
-   "url": "https://www.earningswhispers.com/calendar?sb=p&d=0&t=all"
+   "title": "NYSE Holidays & Trading Hours",
+   "url": "https://www.nyse.com/trade/hours-calendars"
   },
   {
-   "title": "Inflation fight, Federal Reserve in focus in holiday-shortened week - Boston Globe (AP)",
-   "url": "https://www.bostonglobe.com/2026/12/26/business/inflation-fight-federal-reserve-holiday-shortened-week/"
+   "title": "Stock Market Hours for New Year 2027",
+   "url": "https://financefeeds.com/stock-market-hours-new-year-2027/"
   },
   {
-   "title": "US Initial Jobless Claims December 31, 2026 - Finance Calendar",
-   "url": "https://www.financecalendar.com/event/us-initial-jobless-claims-december-31-2026/"
+   "title": "Earnings Whispers U.S. Economic Calendar (2027-01-04)",
+   "url": "https://www.earningswhispers.com/economic-calendar/20270104"
   }
  ],
  "news_up_pct": null,
  "report": "us_events",
  "title": "AI 미국주식 실적·경제지표 일정",
- "date": "2026-12-31",
- "generated_kst": "2026-12-31T19:40+09:00",
+ "date": "2027-01-01",
+ "generated_kst": "2027-01-01T19:40+09:00",
  "disclaimer": "일정은 변경될 수 있으며 투자 자문이 아닙니다."
 }
